@@ -227,7 +227,17 @@ export function getPageMeta(pathname: string, markdown?: string): PageMeta {
       title: `${course.shortTitle} Unit ${unit.number}: ${unit.title} (${unit.weight} of the Exam)`,
       description: truncate(`${course.shortTitle} Unit ${unit.number} study guide. ${unit.summary}`),
     };
-  else if (markdown) meta = metaFromMarkdown(clean, markdown);
+  else if (first === 'practice' && second && extra) {
+    // /practice/:course/:unit
+    const pCourse = findCourse(second);
+    const pUnit = pCourse?.units.find((u) => u.slug === extra);
+    meta = pCourse && pUnit
+      ? {
+          title: `${pCourse.shortTitle} Unit ${pUnit.number} Practice: ${pUnit.title}`,
+          description: truncate(`AP-style multiple-choice practice for ${pCourse.shortTitle} Unit ${pUnit.number}, ${pUnit.title}, with worked explanations.`),
+        }
+      : { title: 'Physics Practice Problems', description: DEFAULT_DESCRIPTION };
+  } else if (markdown) meta = metaFromMarkdown(clean, markdown);
   else if (STATIC_META[clean]) meta = STATIC_META[clean];
   else if (STATIC_META[CANONICAL_ALIASES[clean]]) meta = STATIC_META[CANONICAL_ALIASES[clean]];
   else if (clean.startsWith('/practice')) meta = { title: 'Physics Practice Problems (Coming Soon)', description: DEFAULT_DESCRIPTION };

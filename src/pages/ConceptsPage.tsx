@@ -905,7 +905,7 @@ export function ConceptsPage() {
           animate={{ opacity: 1 }}
         >
           <p className="text-gray-700">
-            AI-generated content, use for reference only. Any suggestions, corrections or contributions? Feel free to <Link to="/contact" className="text-blue-600 font-medium hover:underline">contact us</Link>.
+            Our notes are drafted with AI assistance and checked by people before they are marked <strong>Reviewed</strong>. Every notes page shows its review status. Spotted a mistake, or want to help review? <Link to="/contact" className="text-blue-600 font-medium hover:underline">Contact us</Link>.
           </p>
         </motion.div>
         

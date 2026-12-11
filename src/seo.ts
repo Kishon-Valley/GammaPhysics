@@ -1,5 +1,6 @@
 // Page titles, descriptions and indexing rules, shared by the browser app
 // (RouteMeta) and the build-time prerenderer (scripts/prerender.mjs).
+import { findCourse } from './data/apCourses';
 
 export const SITE_URL = 'https://www.gammaphysics.app';
 export const SITE_NAME = 'GammaPhysics';
@@ -85,7 +86,34 @@ const STATIC_META: Record<string, PageMeta> = {
 
 // Thin pages, or pages without real content yet. (Duplicate index pages are
 // handled by CANONICAL_ALIASES; the notes under those paths stay indexable.)
-const NOINDEX_PREFIXES = ['/practice', '/topic'];
+const NOINDEX_PREFIXES = ['/practice', '/topic', '/embed'];
+
+/**
+ * Notes well beyond high-school and AP level. They stay on the site, labelled
+ * "University level", but are kept out of search so the site's index is led by
+ * its AP-level pages.
+ */
+const UNIVERSITY_PREFIXES = [
+  '/quantum-physics/mathematical-foundations-of-quantum-mechanics',
+  '/quantum-physics/postulates-of-quantum-mechanics',
+  '/quantum-physics/quantum-dynamics-and-formalism',
+  '/quantum-physics/quantum-systems-in-1d-and-3d',
+  '/quantum-physics/angular-momentum-and-spin',
+  '/quantum-physics/approximation-methods',
+  '/quantum-physics/identical-particles-and-manybody-systems',
+  '/quantum-physics/introduction-to-quantum-information-optional',
+  '/electromagnetism/maxwells-equations',
+  '/electromagnetism/advanced-topics',
+  '/electromagnetism/dc-circuits/network-theorems',
+  '/electromagnetism/magnetostatics/magnetic-circuits',
+  '/waves-and-oscillations/advanced-topics',
+  '/classical-mechanics/non-inertial-frames',
+  '/classical-mechanics/special-topics',
+];
+
+export function isUniversityLevel(pathname: string): boolean {
+  return UNIVERSITY_PREFIXES.some((p) => pathname === p || pathname.startsWith(p + '/'));
+}
 
 /** Paths that are duplicates of a canonical page. */
 export const CANONICAL_ALIASES: Record<string, string> = {
@@ -95,11 +123,32 @@ export const CANONICAL_ALIASES: Record<string, string> = {
   '/quantum-physics': '/content/quantum-physics',
 };
 
+const GREEK: Record<string, string> = {
+  alpha: "α", beta: "β", gamma: "γ", delta: "δ", Delta: "Δ", epsilon: "ε", varepsilon: "ε", theta: "θ",
+  lambda: "λ", mu: "μ", nu: "ν", pi: "π", rho: "ρ", sigma: "σ", Sigma: "Σ", tau: "τ", phi: "φ",
+  omega: "ω", Omega: "Ω", cdot: "·", times: "×", approx: "≈", propto: "∝", to: "→", rightarrow: "→",
+};
+
+/** Plain-text reading of simple inline maths, e.g. "\Delta U = Q + W" becomes ΔU = Q + W. */
+function mathToText(tex: string): string {
+  const text = tex
+    .replace(/\\(?:text|mathrm|mathbf|vec)\{([^{}]*)\}/g, "$1")
+    .replace(/\\frac\{([^{}]*)\}\{([^{}]*)\}/g, "$1/$2")
+    .replace(/\\([A-Za-z]+)\s*/g, (m, name: string) => GREEK[name] ?? m)
+    .replace(/\^\{?([0-9a-z+-]+)\}?/gi, "^$1")
+    .replace(/_\{([^{}]*)\}/g, "$1")
+    .replace(/_/g, "")
+    .replace(/[{}]/g, "")
+    .trim();
+  // Anything still containing a command is too complex for a description.
+  return /\\/.test(text) ? " " : text;
+}
+
 function stripMarkdown(md: string): string {
   return md
     .replace(/```[\s\S]*?```/g, ' ')
     .replace(/\$\$[\s\S]*?\$\$/g, ' ')
-    .replace(/\$[^$\n]*\$/g, ' ')
+    .replace(/\$([^$\n]*)\$/g, (_m, tex: string) => mathToText(tex))
     .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
     .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
     .replace(/<[^>]+>/g, ' ')
@@ -149,13 +198,14 @@ export function metaFromMarkdown(pathname: string, markdown: string): PageMeta {
     .map((p) => p.trim())
     .filter((p) => p && !/^(#|!|\$\$|\||---|\*\*\*)/.test(p))
     .map((p) => stripMarkdown(decodeEntities(p.split('\n').filter((l) => !l.trim().startsWith('#')).join(' '))))
-    .find((p) => p.length >= 60 && !/^back to\b/i.test(p));
+    .find((p) => p.length >= 60 && !/^back to\b/i.test(p) && !/\s[,.;:)]|\(\s/.test(p));
   const description = truncate(paragraph ?? `${title}: clear physics notes with worked examples on GammaPhysics.`);
   return { title, description };
 }
 
 export function isNoindex(pathname: string): boolean {
   if (CANONICAL_ALIASES[pathname]) return true;
+  if (isUniversityLevel(pathname)) return true;
   return NOINDEX_PREFIXES.some((p) => pathname === p || pathname.startsWith(p + '/'));
 }
 
@@ -168,7 +218,16 @@ export function canonicalUrl(pathname: string): string {
 export function getPageMeta(pathname: string, markdown?: string): PageMeta {
   const clean = pathname !== '/' ? pathname.replace(/\/+$/, '') : pathname;
   let meta: PageMeta;
-  if (markdown) meta = metaFromMarkdown(clean, markdown);
+  const [, first, second, extra] = clean.split('/');
+  const course = !extra ? findCourse(first) : undefined;
+  const unit = course && second ? course.units.find((u) => u.slug === second) : undefined;
+  if (course && !second) meta = { title: `${course.title}: Free Study Guide by Unit`, description: course.description };
+  else if (course && unit)
+    meta = {
+      title: `${course.shortTitle} Unit ${unit.number}: ${unit.title} (${unit.weight} of the Exam)`,
+      description: truncate(`${course.shortTitle} Unit ${unit.number} study guide. ${unit.summary}`),
+    };
+  else if (markdown) meta = metaFromMarkdown(clean, markdown);
   else if (STATIC_META[clean]) meta = STATIC_META[clean];
   else if (STATIC_META[CANONICAL_ALIASES[clean]]) meta = STATIC_META[CANONICAL_ALIASES[clean]];
   else if (clean.startsWith('/practice')) meta = { title: 'Physics Practice Problems (Coming Soon)', description: DEFAULT_DESCRIPTION };

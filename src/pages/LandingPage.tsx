@@ -227,7 +227,7 @@ export function LandingPage() {
                 Explore physics through interactive simulations, comprehensive notes, and real-world applications.
               </motion.p>
               <motion.div 
-                className="flex gap-4 justify-center mt-10"
+                className="flex flex-wrap gap-4 justify-center mt-10"
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.5 }}
@@ -238,11 +238,16 @@ export function LandingPage() {
                     <ArrowRight className="ml-2 w-5 h-5" />
                   </button>
                 </Link>
-                <a href="https://animations.gammaphysics.app/" target="_blank" rel="noopener noreferrer">
+                <Link to="/ap-physics-1">
+                  <button className="px-8 py-3 text-blue-600 bg-white rounded-full border-2 border-blue-600 transition-colors hover:bg-blue-50">
+                    AP Physics Study Guides
+                  </button>
+                </Link>
+                <Link to="/simulations">
                   <button className="px-8 py-3 text-blue-600 bg-white rounded-full border-2 border-blue-600 transition-colors hover:bg-blue-50">
                     Try Simulations
                   </button>
-                </a>
+                </Link>
               </motion.div>
             </div>
           </div>
@@ -269,8 +274,8 @@ export function LandingPage() {
                 },
                 {
                   icon: Brain,
-                  title: "Practice Problems",
-                  description: "Reinforce your understanding with practice problems and solutions"
+                  title: "AP Physics Study Guides",
+                  description: "Every AP Physics 1 and 2 unit, with exam weightings, key ideas and linked notes"
                 }
               ].map((feature, index) => (
                 <motion.div

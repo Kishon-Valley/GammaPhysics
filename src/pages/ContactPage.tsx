@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Send, CheckCircle, AlertCircle, Loader, Mail, Clock, ChevronDown, ChevronUp, ExternalLink, MessageCircle } from 'lucide-react';
 import emailjs from '@emailjs/browser';
 
@@ -11,6 +11,14 @@ export function ContactPage() {
   });
   const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');
   const [expandedFaq, setExpandedFaq] = useState<number | null>(null);
+
+  // "Report an error" links pass the page in ?page=; pre-fill the subject after mount.
+  useEffect(() => {
+    const page = new URLSearchParams(window.location.search).get('page');
+    if (page && page.startsWith('/')) {
+      setFormData((f) => (f.subject ? f : { ...f, subject: `Error report: ${page}` }));
+    }
+  }, []);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();

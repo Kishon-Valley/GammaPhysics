@@ -21,6 +21,8 @@ fs.writeFileSync(path.join(dist, 'app-shell.html'), template);
 const SEEDS = [
   '/',
   '/concepts',
+  '/ap-physics-1',
+  '/ap-physics-2',
   '/definitions',
   '/simulations',
   '/free-fall',
@@ -42,7 +44,7 @@ function markdownFileFor(url) {
   if (parts[0] === 'light' && parts[1] === 'applications' && parts.length === 3) {
     return markdownPathFor('light', undefined, parts[2]);
   }
-  const notesRoots = ['classical-mechanics', 'waves-and-oscillations', 'electromagnetism', 'quantum-physics', 'light'];
+  const notesRoots = ['classical-mechanics', 'waves-and-oscillations', 'electromagnetism', 'quantum-physics', 'light', 'thermodynamics', 'modern-physics'];
   if (notesRoots.includes(parts[0]) && parts.length === 3) {
     return markdownPathFor(parts[0], parts[1], parts[2]);
   }

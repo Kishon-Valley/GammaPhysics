@@ -15,6 +15,10 @@ export function markdownPathFor(pathType: string, sectionId?: string, subsection
       return `/content/electromagnetism/${sectionId}/${subsectionId}.md`;
     case 'quantum-physics':
       return `/content/quantum-physics/${sectionId}/${subsectionId}.md`;
+    case 'thermodynamics':
+      return `/content/thermodynamics/${sectionId}/${subsectionId}.md`;
+    case 'modern-physics':
+      return `/content/modern-physics/${sectionId}/${subsectionId}.md`;
     case 'light':
       return `/content/light/${sectionId}/light-${subsectionId}.md`;
     default:

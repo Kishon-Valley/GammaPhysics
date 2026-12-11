@@ -1,6 +1,6 @@
 import { lazy, Suspense, useState } from 'react';
-import { Menu, X, Book, Brain, Microscope, Heart } from 'lucide-react';
-import { Routes, Route, Link } from 'react-router-dom';
+import { Menu, X, Book, Brain, Microscope, Heart, GraduationCap } from 'lucide-react';
+import { Routes, Route, Link, useLocation } from 'react-router-dom';
 import { ThemeProvider } from './contexts/ThemeContext';
 import { ThemeToggle } from './components/ThemeToggle';
 import { RouteMeta } from './components/RouteMeta';
@@ -20,7 +20,11 @@ const SimulationsPage = named(() => import('./pages/SimulationsPage'), 'Simulati
 const SimulationPage = lazy(() => import('./pages/SimulationPage'));
 const PracticePage = lazy(() => import('./pages/PracticePage'));
 const NotFoundPage = lazy(() => import('./pages/NotFoundPage'));
-const FreeFallAnimation = lazy(() => import('./components/FreeFallAnimation'));
+const ApCoursePage = lazy(() => import('./pages/ApCoursePage'));
+const ApUnitPage = lazy(() => import('./pages/ApUnitPage'));
+const PracticeSetPage = lazy(() => import('./pages/PracticeSetPage'));
+const FreeFallPage = lazy(() => import('./pages/FreeFallPage'));
+const EmbedPage = lazy(() => import('./pages/EmbedPage'));
 const ClassicalMechanicsStudyPage = lazy(() => import('./pages/ClassicalMechanicsStudyPage'));
 const ClassicalMechanicsContents = lazy(() => import('./pages/ClassicalMechanicsContents'));
 const MarkdownContentPage = lazy(() => import('./pages/MarkdownContentPage'));
@@ -33,6 +37,7 @@ const LightContents = lazy(() => import('./pages/LightContents'));
 const PageFallback = () => <div className="min-h-[60vh]" aria-busy="true" />;
 
 const navigationItems = [
+  { icon: GraduationCap, label: 'AP Physics', path: '/ap-physics-1' },
   { icon: Book, label: 'Concepts', path: '/concepts' },
   { icon: Microscope, label: 'Simulations', path: '/simulations' },
   { icon: Brain, label: 'Free Fall', path: '/free-fall' },
@@ -41,6 +46,21 @@ const navigationItems = [
 
 function App() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const { pathname } = useLocation();
+
+  // Embeddable simulations (for teachers' sites and LMSs): no site menu or footer.
+  if (pathname.startsWith('/embed/')) {
+    return (
+      <ThemeProvider>
+        <RouteMeta />
+        <Suspense fallback={<PageFallback />}>
+          <Routes>
+            <Route path="/embed/simulations/:slug" element={<EmbedPage />} />
+          </Routes>
+        </Suspense>
+      </ThemeProvider>
+    );
+  }
 
   return (
     <ThemeProvider>
@@ -56,12 +76,12 @@ function App() {
                 </div>
                 
                 {/* Desktop Navigation */}
-                <div className="hidden items-center space-x-6 md:flex">
+                <div className="hidden items-center space-x-6 lg:flex">
                   {navigationItems.map((item) => (
                     <Link
                       key={item.path}
                       to={item.path}
-                      className="flex items-center text-gray-600 hover:text-blue-600 dark:text-gray-400 dark:hover:text-blue-400"
+                      className="flex items-center whitespace-nowrap text-gray-600 hover:text-blue-600 dark:text-gray-400 dark:hover:text-blue-400"
                     >
                       <item.icon className="mr-2 w-5 h-5" />
                       {item.label}
@@ -78,7 +98,7 @@ function App() {
                 </div>
 
                 {/* Mobile menu button */}
-                <div className="md:hidden">
+                <div className="lg:hidden">
                   <button
                     onClick={() => setIsMenuOpen(!isMenuOpen)}
                     className="p-2 text-gray-600 rounded-md hover:text-gray-900 hover:bg-gray-100 dark:text-gray-400 dark:hover:text-gray-100 dark:hover:bg-gray-800"
@@ -90,7 +110,7 @@ function App() {
 
               {/* Mobile Navigation Menu */}
               {isMenuOpen && (
-                <div className="md:hidden">
+                <div className="lg:hidden">
                   <div className="px-2 pt-2 pb-3 space-y-1">
                     {navigationItems.map((item) => (
                       <Link
@@ -125,7 +145,7 @@ function App() {
               <Route path="/" element={<LandingPage />} />
               <Route path="/concepts" element={<ConceptsPage />} />
 
-              <Route path="/free-fall" element={<FreeFallAnimation />} />
+              <Route path="/free-fall" element={<FreeFallPage />} />
               <Route path="/definitions" element={<DefinitionsPage />} />
               <Route path="/contact" element={<ContactPage />} />
                             <Route path="/donate" element={<DonatePage />} />
@@ -135,6 +155,7 @@ function App() {
               <Route path="/simulations/conservation-laws" element={<SimulationPage slug="conservation-laws" />} />
               <Route path="/practice" element={<PracticePage />} />
               <Route path="/practice/:topic" element={<PracticePage />} />
+              <Route path="/practice/:course/:unit" element={<PracticeSetPage />} />
               <Route path="/topic/:id" element={<TopicPage />} />
               
               {/* Classical Mechanics Routes */}
@@ -199,6 +220,16 @@ function App() {
 
               {/* Add this route */}
               <Route path="/content/electromagnetism" element={<ElectromagnetismContents />} />
+              {/* AP study guides */}
+              <Route path="/ap-physics-1" element={<ApCoursePage courseSlug="ap-physics-1" />} />
+              <Route path="/ap-physics-1/:unitSlug" element={<ApUnitPage courseSlug="ap-physics-1" />} />
+              <Route path="/ap-physics-2" element={<ApCoursePage courseSlug="ap-physics-2" />} />
+              <Route path="/ap-physics-2/:unitSlug" element={<ApUnitPage courseSlug="ap-physics-2" />} />
+
+              {/* Thermodynamics and modern physics notes */}
+              <Route path="/thermodynamics/:sectionId/:subsectionId" element={<MarkdownContentPage />} />
+              <Route path="/modern-physics/:sectionId/:subsectionId" element={<MarkdownContentPage />} />
+
               <Route path="*" element={<NotFoundPage />} />
             </Routes>
             </Suspense>

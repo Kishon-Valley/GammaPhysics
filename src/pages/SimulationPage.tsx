@@ -1,5 +1,6 @@
 import { lazy, Suspense, useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { ShareSim } from '../components/ShareSim';
 
 export const SIMULATIONS = [
   {
@@ -28,7 +29,7 @@ export const SIMULATIONS = [
   },
 ] as const;
 
-const SCENES = {
+export const SCENES = {
   oscillations: lazy(() =>
     import('../simulations/Oscillations/OscillationsSimulation').then((m) => ({ default: m.OscillationsSimulation }))
   ),
@@ -67,6 +68,7 @@ export const SimulationPage = ({ slug }: { slug: SceneSlug }) => {
       ) : (
         <p className="py-24 text-center text-gray-500">Loading simulation…</p>
       )}
+      <ShareSim slug={sim.slug} path={sim.path} title={sim.title} />
     </div>
   );
 };

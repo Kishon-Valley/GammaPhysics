@@ -33,6 +33,12 @@ const ElectromagnetismContents = lazy(() => import('./pages/ElectromagnetismCont
 const QuantumPhysicsContents = lazy(() => import('./pages/QuantumPhysicsContents'));
 const QuantumPhysicsMarkdownContents = lazy(() => import('./pages/QuantumPhysicsMarkdownContents'));
 const LightContents = lazy(() => import('./pages/LightContents'));
+const PassSalesPage = lazy(() => import('./pages/PassSalesPage'));
+const PassHomePage = lazy(() => import('./pages/PassHomePage'));
+const PassSetPage = lazy(() => import('./pages/PassSetPage'));
+const PassRestorePage = lazy(() => import('./pages/PassRestorePage'));
+const TermsPage = lazy(() => import('./pages/LegalPages').then((m) => ({ default: m.TermsPage })));
+const PrivacyPage = lazy(() => import('./pages/LegalPages').then((m) => ({ default: m.PrivacyPage })));
 
 const PageFallback = () => <div className="min-h-[60vh]" aria-busy="true" />;
 
@@ -230,10 +236,30 @@ function App() {
               <Route path="/thermodynamics/:sectionId/:subsectionId" element={<MarkdownContentPage />} />
               <Route path="/modern-physics/:sectionId/:subsectionId" element={<MarkdownContentPage />} />
 
+              {/* AP Physics Exam Pass */}
+              <Route path="/ap-physics-pass" element={<PassSalesPage />} />
+              <Route path="/pass" element={<PassHomePage />} />
+              <Route path="/pass/restore" element={<PassRestorePage />} />
+              <Route path="/pass/:course/:unit" element={<PassSetPage />} />
+              <Route path="/terms" element={<TermsPage />} />
+              <Route path="/privacy" element={<PrivacyPage />} />
+
               <Route path="*" element={<NotFoundPage />} />
             </Routes>
             </Suspense>
           </main>
+
+          <footer className="px-4 py-8 mt-8 text-sm text-gray-600 border-t border-gray-200 dark:border-gray-800 dark:text-gray-400">
+            <div className="flex flex-wrap gap-x-6 gap-y-2 mx-auto max-w-7xl">
+              <Link to="/ap-physics-pass" className="hover:text-blue-600">AP Physics Exam Pass</Link>
+              <Link to="/contact" className="hover:text-blue-600">Contact</Link>
+              <Link to="/terms" className="hover:text-blue-600">Terms</Link>
+              <Link to="/privacy" className="hover:text-blue-600">Privacy</Link>
+            </div>
+            <p className="mx-auto mt-3 max-w-7xl">
+              AP® is a trademark registered by the College Board, which is not affiliated with, and does not endorse, GammaPhysics.
+            </p>
+          </footer>
         </div>
     </ThemeProvider>
   );

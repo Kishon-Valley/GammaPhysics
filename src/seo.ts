@@ -14,6 +14,14 @@ export interface PageMeta {
 }
 
 const STATIC_META: Record<string, PageMeta> = {
+  '/ap-physics-pass': {
+    title: 'AP Physics Exam Pass: Extra AP Physics 1 & 2 Practice',
+    description: 'Extra AP-style practice questions for every AP Physics 1 and 2 unit, each with a worked explanation and checked by a person. One-time payment, no subscription.',
+  },
+  '/terms': { title: 'Terms of Use', description: 'Terms of use for GammaPhysics and the AP Physics Exam Pass.' },
+  '/privacy': { title: 'Privacy Policy', description: 'What GammaPhysics collects, why, and how to ask us to delete it.' },
+  '/pass': { title: 'Your AP Physics Exam Pass', description: DEFAULT_DESCRIPTION },
+  '/pass/restore': { title: 'Sign in to your AP Physics Exam Pass', description: DEFAULT_DESCRIPTION },
   '/': {
     title: 'GammaPhysics: Free Interactive Physics Notes & Simulations',
     description: DEFAULT_DESCRIPTION,
@@ -86,7 +94,7 @@ const STATIC_META: Record<string, PageMeta> = {
 
 // Thin pages, or pages without real content yet. (Duplicate index pages are
 // handled by CANONICAL_ALIASES; the notes under those paths stay indexable.)
-const NOINDEX_PREFIXES = ['/practice', '/topic', '/embed'];
+const NOINDEX_PREFIXES = ['/practice', '/topic', '/embed', '/pass'];
 
 /**
  * Notes well beyond high-school and AP level. They stay on the site, labelled

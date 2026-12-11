@@ -32,3 +32,6 @@ dist-ssr
 
 # Build-time prerender output
 dist-server
+
+# TypeScript build cache
+*.tsbuildinfo

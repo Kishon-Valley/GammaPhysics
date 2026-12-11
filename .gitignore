@@ -29,3 +29,6 @@ dist-ssr
 .env.*.local
 
 .vercel
+
+# Build-time prerender output
+dist-server

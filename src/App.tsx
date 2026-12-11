@@ -1,48 +1,36 @@
+import { lazy, Suspense, useState } from 'react';
 import { Menu, X, Book, Brain, Microscope, Heart } from 'lucide-react';
-import { SimulationsPage } from './pages/SimulationsPage';
-import FreeFallAnimation from './components/FreeFallAnimation';
-import { ConceptsPage } from './pages/ConceptsPage';
-import { DefinitionsPage } from './pages/DefinitionsPage';
-import { TopicPage } from './pages/TopicPage';
-import { LandingPage } from './pages/LandingPage';
-import { ContactPage } from './pages/ContactPage';
-import { DonatePage } from './pages/DonatePage';
-import ClassicalMechanicsStudyPage from './pages/ClassicalMechanicsStudyPage';
-import ClassicalMechanicsContents from './pages/ClassicalMechanicsContents';
-import MarkdownContentPage from './pages/MarkdownContentPage';
-import WavesAndOscillationsContents from './pages/WavesAndOscillationsContents';
-import ElectromagnetismContents from './pages/ElectromagnetismContents';
-import QuantumPhysicsContents from './pages/QuantumPhysicsContents';
-import QuantumPhysicsMarkdownContents from './pages/QuantumPhysicsMarkdownContents';
-import LightContents from './pages/LightContents';
-import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
-import { useState } from 'react';
+import { Routes, Route, Link } from 'react-router-dom';
 import { ThemeProvider } from './contexts/ThemeContext';
 import { ThemeToggle } from './components/ThemeToggle';
+import { RouteMeta } from './components/RouteMeta';
 
-export const topics = [
-  {
-    id: 'mechanics',
-    title: 'Classical Mechanics',
-    description: 'Learn about motion, forces, and energy in physical systems.',
-    image: 'https://images.unsplash.com/photo-1454789476662-53eb23ba5907?auto=format&fit=crop&q=80&w=800',
-    simulationAvailable: true
-  },
-  {
-    id: 'waves',
-    title: 'Waves & Oscillations',
-    description: 'Explore wave phenomena, sound, and light behavior.',
-    image: 'https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&q=80&w=800',
-    simulationAvailable: true
-  },
-  {
-    id: 'quantum',
-    title: 'Quantum Physics',
-    description: 'Discover the fascinating world of quantum mechanics.',
-    image: 'https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&q=80&w=800',
-    simulationAvailable: false
-  }
-];
+// Each page is loaded only when visited, so the first page view stays small.
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+const named = <K extends string>(loader: () => Promise<Record<K, React.ComponentType<any>>>, key: K) =>
+  lazy(() => loader().then((m) => ({ default: m[key] })));
+
+const LandingPage = named(() => import('./pages/LandingPage'), 'LandingPage');
+const ConceptsPage = named(() => import('./pages/ConceptsPage'), 'ConceptsPage');
+const DefinitionsPage = named(() => import('./pages/DefinitionsPage'), 'DefinitionsPage');
+const TopicPage = named(() => import('./pages/TopicPage'), 'TopicPage');
+const ContactPage = named(() => import('./pages/ContactPage'), 'ContactPage');
+const DonatePage = named(() => import('./pages/DonatePage'), 'DonatePage');
+const SimulationsPage = named(() => import('./pages/SimulationsPage'), 'SimulationsPage');
+const SimulationPage = lazy(() => import('./pages/SimulationPage'));
+const PracticePage = lazy(() => import('./pages/PracticePage'));
+const NotFoundPage = lazy(() => import('./pages/NotFoundPage'));
+const FreeFallAnimation = lazy(() => import('./components/FreeFallAnimation'));
+const ClassicalMechanicsStudyPage = lazy(() => import('./pages/ClassicalMechanicsStudyPage'));
+const ClassicalMechanicsContents = lazy(() => import('./pages/ClassicalMechanicsContents'));
+const MarkdownContentPage = lazy(() => import('./pages/MarkdownContentPage'));
+const WavesAndOscillationsContents = lazy(() => import('./pages/WavesAndOscillationsContents'));
+const ElectromagnetismContents = lazy(() => import('./pages/ElectromagnetismContents'));
+const QuantumPhysicsContents = lazy(() => import('./pages/QuantumPhysicsContents'));
+const QuantumPhysicsMarkdownContents = lazy(() => import('./pages/QuantumPhysicsMarkdownContents'));
+const LightContents = lazy(() => import('./pages/LightContents'));
+
+const PageFallback = () => <div className="min-h-[60vh]" aria-busy="true" />;
 
 const navigationItems = [
   { icon: Book, label: 'Concepts', path: '/concepts' },
@@ -56,7 +44,6 @@ function App() {
 
   return (
     <ThemeProvider>
-      <Router>
         <div className="min-h-screen text-gray-900 bg-white transition-colors dark:bg-gray-900 dark:text-gray-100">
           <nav className="bg-white shadow-lg dark:bg-gray-800">
             <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
@@ -132,6 +119,8 @@ function App() {
           </nav>
 
           <main className="px-4 py-8 mx-auto max-w-7xl sm:px-6 lg:px-8">
+            <RouteMeta />
+            <Suspense fallback={<PageFallback />}>
             <Routes>
               <Route path="/" element={<LandingPage />} />
               <Route path="/concepts" element={<ConceptsPage />} />
@@ -141,6 +130,11 @@ function App() {
               <Route path="/contact" element={<ContactPage />} />
                             <Route path="/donate" element={<DonatePage />} />
               <Route path="/simulations" element={<SimulationsPage />} />
+              <Route path="/simulations/oscillations" element={<SimulationPage slug="oscillations" />} />
+              <Route path="/simulations/newtonian-mechanics" element={<SimulationPage slug="newtonian-mechanics" />} />
+              <Route path="/simulations/conservation-laws" element={<SimulationPage slug="conservation-laws" />} />
+              <Route path="/practice" element={<PracticePage />} />
+              <Route path="/practice/:topic" element={<PracticePage />} />
               <Route path="/topic/:id" element={<TopicPage />} />
               
               {/* Classical Mechanics Routes */}
@@ -205,10 +199,11 @@ function App() {
 
               {/* Add this route */}
               <Route path="/content/electromagnetism" element={<ElectromagnetismContents />} />
+              <Route path="*" element={<NotFoundPage />} />
             </Routes>
+            </Suspense>
           </main>
         </div>
-      </Router>
     </ThemeProvider>
   );
 }

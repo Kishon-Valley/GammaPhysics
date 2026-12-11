@@ -67,3 +67,17 @@ npm run preview
   - `/simulations` - Interactive physics simulations
 - `/public` - Static assets and content
 - `/api` - Serverless functions for Vercel
+
+## Search engines (prerendering)
+
+`npm run build` does three things:
+
+1. `vite build`: the normal browser bundle, split per page.
+2. `vite build --ssr src/entry-server.tsx`: a build-time renderer.
+3. `node scripts/prerender.mjs`: renders every page (including all notes in `public/content`) to static HTML in `dist/`, with its own title, description and canonical link, then writes `sitemap.xml`, `robots.txt` and `app-shell.html` (the fallback for unknown URLs).
+
+Page titles and descriptions live in `src/seo.ts`; notes pages take theirs from the markdown heading and first paragraph. Pages under `/practice` and `/topic` are `noindex` until they have real content.
+
+When you add a page, add it to `SEEDS` in `scripts/prerender.mjs` (or link to it from a prerendered page) and give it an entry in `src/seo.ts`.
+
+Visitor analytics: enable **Web Analytics** in the Vercel project settings; the script is already in `index.html`.

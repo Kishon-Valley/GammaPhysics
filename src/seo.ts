@@ -1,0 +1,181 @@
+// Page titles, descriptions and indexing rules, shared by the browser app
+// (RouteMeta) and the build-time prerenderer (scripts/prerender.mjs).
+
+export const SITE_URL = 'https://www.gammaphysics.app';
+export const SITE_NAME = 'GammaPhysics';
+const DEFAULT_DESCRIPTION =
+  'Free interactive physics: clear notes, simulations and definitions for high school, AP Physics and intro college physics.';
+
+export interface PageMeta {
+  title: string;
+  description: string;
+  noindex?: boolean;
+}
+
+const STATIC_META: Record<string, PageMeta> = {
+  '/': {
+    title: 'GammaPhysics: Free Interactive Physics Notes & Simulations',
+    description: DEFAULT_DESCRIPTION,
+  },
+  '/concepts': {
+    title: 'Physics Concepts: Mechanics, Waves, Electromagnetism, Light & Quantum',
+    description:
+      'Browse physics by topic: classical mechanics, waves and oscillations, electromagnetism, light and quantum physics, with notes, definitions and simulations.',
+  },
+  '/definitions': {
+    title: 'Physics Definitions & Formulas Glossary (276 Terms)',
+    description:
+      'A searchable glossary of 276 physics terms with short definitions and key formulas, from acceleration to quantum field theory.',
+  },
+  '/simulations': {
+    title: 'Free Interactive Physics Simulations',
+    description:
+      'Interactive physics simulations you can run in your browser: free fall with air resistance, oscillations, Newtonian mechanics and conservation laws.',
+  },
+  '/free-fall': {
+    title: 'Free Fall Simulation with Air Resistance',
+    description:
+      'Interactive free fall simulation: change gravity, mass, height and air resistance, and watch live position, velocity, acceleration and energy graphs.',
+  },
+  '/simulations/oscillations': {
+    title: 'Simple Harmonic Motion & Oscillations Simulation',
+    description:
+      'Interactive oscillations simulation: explore simple harmonic motion, damping, amplitude and frequency with live graphs.',
+  },
+  '/simulations/newtonian-mechanics': {
+    title: "Newton's Laws Simulation: Forces & Motion",
+    description:
+      "Interactive Newtonian mechanics simulation: apply forces, change mass and friction, and see Newton's laws of motion in action.",
+  },
+  '/simulations/conservation-laws': {
+    title: 'Conservation of Energy & Momentum Simulation',
+    description:
+      'Interactive simulation of conservation of energy and momentum: collisions, kinetic and potential energy, and momentum transfer.',
+  },
+  '/classical-mechanics': {
+    title: 'Classical Mechanics Notes: Kinematics, Dynamics, Energy & More',
+    description:
+      'Classical mechanics notes: kinematics, Newton’s laws, work and energy, momentum, rotation, oscillations and gravitation.',
+  },
+  '/content/waves-and-oscillations': {
+    title: 'Waves & Oscillations Notes',
+    description: 'Notes on wave fundamentals, wave propagation, superposition, interference, sound and electromagnetic waves.',
+  },
+  '/content/electromagnetism': {
+    title: 'Electromagnetism Notes: Fields, Circuits, Magnetism & Induction',
+    description: 'Electromagnetism notes: electric fields, current and circuits, magnetostatics, induction and Maxwell’s equations.',
+  },
+  '/content/quantum-physics': {
+    title: 'Quantum Physics Notes',
+    description: 'Introductory quantum physics notes: wave–particle duality, the photoelectric effect, atomic models and more.',
+  },
+  '/content/light': {
+    title: 'Light & Optics Notes: Geometrical, Physical & Quantum Optics',
+    description: 'Notes on the nature of light, geometrical and physical optics, light–matter interaction and applications.',
+  },
+  '/donate': {
+    title: 'Support GammaPhysics',
+    description: 'Help keep GammaPhysics free for students everywhere.',
+  },
+  '/contact': {
+    title: 'Contact GammaPhysics',
+    description: 'Questions, corrections or suggestions? Get in touch with the GammaPhysics team.',
+  },
+};
+
+// Thin pages, or pages without real content yet. (Duplicate index pages are
+// handled by CANONICAL_ALIASES; the notes under those paths stay indexable.)
+const NOINDEX_PREFIXES = ['/practice', '/topic'];
+
+/** Paths that are duplicates of a canonical page. */
+export const CANONICAL_ALIASES: Record<string, string> = {
+  '/content/classical-mechanics': '/classical-mechanics',
+  '/waves-and-oscillations': '/content/waves-and-oscillations',
+  '/electromagnetism': '/content/electromagnetism',
+  '/quantum-physics': '/content/quantum-physics',
+};
+
+function stripMarkdown(md: string): string {
+  return md
+    .replace(/```[\s\S]*?```/g, ' ')
+    .replace(/\$\$[\s\S]*?\$\$/g, ' ')
+    .replace(/\$[^$\n]*\$/g, ' ')
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/[*_`>#|]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function truncate(text: string, max = 158): string {
+  if (text.length <= max) return text;
+  const cut = text.slice(0, max);
+  return cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:.\s]+$/, '') + '…';
+}
+
+function titleFromSlug(slug: string): string {
+  return slug
+    .split('-')
+    .map((w) => (w.length > 2 ? w[0].toUpperCase() + w.slice(1) : w))
+    .join(' ');
+}
+
+/** Metadata for a notes page, derived from its markdown. */
+const GENERIC_HEADINGS = /^(introduction|overview|summary|contents|table of contents|conclusion|key concepts)$/i;
+
+function decodeEntities(s: string): string {
+  return s
+    .replace(/&larr;|&rarr;/g, '')
+    .replace(/&amp;/g, '&')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&[a-z]+;/g, '');
+}
+
+export function metaFromMarkdown(pathname: string, markdown: string): PageMeta {
+  const slugTitle = titleFromSlug((pathname.split('/').pop() ?? '').replace(/^(waves|light)-/, ''));
+  // First heading at any level that isn't a generic section name, e.g. "# Magnetic Circuits"
+  // or "## Nature of Light : Electromagnetic Spectrum".
+  const clean = (h: string) => stripMarkdown(decodeEntities(h)).replace(/\s+:\s+/, ': ');
+  const usable = (h?: string) => !!h && !GENERIC_HEADINGS.test(h) && h.length <= 90 && h !== h.toUpperCase();
+  // Prefer the H1; otherwise the document's first heading (if it names the page); otherwise the URL.
+  const h1 = markdown.match(/^#\s+(.+)$/m)?.[1];
+  const first = markdown.match(/^#{1,6}\s+(.+)$/m)?.[1];
+  const title = [h1, first].map((h) => (h ? clean(h) : undefined)).find(usable) ?? slugTitle;
+
+  // First real paragraph of prose: skip headings, images, maths blocks, tables, rules and short link lines.
+  const paragraph = markdown
+    .split(/\n\s*\n|\n(?=#)/)
+    .map((p) => p.trim())
+    .filter((p) => p && !/^(#|!|\$\$|\||---|\*\*\*)/.test(p))
+    .map((p) => stripMarkdown(decodeEntities(p.split('\n').filter((l) => !l.trim().startsWith('#')).join(' '))))
+    .find((p) => p.length >= 60 && !/^back to\b/i.test(p));
+  const description = truncate(paragraph ?? `${title}: clear physics notes with worked examples on GammaPhysics.`);
+  return { title, description };
+}
+
+export function isNoindex(pathname: string): boolean {
+  if (CANONICAL_ALIASES[pathname]) return true;
+  return NOINDEX_PREFIXES.some((p) => pathname === p || pathname.startsWith(p + '/'));
+}
+
+export function canonicalUrl(pathname: string): string {
+  const path = CANONICAL_ALIASES[pathname] ?? pathname;
+  return SITE_URL + (path === '/' ? '/' : path.replace(/\/+$/, ''));
+}
+
+/** Metadata for any route. Notes pages pass their markdown for a precise title. */
+export function getPageMeta(pathname: string, markdown?: string): PageMeta {
+  const clean = pathname !== '/' ? pathname.replace(/\/+$/, '') : pathname;
+  let meta: PageMeta;
+  if (markdown) meta = metaFromMarkdown(clean, markdown);
+  else if (STATIC_META[clean]) meta = STATIC_META[clean];
+  else if (STATIC_META[CANONICAL_ALIASES[clean]]) meta = STATIC_META[CANONICAL_ALIASES[clean]];
+  else if (clean.startsWith('/practice')) meta = { title: 'Physics Practice Problems (Coming Soon)', description: DEFAULT_DESCRIPTION };
+  else meta = { title: titleFromSlug(clean.split('/').pop() ?? SITE_NAME), description: DEFAULT_DESCRIPTION };
+  return { ...meta, noindex: meta.noindex || isNoindex(clean) };
+}
+
+export function fullTitle(title: string): string {
+  return title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`;
+}

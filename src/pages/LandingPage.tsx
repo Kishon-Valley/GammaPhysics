@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Book, Brain, Microscope, Menu, X, Heart } from 'lucide-react';
-import { topics } from '../App';
+import { topics } from '../data/topics';
 import { useState } from 'react';
 
 const AtomBackground = () => {

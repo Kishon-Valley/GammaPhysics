@@ -1,0 +1,23 @@
+/**
+ * Maps a notes URL to its markdown file. Shared by MarkdownContentPage and
+ * the build-time prerenderer. (Light "applications" pages have no sectionId,
+ * so they resolve to the historical `light/undefined/` folder holding their files.)
+ */
+export function markdownPathFor(pathType: string, sectionId?: string, subsectionId?: string): string | null {
+  switch (pathType) {
+    case 'mechanics':
+    case 'classical-mechanics':
+      return `/content/classical-mechanics/${sectionId}/${subsectionId}.md`;
+    case 'waves':
+    case 'waves-and-oscillations':
+      return `/content/waves-and-oscillations/${sectionId}/waves-${subsectionId}.md`;
+    case 'electromagnetism':
+      return `/content/electromagnetism/${sectionId}/${subsectionId}.md`;
+    case 'quantum-physics':
+      return `/content/quantum-physics/${sectionId}/${subsectionId}.md`;
+    case 'light':
+      return `/content/light/${sectionId}/light-${subsectionId}.md`;
+    default:
+      return null;
+  }
+}

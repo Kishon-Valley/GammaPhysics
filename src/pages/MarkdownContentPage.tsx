@@ -1,49 +1,42 @@
 import { useEffect, useState } from 'react';
-import { useParams } from 'react-router-dom';
+import { useLocation, useParams } from 'react-router-dom';
 import ReactMarkdown from 'react-markdown';
 import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex';
 import 'katex/dist/katex.min.css';
+import { usePreload } from '../contexts/PreloadContext';
+import { applyPageMeta } from '../components/RouteMeta';
+import { getPageMeta } from '../seo';
+import { markdownPathFor } from '../utils/contentPaths';
 
 const MarkdownContentPage = ({ contentType = '' }) => {
-  const [content, setContent] = useState('');
+  const { pathname } = useLocation();
+  const preload = usePreload();
+  const preloaded = preload.pathname === pathname ? preload.markdown ?? '' : '';
+  const [content, setContent] = useState(preloaded);
   const [error, setError] = useState<string | null>(null);
   const params = useParams();
 
   useEffect(() => {
+    if (content) applyPageMeta(pathname, getPageMeta(pathname, content));
+  }, [content, pathname]);
+
+  useEffect(() => {
+    if (preloaded) {
+      setContent(preloaded);
+      return;
+    }
     const fetchContent = async () => {
       try {
         const { sectionId, subsectionId } = params;
-        let contentPath;
-        const pathType = contentType || window.location.pathname.split('/')[1];
+        const pathType = contentType || pathname.split('/')[1];
+        const contentPath = markdownPathFor(pathType, sectionId, subsectionId);
 
-        switch (pathType) {
-          case 'mechanics':
-          case 'classical-mechanics':
-            contentPath = `/content/classical-mechanics/${sectionId}/${subsectionId}.md`;
-            break;
-          case 'waves':
-          case 'waves-and-oscillations':
-            // Handle the waves-and-oscillations specific file structure
-            contentPath = `/content/waves-and-oscillations/${sectionId}/waves-${subsectionId}.md`;
-            break;
-          case 'electromagnetism':
-            contentPath = `/content/electromagnetism/${sectionId}/${subsectionId}.md`;
-            break;
-          case 'quantum-physics':
-            contentPath = `/content/quantum-physics/${sectionId}/${subsectionId}.md`;
-            break;
-          case 'light':
-            // Handle the light specific file structure
-            contentPath = `/content/light/${sectionId}/light-${subsectionId}.md`;
-            break;
-          default:
-            setError(`Unknown content type: ${pathType}\n\nRoute parameters: ${JSON.stringify(params, null, 2)}\n\nCurrent URL: ${window.location.pathname}\n\nNote: Make sure the markdown file exists in the correct content directory`);
-            return;
+        if (!contentPath) {
+          setError(`Unknown content type: ${pathType}\n\nCurrent URL: ${pathname}`);
+          return;
         }
 
-        console.log('Fetching from:', contentPath);
-        
         const response = await fetch(contentPath);
         if (!response.ok) {
           throw new Error(`Failed to fetch content: ${response.status} ${response.statusText}\nPath: ${contentPath}`);
@@ -64,8 +57,10 @@ const MarkdownContentPage = ({ contentType = '' }) => {
       }
     };
 
+    setContent('');
     fetchContent();
-  }, [params, contentType]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [pathname, contentType, preloaded]);
 
   if (error) {
     return (

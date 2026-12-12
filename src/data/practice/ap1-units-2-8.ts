@@ -167,15 +167,15 @@ $$`,
     {
       id: 'ap1-u4-003',
       stem: m`A $0.15\ \text{kg}$ baseball moving at $40\ \text{m/s}$ is hit straight back toward the pitcher at $50\ \text{m/s}$. What is the magnitude of the impulse the bat gives the ball?`,
-      choices: [m`$1.5\ \text{N·s}$`, m`$6.0\ \text{N·s}$`, m`$7.5\ \text{N·s}$`, m`$13.5\ \text{N·s}$`],
+      choices: [m`$1.5\ \text{N}\cdot \text{s}$`, m`$6.0\ \text{N}\cdot \text{s}$`, m`$7.5\ \text{N}\cdot \text{s}$`, m`$13.5\ \text{N}\cdot \text{s}$`],
       answer: 3,
       explanation: m`Impulse equals the change in momentum. The direction reverses, so the velocities have opposite signs:
 
 $$
-J = m\,\Delta v = (0.15)\bigl(50 - (-40)\bigr) = 13.5\ \text{N·s}
+J = m\,\Delta v = (0.15)\bigl(50 - (-40)\bigr) = 13.5\ \text{N}\cdot \text{s}
 $$
 
-$1.5\ \text{N·s}$ comes from subtracting the speeds and ignoring the change of direction.`,
+$1.5\ \text{N}\cdot \text{s}$ comes from subtracting the speeds and ignoring the change of direction.`,
       reviewed: false,
     },
     {
@@ -211,15 +211,15 @@ The lighter skater moves faster.`,
     {
       id: 'ap1-u5-001',
       stem: m`A $40\ \text{N}$ force is applied to the end of a $0.25\ \text{m}$ wrench. The force makes an angle of $30^\circ$ with the wrench handle. What is the magnitude of the torque about the bolt?`,
-      choices: [m`$5.0\ \text{N·m}$`, m`$8.7\ \text{N·m}$`, m`$10\ \text{N·m}$`, m`$160\ \text{N·m}$`],
+      choices: [m`$5.0\ \text{N}\cdot \text{m}$`, m`$8.7\ \text{N}\cdot \text{m}$`, m`$10\ \text{N}\cdot \text{m}$`, m`$160\ \text{N}\cdot \text{m}$`],
       answer: 0,
       explanation: m`Only the component of force perpendicular to the lever arm produces torque:
 
 $$
-\tau = rF\sin\theta = (0.25)(40)\sin 30^\circ = 5.0\ \text{N·m}
+\tau = rF\sin\theta = (0.25)(40)\sin 30^\circ = 5.0\ \text{N}\cdot \text{m}
 $$
 
-$10\ \text{N·m}$ is the torque if the force were perpendicular to the handle; $8.7\ \text{N·m}$ uses $\cos 30^\circ$.`,
+$10\ \text{N}\cdot \text{m}$ is the torque if the force were perpendicular to the handle; $8.7\ \text{N}\cdot \text{m}$ uses $\cos 30^\circ$.`,
       reviewed: false,
     },
     {
@@ -250,7 +250,7 @@ $$`,
     },
     {
       id: 'ap1-u5-004',
-      stem: m`A disk with rotational inertia $0.50\ \text{kg·m}^2$ about its axle has a net torque of $2.0\ \text{N·m}$ applied to it. What is its angular acceleration?`,
+      stem: m`A disk with rotational inertia $0.50\ \text{kg}\cdot \text{m}^2$ about its axle has a net torque of $2.0\ \text{N}\cdot \text{m}$ applied to it. What is its angular acceleration?`,
       choices: [m`$0.25\ \text{rad/s}^2$`, m`$1.0\ \text{rad/s}^2$`, m`$2.5\ \text{rad/s}^2$`, m`$4.0\ \text{rad/s}^2$`],
       answer: 3,
       explanation: m`Newton's second law for rotation, $\tau_{\text{net}} = I\alpha$:
@@ -273,7 +273,7 @@ $$`,
   'unit-6-energy-and-momentum-of-rotating-systems': [
     {
       id: 'ap1-u6-001',
-      stem: m`A flywheel with rotational inertia $2.0\ \text{kg·m}^2$ spins at $3.0\ \text{rad/s}$. What is its rotational kinetic energy?`,
+      stem: m`A flywheel with rotational inertia $2.0\ \text{kg}\cdot \text{m}^2$ spins at $3.0\ \text{rad/s}$. What is its rotational kinetic energy?`,
       choices: [m`$3.0\ \text{J}$`, m`$6.0\ \text{J}$`, m`$9.0\ \text{J}$`, m`$18\ \text{J}$`],
       answer: 2,
       explanation: m`$$
@@ -304,7 +304,7 @@ $$`,
     },
     {
       id: 'ap1-u6-004',
-      stem: m`A disk with rotational inertia $0.40\ \text{kg·m}^2$ spins at $10\ \text{rad/s}$ on a frictionless axle. An identical, non-rotating disk is dropped onto it, on the same axle, and the two stick together. What is their final angular speed?`,
+      stem: m`A disk with rotational inertia $0.40\ \text{kg}\cdot \text{m}^2$ spins at $10\ \text{rad/s}$ on a frictionless axle. An identical, non-rotating disk is dropped onto it, on the same axle, and the two stick together. What is their final angular speed?`,
       choices: [m`$2.5\ \text{rad/s}$`, m`$5.0\ \text{rad/s}$`, m`$10\ \text{rad/s}$`, m`$20\ \text{rad/s}$`],
       answer: 1,
       explanation: m`Angular momentum is conserved: $I\omega_0 = (2I)\omega_f$, so

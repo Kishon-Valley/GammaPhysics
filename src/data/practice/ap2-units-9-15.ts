@@ -394,11 +394,11 @@ $$`,
   'unit-15-modern-physics': [
     {
       id: 'ap2-u15-001',
-      stem: m`What is the energy of a photon of green light with a wavelength of $500\ \text{nm}$? (Use $hc = 1240\ \text{eV·nm}$.)`,
+      stem: m`What is the energy of a photon of green light with a wavelength of $500\ \text{nm}$? (Use $hc = 1240\ \text{eV}\cdot \text{nm}$.)`,
       choices: [m`$0.40\ \text{eV}$`, m`$2.5\ \text{eV}$`, m`$4.0\ \text{eV}$`, m`$620\ \text{eV}$`],
       answer: 1,
       explanation: m`$$
-E = \frac{hc}{\lambda} = \frac{1240\ \text{eV·nm}}{500\ \text{nm}} \approx 2.5\ \text{eV}
+E = \frac{hc}{\lambda} = \frac{1240\ \text{eV}\cdot \text{nm}}{500\ \text{nm}} \approx 2.5\ \text{eV}
 $$`,
       reviewed: false,
     },

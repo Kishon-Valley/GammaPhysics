@@ -178,13 +178,13 @@ c) Calculate the specific rotation at 20°C.
 
 **Solution**:
 a) Concentration:
-   $$c = \frac{20^\circ}{66.5^\circ/\text{dm·g/mL} \times 1\text{ dm}} = 0.301\text{ g/mL}$$
+   $$c = \frac{20^\circ}{66.5^\circ/\text{dm}\cdot \text{g/mL} \times 1\text{ dm}} = 0.301\text{ g/mL}$$
 
 b) Complete rotations:
    $$N = \frac{\theta}{90^\circ} = \frac{20^\circ}{90^\circ} = 0.22\text{ rotations}$$
 
 c) Specific rotation:
-   $$[\alpha]_D^{20} = \frac{\alpha}{l \times c} = 66.5^\circ\text{ /dm·g/mL}$$
+   $$[\alpha]_D^{20} = \frac{\alpha}{l \times c} = 66.5^\circ\text{ /dm}\cdot \text{g/mL}$$
 
 ### Problem 5: Stress Birefringence
 

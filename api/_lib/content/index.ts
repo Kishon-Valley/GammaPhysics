@@ -7,6 +7,8 @@
 // explanation. PASS_SHOW_DRAFTS=true serves drafts too, for preview builds only.
 
 import { AP1_U1 } from './ap1-u1.js';
+import { AP1_U2_U8 } from './ap1-u2-u8.js';
+import { AP2_U9_U15 } from './ap2-u9-u15.js';
 
 export interface PassMcq {
   id: string;
@@ -20,9 +22,15 @@ export interface PassMcq {
   reviewed: boolean;
 }
 
+function withCourse(course: string, byUnit: Record<string, PassMcq[]>): Record<string, PassMcq[]> {
+  return Object.fromEntries(Object.entries(byUnit).map(([unit, items]) => [`${course}/${unit}`, items]));
+}
+
 /** Keyed by `${course}/${unit}`, using the slugs in src/data/apCourses.ts. */
 const BANK: Record<string, PassMcq[]> = {
   'ap-physics-1/unit-1-kinematics': AP1_U1,
+  ...withCourse('ap-physics-1', AP1_U2_U8),
+  ...withCourse('ap-physics-2', AP2_U9_U15),
 };
 
 function visible(items: PassMcq[]): PassMcq[] {

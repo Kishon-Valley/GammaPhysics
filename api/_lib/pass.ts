@@ -156,14 +156,85 @@ export function isValidPurchase(session: Stripe.Checkout.Session): boolean {
   return true;
 }
 
-export async function hasPurchased(email: string): Promise<boolean> {
+/** This email's paid, unrefunded purchase of the pass, or null. */
+export async function findPurchase(email: string): Promise<Stripe.Checkout.Session | null> {
   const sessions = await stripe().checkout.sessions.list({
     customer_details: { email },
     status: 'complete',
     limit: 20,
     expand: ['data.payment_intent.latest_charge'],
   });
-  return sessions.data.some(isValidPurchase);
+  return sessions.data.find(isValidPurchase) ?? null;
+}
+
+export async function hasPurchased(email: string): Promise<boolean> {
+  return (await findPurchase(email)) !== null;
+}
+
+// ---------- rate limits for sign-in emails ----------
+//
+// There is no database, so the per-email limit is stored on the buyer's Stripe
+// Customer (Checkout always creates one) as metadata:
+//   gp_login_last = unix seconds of the last sign-in email
+//   gp_login_day  = "YYYY-MM-DD:count" (UTC day)
+// Only buyers ever get emails, so only buyers need a record.
+
+export const LOGIN_EMAIL_COOLDOWN_SECONDS = 120;
+export const LOGIN_EMAILS_PER_DAY = 5;
+
+/**
+ * True if a sign-in email may be sent for this purchase now, and records it.
+ * Fails open (returns true) if there is no customer to record against, so a
+ * real buyer can always restore; Stripe errors are left to the caller.
+ */
+export async function reserveLoginEmail(purchase: Stripe.Checkout.Session): Promise<boolean> {
+  const id = typeof purchase.customer === 'string' ? purchase.customer : purchase.customer?.id;
+  if (!id) return true;
+  const customer = await stripe().customers.retrieve(id);
+  if ('deleted' in customer && customer.deleted) return true;
+
+  const now = Math.floor(Date.now() / 1000);
+  const last = Number(customer.metadata?.gp_login_last ?? 0) || 0;
+  if (now - last < LOGIN_EMAIL_COOLDOWN_SECONDS) return false;
+
+  const today = new Date(now * 1000).toISOString().slice(0, 10);
+  const [day, countText] = (customer.metadata?.gp_login_day ?? '').split(':');
+  const count = day === today ? Number(countText) || 0 : 0;
+  if (count >= LOGIN_EMAILS_PER_DAY) return false;
+
+  await stripe().customers.update(id, {
+    metadata: { gp_login_last: String(now), gp_login_day: `${today}:${count + 1}` },
+  });
+  return true;
+}
+
+// Per-IP limit, kept in memory. Best effort: each warm serverless instance
+// counts separately and the count resets on a cold start. Its job is to stop
+// one client hammering the endpoint (and Stripe); the per-email limit above
+// is what protects a buyer's inbox.
+const IP_LIMIT = 10;
+const IP_WINDOW_MS = 10 * 60 * 1000;
+const ipHits = new Map<string, number[]>();
+
+export function clientIp(request: Request): string {
+  const forwarded = request.headers.get('x-forwarded-for')?.split(',')[0]?.trim();
+  return forwarded || request.headers.get('x-real-ip') || 'unknown';
+}
+
+/** Records a request from this IP; false once it has made IP_LIMIT requests in the window. */
+export function ipAllowed(ip: string, now = Date.now()): boolean {
+  const recent = (ipHits.get(ip) ?? []).filter((t) => now - t < IP_WINDOW_MS);
+  if (recent.length >= IP_LIMIT) {
+    ipHits.set(ip, recent);
+    return false;
+  }
+  recent.push(now);
+  ipHits.set(ip, recent);
+  if (ipHits.size > 5000) {
+    // Drop the oldest entries so memory stays bounded.
+    for (const key of [...ipHits.keys()].slice(0, 1000)) ipHits.delete(key);
+  }
+  return true;
 }
 
 // ---------- email ----------

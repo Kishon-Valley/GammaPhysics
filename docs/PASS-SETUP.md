@@ -17,7 +17,7 @@ Sales stay **closed** until `PASS_SALES_OPEN=true`. While closed, `/ap-physics-p
 2. Copy the price ID (`price_...`).
 3. Go to Developers → API keys and copy the **secret key**.
    - For testing, use `sk_test_...`.
-   - In production, use `sk_live_...`, or better, a restricted key with write access to Checkout Sessions and read access to PaymentIntents and Charges.
+   - In production, use `sk_live_...`, or better, a restricted key with write access to Checkout Sessions and **Customers**, and read access to PaymentIntents and Charges. (Customers write access is for the sign-in email rate limit below. Without it the limit can't be stored and fails open: buyers can still sign in, but the per-email limit is off.)
 4. (Optional) Turn on **Stripe Tax** and set `STRIPE_AUTOMATIC_TAX=true`.
    - US states tax digital products differently.
    - A small seller is usually below every state's registration threshold, but check this with an accountant.
@@ -48,9 +48,18 @@ Redeploy after changing variables.
 - [ ] Do a test purchase in Stripe test mode with card `4242 4242 4242 4242`.
   - You should land on `/pass` as signed in.
   - Sign out, then use `/pass/restore`. The email should arrive and its link should sign you in.
+  - Ask again straight away: the page says "sent" but no second email arrives (2-minute cooldown). The test customer in Stripe should now show `gp_login_last` and `gp_login_day` metadata.
 - [ ] Refund the test payment in Stripe, then sign in by email again. The refunded purchase should no longer be found.
 - [ ] Switch the keys and price ID to live mode, set `PASS_SALES_OPEN=true` in Production, and redeploy.
 - [ ] Make one real purchase yourself, then refund it.
+
+## Sign-in email rate limits
+`/api/pass/restore` limits sign-in emails so nobody can flood a buyer's inbox. There are no new environment variables.
+- **Per buyer:** at most one email every 2 minutes and 5 per UTC day. With no database, these counts are stored on the buyer's Stripe Customer as metadata (`gp_login_last`, `gp_login_day`). You can see or clear them in the Stripe Dashboard under the customer's Metadata.
+- **When a buyer is limited**, the page still says the link was sent (so the form never reveals who bought). The previous link keeps working for 30 minutes, and they can try again after the cooldown.
+- **Per IP:** 10 requests per 10 minutes, then the endpoint answers 429 and the form shows its generic error. This is held in memory, so it is best effort: each warm serverless instance counts separately and resets on a cold start. It reduces hammering of Stripe; the per-buyer limit is what protects inboxes.
+- **If Stripe can't read or write the metadata** (for example, a restricted key without Customers access), the email is sent anyway and the error is logged. A real buyer is never locked out by a misconfiguration.
+- The limits are constants in `api/_lib/pass.ts` (`LOGIN_EMAIL_COOLDOWN_SECONDS`, `LOGIN_EMAILS_PER_DAY`, `IP_LIMIT`, `IP_WINDOW_MS`).
 
 ## Refunds
 Refund in the Stripe Dashboard. A refunded or disputed purchase can no longer be restored by email. A cookie already set on the buyer's device keeps working until it expires, so if that matters, rotate `PASS_SECRET`.

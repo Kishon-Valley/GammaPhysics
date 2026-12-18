@@ -775,25 +775,33 @@ const ConceptCard: React.FC<ConceptCardProps> = ({ concept, isExpanded, onToggle
       className="overflow-hidden bg-white rounded-xl shadow-lg transition-all hover:shadow-xl"
     >
       <div className="p-6">
-        <div 
-          className="flex justify-between items-center cursor-pointer"
-          onClick={onToggle}
-        >
-          <div className="flex items-center">
-            <concept.icon className="mr-3 w-8 h-8 text-blue-600" />
-            <h2 className="text-2xl font-bold text-gray-900">{concept.title}</h2>
-          </div>
-          {isExpanded ? 
-            <ChevronUp className="w-6 h-6 text-gray-400" /> : 
-            <ChevronDown className="w-6 h-6 text-gray-400" />
-          }
-        </div>
-        
+        <h2 className="text-2xl font-bold text-gray-900">
+          <button
+            type="button"
+            className="flex justify-between items-center w-full text-left cursor-pointer"
+            onClick={onToggle}
+            aria-expanded={isExpanded}
+            aria-controls={`concept-${concept.id}`}
+          >
+            <span className="flex items-center">
+              <concept.icon className="mr-3 w-8 h-8 text-blue-600" aria-hidden="true" />
+              {concept.title}
+            </span>
+            {isExpanded ?
+              <ChevronUp className="w-6 h-6 text-gray-400" aria-hidden="true" /> :
+              <ChevronDown className="w-6 h-6 text-gray-400" aria-hidden="true" />
+            }
+          </button>
+        </h2>
+
         <p className="mt-2 mb-4 text-gray-600">{concept.description}</p>
 
+        {/* Collapsed panels are hidden from keyboard focus and screen readers, not just squashed to height 0. */}
         <motion.div
+          id={`concept-${concept.id}`}
           animate={{ height: isExpanded ? 'auto' : 0 }}
           className="overflow-hidden"
+          style={{ visibility: isExpanded ? 'visible' : 'hidden' }}
         >
           {concept.topics.map((topic) => (
             <div key={topic.title} className="mb-8 last:mb-0">
@@ -831,18 +839,14 @@ const ConceptCard: React.FC<ConceptCardProps> = ({ concept, isExpanded, onToggle
               {/* Key Points */}
               <div className="space-y-2">
                 <h4 className="mb-2 text-sm font-medium text-gray-900">Key Concepts:</h4>
-                {topic.keyPoints.map((point, i) => (
-                  <motion.li
-                    key={i}
-                    initial={{ opacity: 0, x: -20 }}
-                    animate={{ opacity: 1, x: 0 }}
-                    transition={{ delay: i * 0.1 }}
-                    className="flex items-center list-none text-gray-600"
-                  >
-                    <ArrowRight className="flex-shrink-0 mr-2 w-4 h-4 text-blue-600" />
-                    {point}
-                  </motion.li>
-                ))}
+                <ul className="space-y-2">
+                  {topic.keyPoints.map((point, i) => (
+                    <li key={i} className="flex items-center list-none text-gray-600">
+                      <ArrowRight className="flex-shrink-0 mr-2 w-4 h-4 text-blue-600" aria-hidden="true" />
+                      {point}
+                    </li>
+                  ))}
+                </ul>
               </div>
 
               {/* Study Resources */}
@@ -899,29 +903,21 @@ export function ConceptsPage() {
   return (
     <div className="py-12 min-h-screen bg-gradient-to-b from-white to-blue-50">
       <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
-        <motion.div
-          className="mx-auto mb-8 max-w-3xl p-4 bg-amber-50 border border-amber-200 rounded-lg text-center"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-        >
+        {/* Plain elements (no fade-in), so the prerendered page is readable before JavaScript loads. */}
+        <div className="mx-auto mb-8 max-w-3xl p-4 bg-amber-50 border border-amber-200 rounded-lg text-center">
           <p className="text-gray-700">
             Our notes are drafted with AI assistance and checked by people before they are marked <strong>Reviewed</strong>. Every notes page shows its review status. Spotted a mistake, or want to help review? <Link to="/contact" className="text-blue-600 font-medium hover:underline">Contact us</Link>.
           </p>
-        </motion.div>
-        
-        <motion.div 
-          className="mb-12 text-center"
-          initial={{ opacity: 0, y: -20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.2 }}
-        >
+        </div>
+
+        <div className="mb-12 text-center">
           <h1 className="mb-4 text-4xl font-bold text-gray-900">
             Explore Physics Concepts
           </h1>
           <p className="mx-auto max-w-3xl text-xl text-gray-600">
             From fundamental principles to advanced theories, discover physics through interactive learning and real-world applications.
           </p>
-        </motion.div>
+        </div>
 
         <div className="grid grid-cols-1 gap-8">
           {concepts.map((concept) => (

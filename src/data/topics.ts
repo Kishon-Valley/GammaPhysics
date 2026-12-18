@@ -1,8 +1,11 @@
+// Home page "Popular Topics" cards. `href` is the topic's notes hub (indexable,
+// full contents); the older /topic/:id pages are thin and kept out of search.
 export const topics = [
   {
     id: 'mechanics',
     title: 'Classical Mechanics',
     description: 'Learn about motion, forces, and energy in physical systems.',
+    href: '/classical-mechanics',
     image: 'https://images.unsplash.com/photo-1454789476662-53eb23ba5907?auto=format&fit=crop&q=80&w=800',
     simulationAvailable: true
   },
@@ -10,6 +13,7 @@ export const topics = [
     id: 'waves',
     title: 'Waves & Oscillations',
     description: 'Explore wave phenomena, sound, and light behavior.',
+    href: '/content/waves-and-oscillations',
     image: 'https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&q=80&w=800',
     simulationAvailable: true
   },
@@ -17,6 +21,7 @@ export const topics = [
     id: 'quantum',
     title: 'Quantum Physics',
     description: 'Discover the fascinating world of quantum mechanics.',
+    href: '/content/quantum-physics',
     image: 'https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&q=80&w=800',
     simulationAvailable: false
   }

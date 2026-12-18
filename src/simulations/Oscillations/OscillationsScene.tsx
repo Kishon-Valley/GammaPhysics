@@ -18,7 +18,11 @@ interface OscillationsSceneProps {
     gravity: number;
   };
   isPlaying: boolean;
+  // Untyped for now: spring mode (SimpleHarmonicMotion) reports a different shape than the pendulum (see the 2026-12-18 audit).
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   onDataUpdate: (data: any) => void;
+  // The mode <select> hands back a plain string for oscillationType.
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   onParameterChange: (newParams: any) => void;
   showControls?: boolean;
 }
@@ -315,6 +319,7 @@ interface PendulumProps {
     gravity: number;
   };
   isPlaying: boolean;
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any -- shares OscillationsScene's untyped callback
   onDataUpdate: (data: any) => void;
 }
 

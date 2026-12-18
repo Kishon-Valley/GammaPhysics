@@ -697,8 +697,8 @@ export const ConservationLawsScene: React.FC<ConservationLawsSceneProps> = ({
     
     // Get container dimensions
     const containerRect = mountRef.current.getBoundingClientRect();
-    let containerWidth = containerRect.width || 800;
-    let containerHeight = containerRect.height || 500;
+    const containerWidth = containerRect.width || 800;
+    const containerHeight = containerRect.height || 500;
     
     // Camera setup
     const camera = new THREE.PerspectiveCamera(
@@ -726,7 +726,7 @@ export const ConservationLawsScene: React.FC<ConservationLawsSceneProps> = ({
     if ('outputColorSpace' in renderer) {
       renderer.outputColorSpace = THREE.SRGBColorSpace;
     } else if ('outputEncoding' in renderer) {
-      // @ts-ignore - Handle older Three.js versions
+      // @ts-expect-error - outputEncoding only exists in older Three.js versions
       renderer.outputEncoding = THREE.sRGBEncoding;
     }
     

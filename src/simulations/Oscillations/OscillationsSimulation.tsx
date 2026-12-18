@@ -48,7 +48,7 @@ export const OscillationsSimulation = () => {
 
   const timeRef = useRef<number>(0);
 
-  const handleDataUpdate = (newData: any) => {
+  const handleDataUpdate = (newData: typeof simulationData) => {
     timeRef.current += 0.016; // Increment time step
     setSimulationData(newData);
     setTimeSeriesData(prevData => ({

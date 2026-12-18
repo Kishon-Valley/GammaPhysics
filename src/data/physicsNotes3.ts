@@ -195,7 +195,7 @@ export const physicsNotes3 = {
         title: 'Ohm\'s Law and Conductivity',
         content: `Current density relates to electric field via conductivity:
 
-• Ohm\'s law in point form:
+• Ohm's law in point form:
   - J = σE
   - σ is electrical conductivity (S/m)
   - Local relationship at each point in material

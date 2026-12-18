@@ -251,12 +251,12 @@ This quantization explains atomic spectra and particle properties.`
         content: `Coulomb's Law quantifies the electrostatic force between charged particles:
 
 • Vector form:
-  F = k_e \frac{q_1 q_2}{r^2}\hat{r}
+  F = k_e \frac{q_1 q_2}{r^2}hat{r}
   - F: Force vector (newtons)
   - k_e: Coulomb constant (8.99 × 10^9 N·m²/C²)
   - q₁, q₂: Electric charges (coulombs)
   - r: Distance between charges (meters)
-  - \hat{r}: Unit vector pointing from q₁ to q₂
+  - hat{r}: Unit vector pointing from q₁ to q₂
 
 • Scalar form (magnitude only):
   F = k_e \frac{|q_1 q_2|}{r^2}
@@ -295,7 +295,7 @@ Applications in physics and engineering:
 
 Extensions and related concepts:
 
-• Electric field: E = F/q = k_e \frac{q}{r^2}\hat{r}
+• Electric field: E = F/q = k_e \frac{q}{r^2}hat{r}
 • Electric potential: V = k_e \frac{q}{r}
 • Gauss's Law: ∮E·dA = q_enclosed/ε₀
 • Relation to Maxwell's equations in electrodynamics`
@@ -2210,11 +2210,11 @@ The concept of stability is central to understanding the long-term behavior of m
         content: `Linear stability analysis examines the behavior of a nonlinear system near an equilibrium point by approximating it with a linear system. The approach involves:
 
 1. Finding equilibrium points by setting all time derivatives to zero:
-   \dot{\mathbf{x}} = \mathbf{f}(\mathbf{x}) = \mathbf{0}
+   dot{mathbf{x}} = mathbf{f}(mathbf{x}) = mathbf{0}
 
-2. Linearizing the system around an equilibrium point \mathbf{x}_0 using Taylor series expansion:
-   \dot{\mathbf{x}} ≈ \mathbf{f}(\mathbf{x}_0) + \mathbf{J}(\mathbf{x} - \mathbf{x}_0) = \mathbf{J}\mathbf{y}
-   where \mathbf{y} = \mathbf{x} - \mathbf{x}_0 and \mathbf{J} is the Jacobian matrix with elements J_{ij} = ∂f_i/∂x_j evaluated at \mathbf{x}_0
+2. Linearizing the system around an equilibrium point mathbf{x}_0 using Taylor series expansion:
+   dot{mathbf{x}} ≈ mathbf{f}(mathbf{x}_0) + mathbf{J}(mathbf{x} - mathbf{x}_0) = mathbf{J}mathbf{y}
+   where mathbf{y} = mathbf{x} - mathbf{x}_0 and mathbf{J} is the Jacobian matrix with elements J_{ij} = ∂f_i/∂x_j evaluated at mathbf{x}_0
 
 3. Analyzing the eigenvalues λ_i of the Jacobian matrix:
    - If all eigenvalues have negative real parts: asymptotically stable
@@ -2222,10 +2222,10 @@ The concept of stability is central to understanding the long-term behavior of m
    - If the largest real part is zero: further analysis needed
 
 4. For conservative mechanical systems, the linearized equations often take the form:
-   \ddot{\mathbf{q}} + \mathbf{K}\mathbf{q} = \mathbf{0}
-   where \mathbf{K} is a stiffness matrix
+   ddot{mathbf{q}} + mathbf{K}mathbf{q} = mathbf{0}
+   where mathbf{K} is a stiffness matrix
 
-The general solution to the linearized system is a superposition of terms like e^{λt}\mathbf{v}, where λ is an eigenvalue and \mathbf{v} is the corresponding eigenvector.
+The general solution to the linearized system is a superposition of terms like e^{λt}mathbf{v}, where λ is an eigenvalue and mathbf{v} is the corresponding eigenvector.
 
 Linear stability analysis is particularly useful for mechanical systems operating near equilibrium points, such as vibrating structures, control systems, and small oscillations of pendulums.`
       },
@@ -2234,15 +2234,15 @@ Linear stability analysis is particularly useful for mechanical systems operatin
         content: `Lyapunov stability theory, developed by Russian mathematician Aleksandr Lyapunov, provides a powerful method for analyzing stability without explicitly solving the differential equations of motion.
 
 1. Lyapunov's direct method (second method):
-   - Construct a scalar function V(\mathbf{x}) (Lyapunov function) that measures the "energy" or "distance" from equilibrium
-   - If V(\mathbf{x}) > 0 for all \mathbf{x} ≠ \mathbf{x}_0 and V(\mathbf{x}_0) = 0
-   - And \dot{V}(\mathbf{x}) ≤ 0 along system trajectories
+   - Construct a scalar function V(mathbf{x}) (Lyapunov function) that measures the "energy" or "distance" from equilibrium
+   - If V(mathbf{x}) > 0 for all mathbf{x} ≠ mathbf{x}_0 and V(mathbf{x}_0) = 0
+   - And dot{V}(mathbf{x}) ≤ 0 along system trajectories
    - Then the equilibrium is stable
-   - If additionally \dot{V}(\mathbf{x}) < 0 for all \mathbf{x} ≠ \mathbf{x}_0, the equilibrium is asymptotically stable
+   - If additionally dot{V}(mathbf{x}) < 0 for all mathbf{x} ≠ mathbf{x}_0, the equilibrium is asymptotically stable
 
 2. Common Lyapunov function candidates:
    - For mechanical systems: total energy (kinetic + potential)
-   - For linear systems: quadratic forms \mathbf{x}^T\mathbf{P}\mathbf{x} where \mathbf{P} is positive definite
+   - For linear systems: quadratic forms mathbf{x}^Tmathbf{P}mathbf{x} where mathbf{P} is positive definite
    - For nonlinear systems: various problem-specific functions
 
 3. Lyapunov's indirect method:
@@ -2303,17 +2303,17 @@ Example: Inverted pendulum
 
 The equations of motion for a simple inverted pendulum are:
 
-\ddot{\theta} - (g/l)\sin\theta = 0
+ddot{\theta} - (g/l)sin\theta = 0
 
 Linearizing around the unstable equilibrium θ = 0:
 
-\ddot{\theta} - (g/l)\theta = 0
+ddot{\theta} - (g/l)\theta = 0
 
 The characteristic equation is λ² - g/l = 0, with eigenvalues λ = ±√(g/l).
 Since one eigenvalue is positive, the equilibrium is unstable.
 
 A suitable Lyapunov function for the stable downward position (θ = π) would be the total energy:
-V = (1/2)ml²\dot{\theta}² - mgl\cos\theta + mgl
+V = (1/2)ml²dot{\theta}² - mglcos\theta + mgl
 
 This function is positive definite near θ = π and its time derivative is zero, confirming stability.`
       }
@@ -3950,22 +3950,22 @@ Understanding the distinction between standing and traveling waves is essential 
         title: 'Mathematical Description',
         content: `Harmonic waves are sinusoidal waves that represent the simplest solutions to the linear wave equation. They can be expressed mathematically as:
 
-y(x,t) = A\sin(kx - \omega t + \phi)
+y(x,t) = Asin(kx - omega t + phi)
 
 where:
 - y(x,t) is the displacement at position x and time t
 - A is the amplitude (maximum displacement from equilibrium)
-- k = 2\pi/\lambda is the wavenumber (\lambda is the wavelength)
-- \omega = 2\pi f is the angular frequency (f is the frequency)
-- \phi is the phase constant
+- k = 2pi/lambda is the wavenumber (lambda is the wavelength)
+- omega = 2pi f is the angular frequency (f is the frequency)
+- phi is the phase constant
 
 Alternative forms include:
-- Using cosine: y(x,t) = A\cos(kx - \omega t + \phi')
-- Complex exponential: y(x,t) = Re[Ae^{i(kx - \omega t + \phi)}]
+- Using cosine: y(x,t) = Acos(kx - omega t + phi')
+- Complex exponential: y(x,t) = Re[Ae^{i(kx - omega t + phi)}]
 
-The wave propagates in the positive x-direction with phase velocity v_p = \omega/k. For propagation in the negative x-direction, the equation becomes:
+The wave propagates in the positive x-direction with phase velocity v_p = omega/k. For propagation in the negative x-direction, the equation becomes:
 
-y(x,t) = A\sin(kx + \omega t + \phi)`
+y(x,t) = Asin(kx + omega t + phi)`
       },
       {
         title: 'Properties and Parameters',
@@ -3976,23 +3976,23 @@ y(x,t) = A\sin(kx + \omega t + \phi)`
    - Determines the energy carried by the wave (proportional to A²)
    - Remains constant for an ideal harmonic wave in a non-dissipative medium
 
-2. Wavelength (\lambda) and Wavenumber (k):
+2. Wavelength (lambda) and Wavenumber (k):
    - Wavelength: spatial period of the wave (distance between adjacent crests)
-   - Wavenumber: k = 2\pi/\lambda (spatial frequency, radians per unit length)
+   - Wavenumber: k = 2pi/lambda (spatial frequency, radians per unit length)
    - Determines the spatial scale of the wave pattern
 
-3. Frequency (f) and Angular Frequency (\omega):
+3. Frequency (f) and Angular Frequency (omega):
    - Frequency: number of oscillations per unit time (Hz)
-   - Angular frequency: \omega = 2\pi f (radians per unit time)
+   - Angular frequency: omega = 2pi f (radians per unit time)
    - Determines the temporal scale of the wave pattern
 
-4. Phase (\phi):
+4. Phase (phi):
    - Determines the initial condition of the wave at t = 0 and x = 0
    - Shift in phase corresponds to a shift in the wave pattern
    - Phase differences are important when considering wave interference
 
 5. Wave Speed (v):
-   - Phase velocity: v_p = \omega/k = \lambda f
+   - Phase velocity: v_p = omega/k = lambda f
    - Depends on the medium properties
    - For mechanical waves: v = √(elastic property/inertial property)
    - For electromagnetic waves in vacuum: v = c (speed of light)`
@@ -4026,19 +4026,19 @@ y(x,t) = A\sin(kx + \omega t + \phi)`
         content: `Harmonic waves appear in many physical systems:
 
 1. Mechanical Waves:
-   - Transverse waves on a string: y(x,t) = A\sin(kx - \omega t), where v = √(T/μ)
+   - Transverse waves on a string: y(x,t) = Asin(kx - omega t), where v = √(T/μ)
      (T = tension, μ = linear mass density)
-   - Sound waves in air: p(x,t) = p_0 + A\sin(kx - \omega t), where v = √(B/ρ)
+   - Sound waves in air: p(x,t) = p_0 + Asin(kx - omega t), where v = √(B/ρ)
      (p_0 = ambient pressure, B = bulk modulus, ρ = density)
 
 2. Electromagnetic Waves:
-   - Electric field: E(x,t) = E_0\sin(kx - \omega t)
-   - Magnetic field: B(x,t) = B_0\sin(kx - \omega t)
+   - Electric field: E(x,t) = E_0sin(kx - omega t)
+   - Magnetic field: B(x,t) = B_0sin(kx - omega t)
    - Propagate at speed c in vacuum
    - Electric and magnetic fields are perpendicular to each other and to the direction of propagation
 
 3. Water Waves:
-   - Small amplitude surface waves: η(x,t) = A\sin(kx - \omega t)
+   - Small amplitude surface waves: η(x,t) = Asin(kx - omega t)
    - Deep water dispersion relation: ω² = gk
    - Shallow water: v = √(gh) (h = water depth)
 
@@ -4061,7 +4061,7 @@ y(x,t) = A\sin(kx + \omega t + \phi)`
    - Dispersion relation: ω = ω(k) is not linear
 
 3. Extensions to Harmonic Wave Theory:
-   - Damped harmonic waves: y(x,t) = Ae^{-γx}\sin(kx - ωt)
+   - Damped harmonic waves: y(x,t) = Ae^{-γx}sin(kx - ωt)
    - Nonlinear waves: solutions to nonlinear wave equations (solitons, shock waves)
    - Evanescent waves: exponentially decaying waves in forbidden regions
 
@@ -4400,21 +4400,21 @@ The complex and frequency-dependent nature of impedance is essential for underst
 
 1. Kirchhoff Integral Theorem:
    - For a monochromatic wave with complex amplitude ψ:
-   - ψ(P) = -\frac{1}{4π}\oint_S [ψ\frac{∂G}{∂n} - G\frac{∂ψ}{∂n}] dS
+   - ψ(P) = -\frac{1}{4π}oint_S [ψ\frac{∂G}{∂n} - G\frac{∂ψ}{∂n}] dS
    - Where G = \frac{e^{ikr}}{r} is the Green's function representing a spherical wave
    - S is a closed surface containing point P
    - ∂/∂n denotes the normal derivative at the surface
 
 2. Huygens-Fresnel Principle:
    - The amplitude at point P due to a wavefront Σ is:
-   - ψ(P) = \frac{i}{λ}\int_Σ ψ(Q)\frac{e^{ikr}}{r}\cos(θ) dS
+   - ψ(P) = \frac{i}{λ}int_Σ ψ(Q)\frac{e^{ikr}}{r}cos(θ) dS
    - Where r is the distance from a point Q on the wavefront to point P
    - θ is the angle between the normal to Σ at Q and the line QP
-   - The factor \cos(θ) is the obliquity factor added by Fresnel
+   - The factor cos(θ) is the obliquity factor added by Fresnel
 
 3. Rayleigh-Sommerfeld Diffraction Formula:
    - A more accurate formulation that resolves inconsistencies in the Kirchhoff theory:
-   - ψ(P) = \frac{1}{2π}\int_Σ ψ(Q)\frac{∂}{∂n}(\frac{e^{ikr}}{r}) dS
+   - ψ(P) = \frac{1}{2π}int_Σ ψ(Q)\frac{∂}{∂n}(\frac{e^{ikr}}{r}) dS
    - This formulation satisfies the boundary conditions more precisely`
       },
       {
@@ -4535,28 +4535,28 @@ Huygens' Principle remains a powerful conceptual and mathematical tool for under
 
 1. Huygens-Fresnel Principle:
    - The amplitude at observation point P is given by:
-   - U(P) = \frac{A}{i\lambda}\int_\Sigma \frac{e^{ikr}}{r}\cos(\theta) dS
+   - U(P) = \frac{A}{ilambda}int_Sigma \frac{e^{ikr}}{r}cos(\theta) dS
    - Where:
      * A is a constant
-     * \lambda is the wavelength
-     * k = 2\pi/\lambda is the wavenumber
+     * lambda is the wavelength
+     * k = 2pi/lambda is the wavenumber
      * r is the distance from a point on the aperture to P
      * \theta is the angle between the normal to the aperture and the line to P
-     * \Sigma is the aperture surface
+     * Sigma is the aperture surface
 
 2. Kirchhoff's Diffraction Formula:
-   - U(P) = \frac{1}{4\pi}\oint_S \left[U\frac{\partial G}{\partial n} - G\frac{\partial U}{\partial n}\right] dS
+   - U(P) = \frac{1}{4pi}oint_S left[U\frac{partial G}{partial n} - G\frac{partial U}{partial n}\right] dS
    - Where:
      * U is the wave amplitude
      * G = \frac{e^{ikr}}{r} is the Green's function
-     * \partial/\partial n is the normal derivative
+     * partial/partial n is the normal derivative
      * S is a closed surface containing P
 
 3. Fraunhofer Diffraction (Far-field):
    - For a single slit of width a:
-   - I(\theta) = I_0 \left(\frac{\sin\alpha}{\alpha}\right)^2 where \alpha = \frac{\pi a \sin\theta}{\lambda}
+   - I(\theta) = I_0 left(\frac{sinalpha}{alpha}\right)^2 where alpha = \frac{pi a sin\theta}{lambda}
    - For a circular aperture of diameter D:
-   - I(\theta) = I_0 \left(\frac{2J_1(x)}{x}\right)^2 where x = \frac{\pi D \sin\theta}{\lambda}
+   - I(\theta) = I_0 left(\frac{2J_1(x)}{x}\right)^2 where x = \frac{pi D sin\theta}{lambda}
    - J_1 is the first-order Bessel function of the first kind
 
 4. Fresnel Diffraction (Near-field):
@@ -4570,25 +4570,25 @@ Huygens' Principle remains a powerful conceptual and mathematical tool for under
 
 1. Single-Slit Diffraction:
    - Central maximum flanked by secondary maxima of decreasing intensity
-   - Minima occur at angles where \sin\theta = m\lambda/a (m = ±1, ±2, ...)
+   - Minima occur at angles where sin\theta = mlambda/a (m = ±1, ±2, ...)
    - Width of central maximum inversely proportional to slit width
-   - Angular width of central maximum ≈ 2\lambda/a
+   - Angular width of central maximum ≈ 2lambda/a
 
 2. Double-Slit Diffraction:
    - Combines single-slit diffraction with two-source interference
    - Envelope follows single-slit pattern
    - Fine interference fringes within this envelope
-   - Interference maxima at \sin\theta = m\lambda/d (m = 0, ±1, ±2, ...)
-   - Diffraction minima at \sin\theta = m\lambda/a (m = ±1, ±2, ...)
+   - Interference maxima at sin\theta = mlambda/d (m = 0, ±1, ±2, ...)
+   - Diffraction minima at sin\theta = mlambda/a (m = ±1, ±2, ...)
 
 3. Circular Aperture Diffraction:
    - Creates Airy disk pattern: bright central disk surrounded by concentric rings
-   - First minimum occurs at \sin\theta = 1.22\lambda/D
+   - First minimum occurs at sin\theta = 1.22lambda/D
    - Defines resolution limit in optical instruments (Rayleigh criterion)
 
 4. Diffraction Gratings:
    - Multiple regularly spaced slits or reflective grooves
-   - Sharp principal maxima at \sin\theta = m\lambda/d (m = 0, ±1, ±2, ...)
+   - Sharp principal maxima at sin\theta = mlambda/d (m = 0, ±1, ±2, ...)
    - Higher spectral resolution than single or double slits
    - Used for spectroscopy and wavelength measurement`
       },
@@ -4598,7 +4598,7 @@ Huygens' Principle remains a powerful conceptual and mathematical tool for under
 
 1. Optical Instruments:
    - Determines resolution limits in microscopes and telescopes
-   - Rayleigh criterion: two point sources are resolvable if separated by angle \theta = 1.22\lambda/D
+   - Rayleigh criterion: two point sources are resolvable if separated by angle \theta = 1.22lambda/D
    - Diffraction-limited imaging: best possible resolution for a given aperture size
    - Techniques to overcome diffraction limit: near-field microscopy, super-resolution methods
 
@@ -4610,7 +4610,7 @@ Huygens' Principle remains a powerful conceptual and mathematical tool for under
 
 3. Structure Determination:
    - X-ray diffraction reveals atomic and molecular structure
-   - Bragg's law: n\lambda = 2d\sin\theta
+   - Bragg's law: nlambda = 2dsin\theta
    - Crystallography for determining protein structures
    - Electron and neutron diffraction for material analysis
 
@@ -4629,7 +4629,7 @@ Huygens' Principle remains a powerful conceptual and mathematical tool for under
         content: `Modern understanding of diffraction extends beyond classical wave optics:
 
 1. Quantum Diffraction:
-   - Matter waves exhibit diffraction (de Broglie wavelength \lambda = h/p)
+   - Matter waves exhibit diffraction (de Broglie wavelength lambda = h/p)
    - Electron, neutron, and even molecule diffraction observed
    - Double-slit experiment with single particles demonstrates wave-particle duality
    - Quantum wave function follows same diffraction mathematics as classical waves
@@ -5966,7 +5966,7 @@ Diffraction remains a central concept in wave physics, connecting classical wave
    - Unpolarized: random orientation (e.g., thermal sources)
 
 2. Mathematical Description:
-   - General form: ℒ(z,t) = ℒₓ cos(kz-ωt+δₓ) êₓ + ℒᵧ cos(kz-ωt+δᵧ) êᵧ
+   - General form: ℒ(z,t) = ℒₓ\u00A0cos(kz-ωt+δₓ)\u00A0êₓ + ℒᵧ\u00A0cos(kz-ωt+δᵧ)\u00A0êᵧ
    - Linear polarization: δₓ = δᵧ or δₓ = δᵧ + π
    - Circular polarization: ℒₓ = ℒᵧ and δₓ - δᵧ = ±π/2
    - Right-handed: δₓ - δᵧ = -π/2

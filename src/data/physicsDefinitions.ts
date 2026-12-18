@@ -38,28 +38,28 @@ export const physicsDefinitions = {
     title: 'Central Force Motion',
     category: 'Mechanics',
     definition: 'The motion of a particle under the influence of a force directed toward a fixed point, with magnitude dependent only on the distance from that point.',
-    formula: 'F = F(r)\hat{r}',
+    formula: 'F = F(r)hat{r}',
     hasNotes: true
   },
   'Chaos in Dynamical Systems': {
     title: 'Chaos in Dynamical Systems',
     category: 'Mechanics',
     definition: 'The study of systems whose behavior is highly sensitive to initial conditions, exhibiting complex, unpredictable patterns despite deterministic underlying rules.',
-    formula: 'λ = \lim_{t \to \infty} \frac{1}{t} \ln \frac{|\delta Z(t)|}{|\delta Z_0|}',
+    formula: 'λ = lim_{t \to infty} \frac{1}{t} ln \frac{|delta Z(t)|}{|delta Z_0|}',
     hasNotes: true
   },
   'D\'Alembert\'s Principle': {
     title: 'D\'Alembert\'s Principle',
     category: 'Mechanics',
     definition: 'A reformulation of Newton\'s laws that incorporates constraints and transforms dynamics problems into equivalent statics problems.',
-    formula: '\sum_i (F_i - m_i a_i) \cdot \delta r_i = 0',
+    formula: 'sum_i (F_i - m_i a_i) cdot delta r_i = 0',
     hasNotes: true
   },
   'Field Theory Preliminaries': {
     title: 'Field Theory Preliminaries',
     category: 'Mechanics',
     definition: 'The conceptual and mathematical framework for transitioning from discrete particle systems to continuous fields, forming the foundation for classical and quantum field theories.',
-    formula: '\mathcal{L} = \int L(\phi, \partial_\mu \phi) d^3x',
+    formula: 'mathcal{L} = int L(phi, partial_mu phi) d^3x',
     hasNotes: true
   },
   'Hamilton-Jacobi Theory': {
@@ -115,7 +115,7 @@ export const physicsDefinitions = {
     title: 'Small Oscillations and Normal Modes',
     category: 'Mechanics',
     definition: 'The study of vibrations in systems with multiple degrees of freedom, focusing on coupled oscillators and their characteristic patterns.',
-    formula: 'M\ddot{x} + Kx = 0',
+    formula: 'Mddot{x} + Kx = 0',
     hasNotes: true
   },
   'Special Relativity': {
@@ -129,7 +129,7 @@ export const physicsDefinitions = {
     title: 'Stability of Motion',
     category: 'Mechanics',
     definition: 'The study of how dynamical systems respond to small perturbations, determining whether the system returns to, remains near, or deviates from its original state.',
-    formula: '\dot{\mathbf{x}} = \mathbf{A}\mathbf{x}',
+    formula: 'dot{mathbf{x}} = mathbf{A}mathbf{x}',
     hasNotes: true
   },
   'Torque': {
@@ -157,42 +157,42 @@ export const physicsDefinitions = {
     title: 'Diffraction',
     category: 'Waves',
     definition: 'The bending of waves around obstacles or through openings, resulting in the spreading of waves into regions that would otherwise be in shadow.',
-    formula: '\sin \theta = \frac{m\lambda}{d}',
+    formula: 'sin \theta = \frac{mlambda}{d}',
     hasNotes: true
   },
   'Dispersion Relation': {
     title: 'Dispersion Relation',
     category: 'Waves',
     definition: 'The mathematical function that relates the frequency or angular frequency of a wave to its wavenumber or wave vector, characterizing how waves propagate through a medium.',
-    formula: '\omega = \omega(k)',
+    formula: 'omega = omega(k)',
     hasNotes: true
   },
   'Phase & Group Velocity': {
     title: 'Phase & Group Velocity',
     category: 'Waves',
     definition: 'Phase velocity is the speed at which the phase of a wave propagates in space, while group velocity is the speed at which the overall envelope or energy of a wave travels.',
-    formula: 'v_p = \omega/k, v_g = d\omega/dk',
+    formula: 'v_p = omega/k, v_g = domega/dk',
     hasNotes: true
   },
   'Standing vs. Traveling Waves': {
     title: 'Standing vs. Traveling Waves',
     category: 'Waves',
     definition: 'Traveling waves propagate through space transferring energy, while standing waves oscillate in fixed positions with nodes (zero amplitude) and antinodes (maximum amplitude).',
-    formula: 'y_{traveling}(x,t) = A\sin(kx-\omega t), y_{standing}(x,t) = 2A\sin(kx)\cos(\omega t)',
+    formula: 'y_{traveling}(x,t) = Asin(kx-omega t), y_{standing}(x,t) = 2Asin(kx)cos(omega t)',
     hasNotes: true
   },
   'Harmonic Waves': {
     title: 'Harmonic Waves',
     category: 'Waves',
     definition: 'Waves with sinusoidal shape that are solutions to the linear wave equation, characterized by amplitude, wavelength, frequency, and phase.',
-    formula: 'y(x,t) = A\sin(kx-\omega t+\phi)',
+    formula: 'y(x,t) = Asin(kx-omega t+phi)',
     hasNotes: true
   },
   'Wave Impedance': {
     title: 'Wave Impedance',
     category: 'Waves',
     definition: 'A property of a medium that characterizes the relationship between the driving force and the resulting velocity in a wave, affecting wave transmission and reflection at boundaries.',
-    formula: 'Z = \sqrt{T\mu} \text{ (strings)}, Z = \rho c \text{ (acoustic)}, Z = \sqrt{\mu/\varepsilon} \text{ (EM)}',
+    formula: 'Z = sqrt{Tmu} \text{ (strings)}, Z = \rho c \text{ (acoustic)}, Z = sqrt{mu/\varepsilon} \text{ (EM)}',
     hasNotes: true
   },
   'Reflection & Transmission': {
@@ -206,98 +206,98 @@ export const physicsDefinitions = {
     title: 'Huygens\' Principle',
     category: 'Waves',
     definition: 'A method of wave propagation analysis that treats each point on a wavefront as a source of secondary spherical wavelets, with the new wavefront forming as the envelope of these wavelets.',
-    formula: 'E(P) = \frac{1}{4\pi}\oint_S \left(\frac{e^{ikr}}{r}\frac{\partial \psi}{\partial n} - \psi \frac{\partial}{\partial n}\frac{e^{ikr}}{r}\right) dS',
+    formula: 'E(P) = \frac{1}{4pi}oint_S left(\frac{e^{ikr}}{r}\frac{partial psi}{partial n} - psi \frac{partial}{partial n}\frac{e^{ikr}}{r}\right) dS',
     hasNotes: true
   },
   'Interference': {
     title: 'Interference',
     category: 'Waves',
     definition: 'The phenomenon where two or more waves superpose to form a resultant wave of greater, lower, or the same amplitude, depending on their relative phase.',
-    formula: 'I = I_1 + I_2 + 2\sqrt{I_1 I_2}\cos\delta',
+    formula: 'I = I_1 + I_2 + 2sqrt{I_1 I_2}cosdelta',
     hasNotes: true
   },
   'Polarization': {
     title: 'Polarization',
     category: 'Waves',
     definition: 'A property of transverse waves that describes the orientation of oscillations perpendicular to the direction of wave propagation.',
-    formula: 'E = E_0(\hat{x}\cos\omega t + \hat{y}\sin\omega t)',
+    formula: 'E = E_0(hat{x}cosomega t + hat{y}sinomega t)',
     hasNotes: true
   },
   'Wave Packets': {
     title: 'Wave Packets',
     category: 'Waves',
     definition: 'Localized wave disturbances formed by the superposition of waves with different frequencies, resulting in a spatially confined wave group.',
-    formula: '\psi(x,t) = \int_{-\infty}^{\infty} A(k)e^{i(kx-\omega(k)t)}dk',
+    formula: 'psi(x,t) = int_{-infty}^{infty} A(k)e^{i(kx-omega(k)t)}dk',
     hasNotes: true
   },
   'Normal Modes': {
     title: 'Normal Modes',
     category: 'Waves',
     definition: 'The characteristic patterns of oscillation in a bounded system, where all parts of the system oscillate at the same frequency with fixed amplitude ratios.',
-    formula: '\psi_n(x,t) = A_n \phi_n(x) \cos(\omega_n t + \delta_n)',
+    formula: 'psi_n(x,t) = A_n phi_n(x) cos(omega_n t + delta_n)',
     hasNotes: true
   },
   'Damped & Driven Waves': {
     title: 'Damped & Driven Waves',
     category: 'Waves',
     definition: 'Wave systems subject to energy dissipation (damping) and external forcing, exhibiting resonance behavior when the driving frequency approaches a natural frequency.',
-    formula: '\frac{d^2x}{dt^2} + 2\gamma\frac{dx}{dt} + \omega_0^2 x = F_0\cos(\omega t)',
+    formula: '\frac{d^2x}{dt^2} + 2gamma\frac{dx}{dt} + omega_0^2 x = F_0cos(omega t)',
     hasNotes: true
   },
   'Nonlinear Waves': {
     title: 'Nonlinear Waves',
     category: 'Waves',
     definition: 'Waves governed by nonlinear equations, exhibiting phenomena such as amplitude-dependent propagation speed, solitons, and shock formation.',
-    formula: '\frac{\partial u}{\partial t} + u\frac{\partial u}{\partial x} + \alpha\frac{\partial^3 u}{\partial x^3} = 0',
+    formula: '\frac{partial u}{partial t} + u\frac{partial u}{partial x} + alpha\frac{partial^3 u}{partial x^3} = 0',
     hasNotes: true
   },
   'Doppler Effect': {
     title: 'Doppler Effect',
     category: 'Waves',
     definition: 'The change in frequency or wavelength of a wave in relation to an observer who is moving relative to the wave source.',
-    formula: 'f_{observed} = f_{source}\frac{v \pm v_o}{v \mp v_s}',
+    formula: 'f_{observed} = f_{source}\frac{v pm v_o}{v mp v_s}',
     hasNotes: true
   },
   'Acoustic Waves': {
     title: 'Acoustic Waves',
     category: 'Waves',
     definition: 'Mechanical pressure waves that propagate through a medium by compression and rarefaction of the medium particles.',
-    formula: 'c_s = \sqrt{\frac{\partial p}{\partial \rho}}',
+    formula: 'c_s = sqrt{\frac{partial p}{partial \rho}}',
     hasNotes: true
   },
   'Electromagnetic Waves in Vacuum': {
     title: 'Electromagnetic Waves in Vacuum',
     category: 'Waves',
     definition: 'Self-propagating waves of oscillating electric and magnetic fields that travel through vacuum or matter at the speed of light.',
-    formula: '\nabla \times \mathbf{E} = -\frac{\partial \mathbf{B}}{\partial t}, \quad \nabla \times \mathbf{B} = \mu_0 \epsilon_0 \frac{\partial \mathbf{E}}{\partial t}',
+    formula: '\nabla \times mathbf{E} = -\frac{partial mathbf{B}}{partial t}, quad \nabla \times mathbf{B} = mu_0 epsilon_0 \frac{partial mathbf{E}}{partial t}',
     hasNotes: true
   },
   'Electromagnetic Waves': {
     title: 'Electromagnetic Waves',
     category: 'Electricity',
     definition: 'Self-propagating waves of oscillating electric and magnetic fields derived from Maxwell\'s equations, traveling at the speed of light in vacuum.',
-    formula: '\nabla^2 \mathbf{E} = \mu_0 \varepsilon_0 \frac{\partial^2 \mathbf{E}}{\partial t^2}',
+    formula: '\nabla^2 mathbf{E} = mu_0 \varepsilon_0 \frac{partial^2 mathbf{E}}{partial t^2}',
     hasNotes: true
   },
   'Quantum Wave Mechanics': {
     title: 'Quantum Wave Mechanics',
     category: 'Waves',
     definition: 'The mathematical framework describing quantum particles as probability waves, where the wavefunction encodes all measurable information about a quantum system.',
-    formula: 'i\hbar\frac{\partial\psi}{\partial t} = \hat{H}\psi',
+    formula: 'ihbar\frac{partialpsi}{partial t} = hat{H}psi',
     hasNotes: true
   },
   'Laws of Thermodynamics': {
     title: 'Laws of Thermodynamics',
     category: 'Thermodynamics',
     definition: 'The fundamental physical principles governing the transfer of energy as heat and work in thermodynamic systems.',
-    formula: '\Delta U = Q - W, \quad \Delta S \geq 0',
+    formula: 'Delta U = Q - W, quad Delta S geq 0',
     hasNotes: true
   },
   'Thermodynamic Systems': {
     title: 'Thermodynamic Systems',
     category: 'Thermodynamics',
     definition: 'Physical systems classified by their ability to exchange matter and energy with their surroundings, bounded by walls with specific properties.',
-    formula: 'dU = \delta Q + \delta W + \sum_i \mu_i dN_i',
+    formula: 'dU = delta Q + delta W + sum_i mu_i dN_i',
     hasNotes: true
   },
   'State Variables & Equations of State': {
@@ -311,7 +311,7 @@ export const physicsDefinitions = {
     title: 'Thermodynamic Processes',
     category: 'Thermodynamics',
     definition: 'Transformations that change the state of a thermodynamic system, characterized by their path and reversibility.',
-    formula: '\eta_{Carnot} = 1 - \frac{T_C}{T_H}',
+    formula: 'eta_{Carnot} = 1 - \frac{T_C}{T_H}',
     hasNotes: true
   },
   'Work & Heat': {
@@ -332,7 +332,7 @@ export const physicsDefinitions = {
     title: 'Wave Equation',
     category: 'Waves',
     definition: 'The partial differential equation that describes how waves propagate through a medium, applicable to mechanical waves, electromagnetic waves, and quantum mechanical waves.',
-    formula: '\nabla^2 \psi = \frac{1}{v^2} \frac{\partial^2 \psi}{\partial t^2}',
+    formula: '\nabla^2 psi = \frac{1}{v^2} \frac{partial^2 psi}{partial t^2}',
     hasNotes: true
   },
   'Frequency': {
@@ -486,14 +486,14 @@ export const physicsDefinitions = {
     title: 'Standing Wave',
     category: 'Waves',
     definition: 'A wave pattern that appears stationary, resulting from the interference of two waves of equal frequency and amplitude traveling in opposite directions.',
-    formula: 'y(x,t) = 2A\sin(kx)\cos(\omega t)',
+    formula: 'y(x,t) = 2Asin(kx)cos(omega t)',
     hasNotes: true
   },
   'Superposition Principle': {
     title: 'Superposition Principle',
     category: 'Waves',
     definition: 'The principle stating that when two or more waves overlap, the resulting displacement at any point is the algebraic sum of the displacements of the individual waves.',
-    formula: '\psi_{total} = \psi_1 + \psi_2 + ... + \psi_n',
+    formula: 'psi_{total} = psi_1 + psi_2 + ... + psi_n',
     hasNotes: true
   },
   'Entropy': {
@@ -619,7 +619,7 @@ export const physicsDefinitions = {
     title: 'Green\'s Functions',
     category: 'Mathematical Physics',
     definition: 'Mathematical tools used to solve inhomogeneous differential equations, particularly useful for solving Poisson\'s equation with boundary conditions in electrostatics and other field theories.',
-    formula: '∇²G(\mathbf{r}, \mathbf{r}\prime) = -δ(\mathbf{r} - \mathbf{r}\prime)',
+    formula: '∇²G(mathbf{r}, mathbf{r}prime) = -δ(mathbf{r} - mathbf{r}prime)',
     hasNotes: true
   },
   'Multipole Expansions': {
@@ -787,14 +787,14 @@ export const physicsDefinitions = {
     title: 'Biot-Savart Law',
     category: 'Magnetism',
     definition: 'A fundamental law of electromagnetism that relates magnetic fields to the currents which are their sources, allowing calculation of magnetic fields produced by current-carrying wires of arbitrary shape.',
-    formula: 'd\mathbf{B} = \frac{\mu_0}{4\pi} \frac{I d\mathbf{l} \times \hat{\mathbf{r}}}{r^2}',
+    formula: 'dmathbf{B} = \frac{mu_0}{4pi} \frac{I dmathbf{l} \times hat{mathbf{r}}}{r^2}',
     hasNotes: true
   },
   'Ampère\'s Law': {
     title: 'Ampère\'s Law',
     category: 'Magnetism',
     definition: 'A fundamental law of electromagnetism that relates the integrated magnetic field around a closed loop to the electric current passing through the loop, with its differential form relating the curl of the magnetic field to current density.',
-    formula: '\oint \mathbf{B} \cdot d\mathbf{l} = \mu_0 I_{enc}; \nabla \times \mathbf{B} = \mu_0 \mathbf{J}',
+    formula: 'oint mathbf{B} cdot dmathbf{l} = mu_0 I_{enc}; \nabla \times mathbf{B} = mu_0 mathbf{J}',
     hasNotes: true
   },
   'Faraday\'s Law': {
@@ -1074,7 +1074,7 @@ export const physicsDefinitions = {
     title: 'Quantum Gravity',
     category: 'Modern Physics',
     definition: 'The field of theoretical physics seeking to describe gravity according to the principles of quantum mechanics, attempting to unify quantum mechanics and general relativity into a complete theory.',
-    formula: 'S_{AdS/CFT} = \frac{c^3 A}{4G\hbar}',
+    formula: 'S_{AdS/CFT} = \frac{c^3 A}{4Ghbar}',
     hasNotes: true
   },
   'Onsager Reciprocal Relations': {

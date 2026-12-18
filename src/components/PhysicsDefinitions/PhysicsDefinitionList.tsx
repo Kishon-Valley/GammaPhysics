@@ -144,7 +144,7 @@ export const PhysicsDefinitionList = () => {
     const entries = Object.entries(physicsDefinitions) as [string, PhysicsDefinition][];
     const normalizedTerm = normalizeString(searchTerm);
     
-    const filtered = entries.filter(([_, def]) => {
+    const filtered = entries.filter(([, def]) => {
       // First filter by category if one is selected (skip filtering if "All" is selected)
       if (selectedCategory && selectedCategory !== "All" && def.category !== selectedCategory) {
         return false;

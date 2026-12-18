@@ -2486,10 +2486,10 @@ Factors Affecting Half-Life:
 - Applies to various quantum mechanical systems
 
 Mathematical Formulation:
-Γ = 2π|⟨f|H\'|i⟩|²ρ(E_f)
+Γ = 2π|⟨f|H'|i⟩|²ρ(E_f)
 where:
 - Γ: Transition rate
-- ⟨f|H\'|i⟩: Matrix element of perturbation
+- ⟨f|H'|i⟩: Matrix element of perturbation
 - ρ(E_f): Density of final states
 
 Key Characteristics:

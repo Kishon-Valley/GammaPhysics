@@ -10,6 +10,9 @@ interface SimpleHarmonicMotionProps {
     length: number;
   };
   isPlaying: boolean;
+  // Sends { position, velocity, time }, not the pendulum's { currentAngle, ... energies }, so the
+  // dashboard shows zeros in spring mode (see the 2026-12-18 audit).
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   onDataUpdate: (data: any) => void;
 }
 

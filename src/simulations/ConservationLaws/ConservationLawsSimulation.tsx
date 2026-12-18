@@ -48,7 +48,7 @@ export const ConservationLawsSimulation: React.FC = () => {
   };
 
   // Handle data updates from the scene
-  const handleDataUpdate = (data: any) => {
+  const handleDataUpdate = (data: typeof physicsData) => {
     setPhysicsData(data);
   };
 

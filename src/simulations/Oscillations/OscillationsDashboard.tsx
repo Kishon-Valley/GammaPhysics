@@ -1,4 +1,4 @@
-import { OscillationsGraphs } from './OscillationsGraphs';
+import { OscillationsGraphs, type OscillationsGraphsProps } from './OscillationsGraphs';
 
 interface OscillationsDashboardProps {
   data: {
@@ -19,7 +19,7 @@ interface OscillationsDashboardProps {
     angle: number;
     gravity: number;
   };
-  timeSeriesData: any;
+  timeSeriesData: OscillationsGraphsProps['data'];
   height: number;
 }
 

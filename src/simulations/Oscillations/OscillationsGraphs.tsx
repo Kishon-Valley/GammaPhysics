@@ -1,6 +1,6 @@
-import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer } from 'recharts';
+import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer, type TooltipProps } from 'recharts';
 
-interface OscillationsGraphsProps {
+export interface OscillationsGraphsProps {
   data: {
     time: number[];
     angle: number[];
@@ -26,7 +26,7 @@ export const OscillationsGraphs = ({ data, height }: OscillationsGraphsProps) =>
     );
   }
 
-  const safeNumber = (value: any) => {
+  const safeNumber = (value: unknown) => {
     const num = Number(value);
     return isNaN(num) ? 0 : Number(num.toFixed(2));
   };
@@ -40,12 +40,12 @@ export const OscillationsGraphs = ({ data, height }: OscillationsGraphsProps) =>
     totalEnergy: safeNumber(data.energy?.total?.[i])
   })).filter(d => d.time !== undefined);
 
-  const CustomTooltip = ({ active, payload, label }: any) => {
+  const CustomTooltip = ({ active, payload, label }: TooltipProps<number, string>) => {
     if (active && payload && payload.length) {
       return (
         <div className="p-2 bg-white rounded border border-gray-200 shadow-sm">
           <p className="text-sm font-medium">Time: {label}s</p>
-          {payload.map((entry: any) => (
+          {payload.map((entry) => (
             <p key={entry.name} style={{ color: entry.color }} className="text-sm">
               {entry.name}: {entry.value}
             </p>

@@ -1,9 +1,10 @@
 import { lazy, Suspense, useEffect, useState } from 'react';
 import { Menu, X, Book, BookOpen, Brain, Microscope, Heart, GraduationCap } from 'lucide-react';
-import { Routes, Route, Link, useLocation } from 'react-router-dom';
+import { Routes, Route, Link, useLocation, useParams } from 'react-router-dom';
 import { ThemeProvider } from './contexts/ThemeContext';
 import { ThemeToggle } from './components/ThemeToggle';
 import { RouteMeta } from './components/RouteMeta';
+import { LEARNING_PATH_IDS } from './data/topics';
 
 // Each page is loaded only when visited, so the first page view stays small.
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -27,6 +28,12 @@ const FreeFallPage = lazy(() => import('./pages/FreeFallPage'));
 const EmbedPage = lazy(() => import('./pages/EmbedPage'));
 const ClassicalMechanicsContents = lazy(() => import('./pages/ClassicalMechanicsContents'));
 const MarkdownContentPage = lazy(() => import('./pages/MarkdownContentPage'));
+
+/** /topic/:sectionId: a learning-path notes page for the main topics, the older topic page otherwise. */
+const TopicRoute = () => {
+  const { sectionId } = useParams();
+  return sectionId && LEARNING_PATH_IDS.includes(sectionId) ? <MarkdownContentPage contentType="topic" /> : <TopicPage />;
+};
 const WavesAndOscillationsContents = lazy(() => import('./pages/WavesAndOscillationsContents'));
 const ElectromagnetismContents = lazy(() => import('./pages/ElectromagnetismContents'));
 const QuantumPhysicsContents = lazy(() => import('./pages/QuantumPhysicsContents'));
@@ -173,7 +180,7 @@ function App() {
               <Route path="/practice" element={<PracticePage />} />
               <Route path="/practice/:topic" element={<PracticePage />} />
               <Route path="/practice/:course/:unit" element={<PracticeSetPage />} />
-              <Route path="/topic/:id" element={<TopicPage />} />
+              <Route path="/topic/:sectionId" element={<TopicRoute />} />
               
               {/* Classical Mechanics Routes */}
               <Route path="/classical-mechanics" element={<ClassicalMechanicsContents />} />

@@ -23,6 +23,9 @@ export function markdownPathFor(pathType: string, sectionId?: string, subsection
       return `/content/modern-physics/${sectionId}/${subsectionId}.md`;
     case 'light':
       return `/content/light/${sectionId}/light-${subsectionId}.md`;
+    case 'topic':
+      // Topic learning paths, e.g. /topic/mechanics (see LEARNING_PATH_IDS in data/topics.ts).
+      return `/content/topics/${sectionId}.md`;
     default:
       return null;
   }

@@ -1,6 +1,7 @@
 // Page titles, descriptions and indexing rules, shared by the browser app
 // (RouteMeta) and the build-time prerenderer (scripts/prerender.mjs).
 import { findCourse } from './data/apCourses';
+import { LEARNING_PATH_IDS } from './data/topics';
 
 export const SITE_URL = 'https://www.gammaphysics.app';
 export const SITE_NAME = 'GammaPhysics';
@@ -235,6 +236,9 @@ export function metaFromMarkdown(pathname: string, markdown: string): PageMeta {
 
 export function isNoindex(pathname: string): boolean {
   if (CANONICAL_ALIASES[pathname]) return true;
+  // The learning paths are real pages; the other /topic/:id pages are thin.
+  const topic = pathname.match(/^\/topic\/([^/]+)$/);
+  if (topic && LEARNING_PATH_IDS.includes(topic[1])) return false;
   if (isUniversityLevel(pathname)) return true;
   return NOINDEX_PREFIXES.some((p) => pathname === p || pathname.startsWith(p + '/'));
 }

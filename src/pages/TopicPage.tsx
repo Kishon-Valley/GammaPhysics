@@ -1,5 +1,5 @@
 import React from 'react';
-import { useParams, Link } from 'react-router-dom';
+import { useParams } from 'react-router-dom';
 import animations from '../components/animations';
 
 const topics = {
@@ -141,7 +141,7 @@ const topics = {
 };
 
 export const TopicPage: React.FC = () => {
-  const { id } = useParams<{ id: string }>();
+  const { sectionId: id } = useParams<{ sectionId: string }>();
   const topic = id ? topics[id as keyof typeof topics] : null;
   const [activeSubTopic, setActiveSubTopic] = React.useState<string | null>(null);
 
@@ -155,24 +155,6 @@ export const TopicPage: React.FC = () => {
 
   return (
     <div className="p-6 mx-auto max-w-4xl">
-      {(id === 'mechanics' || id === 'waves' || id === 'quantum') && (
-        <div className="p-5 mb-8 text-base bg-yellow-50 border-2 border-yellow-400 rounded-lg shadow-md">
-          <div className="flex items-start">
-            <svg className="w-6 h-6 mr-3 text-yellow-600 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-            </svg>
-            <div>
-              <p className="font-medium text-gray-800">
-                We're still working to add more animations and also improve the animations here. 
-                If you have any contributions, corrections or any support feel free to ---
-                <Link to="/contact" className="text-blue-600 font-bold hover:underline">reach us</Link>. 
-                We seek to make science interesting for everyone.
-              </p>
-            </div>
-          </div>
-        </div>
-      )}
-      
       <h1 className="mb-4 text-3xl font-bold text-gray-900 dark:text-white">{topic.title}</h1>
       <p className="mb-6 text-gray-700 dark:text-gray-200">{topic.description}</p>
       <div className="mb-8 max-w-none prose dark:prose-invert">

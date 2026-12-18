@@ -218,6 +218,13 @@ export function LandingPage() {
                       </div>
                     </div>
                   </Link>
+                  <Link
+                    to={topic.pathHref}
+                    className="inline-flex items-center px-2 py-2 mt-2 font-semibold text-blue-700 hover:underline"
+                  >
+                    {topic.title} learning path
+                    <ArrowRight className="ml-2 w-4 h-4" />
+                  </Link>
                 </div>
               ))}
             </div>

@@ -33,6 +33,10 @@ const SEEDS = [
   '/simulations/newtonian-mechanics',
   '/simulations/conservation-laws',
   '/classical-mechanics',
+  // Topic learning paths (LEARNING_PATH_IDS in src/data/topics.ts).
+  '/topic/mechanics',
+  '/topic/waves',
+  '/topic/quantum',
   '/content/waves-and-oscillations',
   '/content/electromagnetism',
   '/content/quantum-physics',
@@ -51,6 +55,7 @@ function markdownFileFor(url) {
   }
   const notesRoots = ['classical-mechanics', 'waves-and-oscillations', 'electromagnetism', 'quantum-physics', 'light', 'thermodynamics', 'modern-physics'];
   if (parts[0] === 'classical-mechanics' && parts.length === 2) return markdownPathFor(parts[0], parts[1]);
+  if (parts[0] === 'topic' && parts.length === 2) return markdownPathFor('topic', parts[1]);
   if (notesRoots.includes(parts[0]) && parts.length === 3) {
     return markdownPathFor(parts[0], parts[1], parts[2]);
   }

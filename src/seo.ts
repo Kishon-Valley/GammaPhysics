@@ -189,16 +189,38 @@ function decodeEntities(s: string): string {
     .replace(/&[a-z]+;/g, '');
 }
 
-export function metaFromMarkdown(pathname: string, markdown: string): PageMeta {
+// A heading as plain text, e.g. "Nature of Light : Electromagnetic Spectrum" → "Nature of Light: Electromagnetic Spectrum".
+const cleanHeading = (h: string) => stripMarkdown(decodeEntities(h)).replace(/\s+:\s+/, ': ');
+// Whether a heading names the page (not a generic section name, not too long, not ALL CAPS).
+const usableHeading = (h?: string): h is string =>
+  !!h && !GENERIC_HEADINGS.test(h) && h.length <= 90 && h !== h.toUpperCase();
+
+/** A notes page's title: its H1, else its first heading if that names the page, else the URL. */
+function titleFromMarkdown(pathname: string, markdown: string): string {
   const slugTitle = titleFromSlug((pathname.split('/').pop() ?? '').replace(/^(waves|light)-/, ''));
-  // First heading at any level that isn't a generic section name, e.g. "# Magnetic Circuits"
-  // or "## Nature of Light : Electromagnetic Spectrum".
-  const clean = (h: string) => stripMarkdown(decodeEntities(h)).replace(/\s+:\s+/, ': ');
-  const usable = (h?: string) => !!h && !GENERIC_HEADINGS.test(h) && h.length <= 90 && h !== h.toUpperCase();
-  // Prefer the H1; otherwise the document's first heading (if it names the page); otherwise the URL.
   const h1 = markdown.match(/^#\s+(.+)$/m)?.[1];
   const first = markdown.match(/^#{1,6}\s+(.+)$/m)?.[1];
-  const title = [h1, first].map((h) => (h ? clean(h) : undefined)).find(usable) ?? slugTitle;
+  return [h1, first].map((h) => (h ? cleanHeading(h) : undefined)).find(usableHeading) ?? slugTitle;
+}
+
+/**
+ * Many notes start at "##", so the page had no <h1>. Give it one that matches
+ * the page title: promote the first heading when it is the title, otherwise
+ * insert the title just above the first heading (below any "Back to" link).
+ */
+export function withPageHeading(pathname: string, markdown: string): string {
+  if (/^#[ \t]+\S/m.test(markdown)) return markdown;
+  const title = titleFromMarkdown(pathname, markdown);
+  const first = markdown.match(/^#{2,6}\s+(.+)$/m);
+  if (!first || first.index === undefined) return `# ${title}\n\n${markdown}`;
+  if (cleanHeading(first[1]) === title) {
+    return markdown.slice(0, first.index) + `# ${first[1]}` + markdown.slice(first.index + first[0].length);
+  }
+  return markdown.slice(0, first.index) + `# ${title}\n\n` + markdown.slice(first.index);
+}
+
+export function metaFromMarkdown(pathname: string, markdown: string): PageMeta {
+  const title = titleFromMarkdown(pathname, markdown);
 
   // First real paragraph of prose: skip headings, images, maths blocks, tables, rules and short link lines.
   const paragraph = markdown

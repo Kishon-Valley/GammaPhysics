@@ -202,7 +202,8 @@ function Scene({
   );
 }
 
-const FreeFallAnimation: React.FC = () => {
+/** `titleAs` sets the heading level of the sim title: h1 on its own page, h2 when embedded in another page. */
+const FreeFallAnimation: React.FC<{ titleAs?: 'h1' | 'h2' }> = ({ titleAs = 'h2' }) => {
   // Physics parameters
   const [gravity, setGravity] = useState(9.81);
   const [mass, setMass] = useState(1.0);
@@ -394,7 +395,7 @@ const FreeFallAnimation: React.FC = () => {
   return (
     <Box sx={{ width: '100%', maxWidth: 1000, mx: 'auto', p: 2 }}>
       <Paper elevation={3} sx={{ p: 3 }}>
-        <Typography variant="h4" gutterBottom>
+        <Typography variant="h4" component={titleAs} gutterBottom>
           Free Fall Simulation
         </Typography>
         

@@ -7,7 +7,7 @@ import rehypeKatex from 'rehype-katex';
 import 'katex/dist/katex.min.css';
 import { usePreload } from '../contexts/PreloadContext';
 import { applyPageMeta } from '../components/RouteMeta';
-import { getPageMeta } from '../seo';
+import { getPageMeta, withPageHeading } from '../seo';
 import { markdownPathFor } from '../utils/contentPaths';
 import { ReviewStatus } from '../components/ReviewStatus';
 
@@ -86,14 +86,14 @@ const MarkdownContentPage = ({ contentType = '' }) => {
   }
 
   return (
-    <div className="p-8">
+    <div className="py-4 sm:p-8">
       <ReviewStatus pathname={pathname} />
       <div className="prose prose-lg dark:prose-invert max-w-none">
         <ReactMarkdown 
           remarkPlugins={[remarkGfm, remarkMath]}
           rehypePlugins={[rehypeKatex]}
         >
-          {content}
+          {withPageHeading(pathname, content)}
         </ReactMarkdown>
       </div>
     </div>

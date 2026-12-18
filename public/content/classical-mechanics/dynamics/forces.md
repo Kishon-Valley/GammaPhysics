@@ -1,4 +1,4 @@
-[← Back to Classical Mechanics](/classical-mechanics)
+[← Back to Dynamics](/classical-mechanics/dynamics)
 
 ### INTRODUCTION
 Forces are pushes or pulls that act on objects, causing them to accelerate, decelerate, or change direction. Understanding forces is essential for analyzing the motion of objects and predicting how they will behave under different conditions. Forces can be categorized into different types, such as gravitational, frictional, tension, and normal forces. This note will explain the concept of forces, their types, and how they interact with objects.
@@ -314,4 +314,4 @@ b) The tension in the string
 4. **Drag Force**:
    $$F_D = \frac{1}{2}\rho v^2 C_D A$$
 
-[← Back to Classical Mechanics](/classical-mechanics)
+[← Back to Dynamics](/classical-mechanics/dynamics)

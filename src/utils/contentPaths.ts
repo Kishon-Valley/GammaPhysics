@@ -7,6 +7,8 @@ export function markdownPathFor(pathType: string, sectionId?: string, subsection
   switch (pathType) {
     case 'mechanics':
     case 'classical-mechanics':
+      // A section overview (e.g. /classical-mechanics/kinematics) is <section>.md next to its folder.
+      if (!subsectionId) return `/content/classical-mechanics/${sectionId}.md`;
       return `/content/classical-mechanics/${sectionId}/${subsectionId}.md`;
     case 'waves':
     case 'waves-and-oscillations':

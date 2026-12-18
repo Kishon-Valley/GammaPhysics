@@ -3,6 +3,9 @@ import { Link } from 'react-router-dom';
 import { classicalMechanicsContent } from '../data/classicalMechanics';
 import { ArrowLeft, ChevronRight, Atom, Clock, Users, BookOpen } from 'lucide-react';
 
+// Sections with an overview page at /classical-mechanics/<section> (public/content/classical-mechanics/<section>.md).
+const SECTION_OVERVIEWS = new Set(['kinematics', 'dynamics']);
+
 const ClassicalMechanicsContents: React.FC = () => {
   const [expandedSection, setExpandedSection] = useState<string | null>(null);
 
@@ -95,6 +98,15 @@ const ClassicalMechanicsContents: React.FC = () => {
                 expandedSection === section.id ? 'max-h-[500px] opacity-100' : 'max-h-0 opacity-0'
               } transition-all duration-300 ease-in-out overflow-hidden`}>
                 <div className="px-8 pb-6 space-y-2">
+                  {SECTION_OVERVIEWS.has(section.id) && (
+                    <Link
+                      to={`/classical-mechanics/${section.id}`}
+                      className="flex justify-between items-center p-4 font-medium rounded-xl transition-all duration-200 text-sky-700 group hover:bg-sky-50 dark:text-sky-300 dark:hover:bg-sky-900/20"
+                    >
+                      <span>Section overview and summary</span>
+                      <ChevronRight className="w-5 h-5" aria-hidden="true" />
+                    </Link>
+                  )}
                   {section.subsections.map((subsection) => (
                     <Link
                       key={subsection.id}

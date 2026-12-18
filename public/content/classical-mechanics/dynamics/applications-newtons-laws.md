@@ -1,4 +1,4 @@
-[← Back to Classical Mechanics](/classical-mechanics)
+[← Back to Dynamics](/classical-mechanics/dynamics)
 
 ### INTRODUCTION
 
@@ -317,4 +317,4 @@ where \( m \) is the mass, \( v \) is the speed, and \( r \) is the radius of th
 
 ---
 
-[← Back to Classical Mechanics](/classical-mechanics)
+[← Back to Dynamics](/classical-mechanics/dynamics)

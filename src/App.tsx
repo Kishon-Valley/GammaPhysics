@@ -25,7 +25,6 @@ const ApUnitPage = lazy(() => import('./pages/ApUnitPage'));
 const PracticeSetPage = lazy(() => import('./pages/PracticeSetPage'));
 const FreeFallPage = lazy(() => import('./pages/FreeFallPage'));
 const EmbedPage = lazy(() => import('./pages/EmbedPage'));
-const ClassicalMechanicsStudyPage = lazy(() => import('./pages/ClassicalMechanicsStudyPage'));
 const ClassicalMechanicsContents = lazy(() => import('./pages/ClassicalMechanicsContents'));
 const MarkdownContentPage = lazy(() => import('./pages/MarkdownContentPage'));
 const WavesAndOscillationsContents = lazy(() => import('./pages/WavesAndOscillationsContents'));
@@ -179,7 +178,7 @@ function App() {
               {/* Classical Mechanics Routes */}
               <Route path="/classical-mechanics" element={<ClassicalMechanicsContents />} />
               <Route path="/content/classical-mechanics" element={<ClassicalMechanicsContents />} />
-              <Route path="/classical-mechanics/:sectionId" element={<ClassicalMechanicsStudyPage />} />
+              <Route path="/classical-mechanics/:sectionId" element={<MarkdownContentPage />} />
               <Route 
                 path="/classical-mechanics/:sectionId/:subsectionId" 
                 element={<MarkdownContentPage />}

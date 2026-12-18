@@ -235,8 +235,6 @@ export function metaFromMarkdown(pathname: string, markdown: string): PageMeta {
 
 export function isNoindex(pathname: string): boolean {
   if (CANONICAL_ALIASES[pathname]) return true;
-  // /classical-mechanics/<section> has no notes file of its own (the notes are one level deeper).
-  if (/^\/classical-mechanics\/[^/]+$/.test(pathname)) return true;
   if (isUniversityLevel(pathname)) return true;
   return NOINDEX_PREFIXES.some((p) => pathname === p || pathname.startsWith(p + '/'));
 }

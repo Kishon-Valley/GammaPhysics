@@ -343,4 +343,4 @@ $v = \sqrt{3^2 + 4^2 + 5^2} = 7.07\text{ m/s}$
 
 
 
-[← Back to Classical Mechanics](/classical-mechanics)
+[← Back to Kinematics](/classical-mechanics/kinematics) | [← Back to Classical Mechanics](/classical-mechanics)

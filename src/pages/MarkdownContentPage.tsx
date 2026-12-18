@@ -10,6 +10,7 @@ import { applyPageMeta } from '../components/RouteMeta';
 import { getPageMeta, withPageHeading } from '../seo';
 import { markdownPathFor } from '../utils/contentPaths';
 import { ReviewStatus } from '../components/ReviewStatus';
+import { NotFoundPage } from './NotFoundPage';
 
 const MarkdownContentPage = ({ contentType = '' }) => {
   const { pathname } = useLocation();
@@ -17,6 +18,8 @@ const MarkdownContentPage = ({ contentType = '' }) => {
   const preloaded = preload.pathname === pathname ? preload.markdown ?? '' : '';
   const [content, setContent] = useState(preloaded);
   const [error, setError] = useState<string | null>(null);
+  // No notes file at this URL: show the site's 404 page (which is noindex).
+  const [missing, setMissing] = useState(false);
   const params = useParams();
 
   useEffect(() => {
@@ -40,15 +43,20 @@ const MarkdownContentPage = ({ contentType = '' }) => {
         }
 
         const response = await fetch(contentPath);
+        if (response.status === 404) {
+          setMissing(true);
+          return;
+        }
         if (!response.ok) {
           throw new Error(`Failed to fetch content: ${response.status} ${response.statusText}\nPath: ${contentPath}`);
         }
 
         const text = await response.text();
         
-        // Verify we got markdown content
-        if (text.trim().toLowerCase().startsWith('<!doctype html>')) {
-          throw new Error(`Received HTML instead of markdown. The file may not exist at: ${contentPath}`);
+        // A missing file comes back as the site's HTML shell (status 200), not a 404.
+        if (text.trim().toLowerCase().startsWith('<!doctype html')) {
+          setMissing(true);
+          return;
         }
 
         setContent(text);
@@ -60,9 +68,12 @@ const MarkdownContentPage = ({ contentType = '' }) => {
     };
 
     setContent('');
+    setMissing(false);
     fetchContent();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [pathname, contentType, preloaded]);
+
+  if (missing) return <NotFoundPage />;
 
   if (error) {
     return (

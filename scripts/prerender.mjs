@@ -50,6 +50,7 @@ function markdownFileFor(url) {
     return markdownPathFor('light', undefined, parts[2]);
   }
   const notesRoots = ['classical-mechanics', 'waves-and-oscillations', 'electromagnetism', 'quantum-physics', 'light', 'thermodynamics', 'modern-physics'];
+  if (parts[0] === 'classical-mechanics' && parts.length === 2) return markdownPathFor(parts[0], parts[1]);
   if (notesRoots.includes(parts[0]) && parts.length === 3) {
     return markdownPathFor(parts[0], parts[1], parts[2]);
   }
@@ -105,6 +106,11 @@ function notesUrlsFromFiles() {
       if (entry.isDirectory()) walk(full);
       else if (entry.name.endsWith('.md') && entry.name !== 'index.md') {
         const [topic, section, file] = path.relative(contentDir, full).split(path.sep);
+        // Section overviews sit next to their folder, e.g. classical-mechanics/kinematics.md.
+        if (!file && topic === 'classical-mechanics') {
+          urls.push(`/classical-mechanics/${section.replace(/\.md$/, '')}`);
+          continue;
+        }
         if (!file) continue;
         const name = file.replace(/\.md$/, '');
         if (topic === 'light' && section === 'undefined') urls.push(`/light/applications/${name.replace(/^light-/, '')}`);

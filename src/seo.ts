@@ -256,8 +256,9 @@ export function getPageMeta(pathname: string, markdown?: string): PageMeta {
   if (course && !second) meta = { title: `${course.title}: Free Study Guide by Unit`, description: course.description };
   else if (course && unit)
     meta = {
-      title: `${course.shortTitle} Unit ${unit.number}: ${unit.title} (${unit.weight} of the Exam)`,
-      description: truncate(`${course.shortTitle} Unit ${unit.number} study guide. ${unit.summary}`),
+      // The exam weight lives in the description: in the title it pushed most units past 70 characters.
+      title: `${course.shortTitle} Unit ${unit.number}: ${unit.title}`,
+      description: truncate(`${course.shortTitle} Unit ${unit.number} study guide (${unit.weight} of the exam). ${unit.summary}`),
     };
   else if (first === 'practice' && second && extra) {
     // /practice/:course/:unit
@@ -278,6 +279,12 @@ export function getPageMeta(pathname: string, markdown?: string): PageMeta {
   return { ...meta, noindex: meta.noindex || isNoindex(clean) };
 }
 
+/** Longest title (with the " | GammaPhysics" suffix) before search results usually cut it off. */
+const MAX_TITLE_WITH_SUFFIX = 65;
+
 export function fullTitle(title: string): string {
-  return title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`;
+  if (title.includes(SITE_NAME)) return title;
+  const withSuffix = `${title} | ${SITE_NAME}`;
+  // Long titles drop the brand rather than lose their meaningful end.
+  return withSuffix.length <= MAX_TITLE_WITH_SUFFIX ? withSuffix : title;
 }

@@ -4,7 +4,17 @@ import { classicalMechanicsContent } from '../data/classicalMechanics';
 import { ArrowLeft, ChevronRight, Atom, Clock, Users, BookOpen } from 'lucide-react';
 
 // Sections with an overview page at /classical-mechanics/<section> (public/content/classical-mechanics/<section>.md).
-const SECTION_OVERVIEWS = new Set(['kinematics', 'dynamics']);
+const SECTION_OVERVIEWS = new Set([
+  'kinematics',
+  'dynamics',
+  'work-energy-power',
+  'systems-of-particles',
+  'rotational-motion',
+  'oscillations',
+  'gravitation',
+  'fluid-mechanics',
+  'special-topics',
+]);
 
 const ClassicalMechanicsContents: React.FC = () => {
   const [expandedSection, setExpandedSection] = useState<string | null>(null);

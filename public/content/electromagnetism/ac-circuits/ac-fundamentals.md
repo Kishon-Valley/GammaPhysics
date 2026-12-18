@@ -58,7 +58,7 @@ The power triangle provides a geometric representation of the relationship betwe
 
 The behavior of reactive components varies with frequency, with inductive reactance $X_L = \omega L$ increasing proportionally with frequency, while capacitive reactance $X_C = \frac{1}{\omega C}$ decreases inversely with frequency. This frequency-dependent behavior forms the basis for filtering and frequency-selective circuits.
 
-Resonance occurs when inductive and capacitive reactances become equal, satisfying the condition $X_L = X_C$ or equivalently $\omega L = \frac{1}{\omega C}$. Solving for frequency yields the resonant frequency $\omega_0 = \frac{1}{\sqrt{LC}}$. At resonance, the imaginary component of impedance vanishes, voltage and current align in phase, impedance reaches its minimum in parallel resonant circuits (creating maximum current), and impedance reaches its maximum in series resonant circuits (creating minimum current).
+Resonance occurs when inductive and capacitive reactances become equal, satisfying the condition $X_L = X_C$ or equivalently $\omega L = \frac{1}{\omega C}$. Solving for frequency yields the resonant frequency $\omega_0 = \frac{1}{\sqrt{LC}}$. At resonance, the imaginary component of impedance vanishes, voltage and current align in phase, impedance reaches its minimum in series resonant circuits (creating maximum current), and impedance reaches its maximum in parallel resonant circuits (so the current drawn from the source is smallest).
 
 ## Practical Applications and Measurement Techniques
 
@@ -78,11 +78,11 @@ For a parallel RLC circuit with R = 1 kΩ, L = 100 mH, and C = 0.1 μF connected
 
 1. **Question:** An AC voltage source with amplitude 220 V and frequency 50 Hz supplies power to a 40 Ω resistor connected in series with a 0.2 H inductor. Calculate the power factor of the circuit and the average power consumed.
 
-   **Answer:** The inductive reactance is $X_L = \omega L = 2\pi \times 50 \times 0.2 = 62.8$ Ω. The impedance is $Z = \sqrt{R^2 + X_L^2} = \sqrt{40^2 + 62.8^2} = 74.5$ Ω with phase angle $\phi = \tan^{-1}(X_L/R) = \tan^{-1}(62.8/40) = 57.5°$. The power factor is $\cos\phi = \cos(57.5°) = 0.537$ (lagging). The RMS voltage is $V_{rms} = 220/\sqrt{2} = 155.6$ V. The average power consumed is $P = V_{rms}^2 \times \cos\phi / Z = 155.6^2 \times 0.537 / 74.5 = 170.4$ W.
+   **Answer:** The inductive reactance is $X_L = \omega L = 2\pi \times 50 \times 0.2 = 62.8$ Ω. The impedance is $Z = \sqrt{R^2 + X_L^2} = \sqrt{40^2 + 62.8^2} = 74.5$ Ω with phase angle $\phi = \tan^{-1}(X_L/R) = \tan^{-1}(62.8/40) = 57.5°$. The power factor is $\cos\phi = \cos(57.5°) = 0.537$ (lagging). The RMS voltage is $V_{rms} = 220/\sqrt{2} = 155.6$ V. The average power consumed is $P = V_{rms}^2 \times \cos\phi / Z = 155.6^2 \times 0.537 / 74.5 = 174.5$ W.
 
 2. **Question:** A power transmission line delivers 10 MW at 100 kV with a power factor of 0.8 lagging. What capacitance should be connected in parallel to correct the power factor to 0.95 lagging?
 
-   **Answer:** For the initial conditions, apparent power $S_1 = P/\cos\phi_1 = 10 \times 10^6/0.8 = 12.5$ MVA. Initial reactive power $Q_1 = S_1\sin\phi_1 = 12.5 \times 10^6 \times \sin(\cos^{-1}0.8) = 7.5$ MVAR (inductive). For the desired power factor, new reactive power $Q_2 = P\tan(\cos^{-1}0.95) = 10 \times 10^6 \times \tan(\cos^{-1}0.95) = 3.29$ MVAR. The capacitive reactive power needed is $Q_C = Q_1 - Q_2 = 7.5 - 3.29 = 4.21$ MVAR. The required capacitance is $C = Q_C/(\omega V_{rms}^2) = 4.21 \times 10^6/(2\pi \times 50 \times (100 \times 10^3)^2) = 134.1$ μF.
+   **Answer:** For the initial conditions, apparent power $S_1 = P/\cos\phi_1 = 10 \times 10^6/0.8 = 12.5$ MVA. Initial reactive power $Q_1 = S_1\sin\phi_1 = 12.5 \times 10^6 \times \sin(\cos^{-1}0.8) = 7.5$ MVAR (inductive). For the desired power factor, new reactive power $Q_2 = P\tan(\cos^{-1}0.95) = 10 \times 10^6 \times \tan(\cos^{-1}0.95) = 3.29$ MVAR. The capacitive reactive power needed is $Q_C = Q_1 - Q_2 = 7.5 - 3.29 = 4.21$ MVAR. The required capacitance is $C = Q_C/(\omega V_{rms}^2) = 4.21 \times 10^6/(2\pi \times 50 \times (100 \times 10^3)^2) = 1.34$ μF.
 
 3. **Question:** An electrical engineer needs to design a series RLC circuit with a resonant frequency of 1 kHz and a quality factor (Q) of 50. If R = 10 Ω, determine the values of L and C required.
 
@@ -94,7 +94,7 @@ For a parallel RLC circuit with R = 1 kΩ, L = 100 mH, and C = 0.1 μF connected
 
 5. **Question:** A 230 V (RMS), 50 Hz single-phase motor draws 10 A at a power factor of 0.75 lagging. Calculate the apparent power, active power, reactive power, and the correction capacitor needed to bring the power factor to unity.
 
-   **Answer:** Apparent power $S = V_{rms} \times I_{rms} = 230 \times 10 = 2300$ VA. Active power $P = S \times \cos\phi = 2300 \times 0.75 = 1725$ W. Reactive power $Q = S \times \sin\phi = 2300 \times \sin(\cos^{-1}0.75) = 1725$ VAR. For unity power factor, the capacitive reactive power must equal the inductive reactive power. Therefore, $Q_C = Q = 1725$ VAR. The capacitance required is $C = \frac{Q_C}{\omega V_{rms}^2} = \frac{1725}{2\pi \times 50 \times 230^2} = 103.7$ μF.
+   **Answer:** Apparent power $S = V_{rms} \times I_{rms} = 230 \times 10 = 2300$ VA. Active power $P = S \times \cos\phi = 2300 \times 0.75 = 1725$ W. Reactive power $Q = S \times \sin\phi = 2300 \times \sin(\cos^{-1}0.75) = 1521$ VAR. For unity power factor, the capacitive reactive power must equal the inductive reactive power. Therefore, $Q_C = Q = 1521$ VAR. The capacitance required is $C = \frac{Q_C}{\omega V_{rms}^2} = \frac{1521}{2\pi \times 50 \times 230^2} = 91.5$ μF.
 
 6. **Question:** In a transformer substation, the power factor is 0.7 lagging at a voltage of 11 kV. If the load is 5 MVA, determine the active and reactive components of the current, and calculate the voltage regulation if the transformer impedance is (0.02 + j0.08) Ω.
 

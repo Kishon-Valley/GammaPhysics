@@ -75,7 +75,7 @@ export const EnhancedNewtonianSimulation: React.FC = () => {
 
   return (
     <Grid container spacing={2}>
-      <Grid item xs={12} md={8}>
+      <Grid size={{ xs: 12, md: 8 }}>
         <Paper elevation={3} style={{ height: '500px', position: 'relative' }}>
           <EnhancedNewtonianScene
             mass={controls.mass}
@@ -110,7 +110,7 @@ export const EnhancedNewtonianSimulation: React.FC = () => {
         </Paper>
       </Grid>
 
-      <Grid item xs={12} md={4}>
+      <Grid size={{ xs: 12, md: 4 }}>
         <Paper elevation={3} sx={{ p: 2 }}>
           <Typography variant="h6" gutterBottom>Simulation Controls</Typography>
           
@@ -192,23 +192,23 @@ export const EnhancedNewtonianSimulation: React.FC = () => {
       </Grid>
 
       {/* Real-time data display */}
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Paper elevation={3} sx={{ p: 2 }}>
           <Typography variant="h6" gutterBottom>Real-time Data</Typography>
           <Grid container spacing={2}>
-            <Grid item xs={4}>
+            <Grid size={4}>
               <Typography variant="subtitle2">Position</Typography>
               <Typography>X: {simulationData.position.x.toFixed(2)} m</Typography>
               <Typography>Y: {simulationData.position.y.toFixed(2)} m</Typography>
               <Typography>Z: {simulationData.position.z.toFixed(2)} m</Typography>
             </Grid>
-            <Grid item xs={4}>
+            <Grid size={4}>
               <Typography variant="subtitle2">Velocity</Typography>
               <Typography>X: {simulationData.velocity.x.toFixed(2)} m/s</Typography>
               <Typography>Y: {simulationData.velocity.y.toFixed(2)} m/s</Typography>
               <Typography>Z: {simulationData.velocity.z.toFixed(2)} m/s</Typography>
             </Grid>
-            <Grid item xs={4}>
+            <Grid size={4}>
               <Typography variant="subtitle2">Energy</Typography>
               <Typography>Kinetic: {simulationData.kineticEnergy.toFixed(2)} J</Typography>
               <Typography>Potential: {simulationData.potentialEnergy.toFixed(2)} J</Typography>

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { quantumPhysicsContent } from '../data/quantumPhysics';
-import { ArrowLeft, ChevronRight, Atom, Clock, Users, BookOpen, Sparkles } from 'lucide-react';
+import { ArrowLeft, ChevronRight, Clock, Users, BookOpen, Sparkles } from 'lucide-react';
 
 const QuantumPhysicsContents: React.FC = () => {
   const [expandedSection, setExpandedSection] = useState<string | null>(null);

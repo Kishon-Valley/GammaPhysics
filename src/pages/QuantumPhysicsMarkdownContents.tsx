@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowLeft, ChevronRight, Atom, Clock, Users, BookOpen, Sparkles } from 'lucide-react';
+import { ArrowLeft, ChevronRight, Clock, Users, BookOpen, Sparkles } from 'lucide-react';
 import { quantumPhysicsContent } from '../data/quantumPhysics';
 
 interface Section {

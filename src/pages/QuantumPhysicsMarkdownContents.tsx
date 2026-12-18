@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, ChevronRight, Clock, Users, BookOpen, Sparkles } from 'lucide-react';
 import { quantumPhysicsContent } from '../data/quantumPhysics';
+import { usePreload } from '../contexts/PreloadContext';
 
 interface Section {
   id: string;
@@ -15,47 +16,11 @@ interface Subsection {
   subtopics?: string[];
 }
 
-const QuantumPhysicsMarkdownContents = () => {
-  const [content, setContent] = useState('');
-  const [error, setError] = useState<string | null>(null);
-  const [expandedSection, setExpandedSection] = useState<string | null>(null);
-  const [parsedSections, setParsedSections] = useState<Section[]>([]);
+const PAGE_PATH = '/content/quantum-physics';
+const CONTENT_PATH = '/content/quantum-physics/index.md';
 
-  useEffect(() => {
-    const fetchContent = async () => {
-      try {
-        const contentPath = `/content/quantum-physics/index.md`;
-        console.log('Fetching content from path:', contentPath);
-        
-        const response = await fetch(contentPath);
-        console.log('Response status:', response.status, response.statusText);
-        
-        if (!response.ok) {
-          throw new Error(`Failed to fetch content: ${response.status} ${response.statusText}\nPath: ${contentPath}`);
-        }
-
-        const text = await response.text();
-        console.log('Content length:', text.length);
-        console.log('First 100 chars:', text.substring(0, 100));
-        
-        // Verify we got markdown content
-        if (text.trim().toLowerCase().startsWith('<!doctype html>')) {
-          throw new Error(`Received HTML instead of markdown. The file may not exist at: ${contentPath}`);
-        }
-
-        setContent(text);
-        parseMarkdownContent(text);
-        setError(null);
-      } catch (err) {
-        console.error('Error fetching content:', err);
-        setError(err instanceof Error ? err.message : 'Failed to load content');
-      }
-    };
-
-    fetchContent();
-  }, []);
-
-  const parseMarkdownContent = (markdownContent: string) => {
+/** Sections and subsections from the table of contents in index.md. */
+function parseSections(markdownContent: string): Section[] {
     const lines = markdownContent.split('\n');
     const sections: Section[] = [];
     let currentSection: Section | null = null;
@@ -70,7 +35,6 @@ const QuantumPhysicsMarkdownContents = () => {
       // Skip until we find the table of contents heading
       if (!startProcessing && trimmedLine.match(/^# Quantum Physics.+Contents$/)) {
         startProcessing = true;
-        console.log('Found TOC heading, starting to process content');
         continue;
       }
       
@@ -81,7 +45,6 @@ const QuantumPhysicsMarkdownContents = () => {
       if (sectionMatch) {
         const sectionNumber = sectionMatch[1];
         const sectionTitle = sectionMatch[2];
-        console.log('Found section:', sectionNumber, sectionTitle);
         currentSection = {
           id: sectionTitle.toLowerCase().replace(/[^\w\s]/g, '').replace(/\s+/g, '-'),
           title: `${sectionNumber}. ${sectionTitle}`,
@@ -96,7 +59,6 @@ const QuantumPhysicsMarkdownContents = () => {
       if (subsectionMatch && currentSection) {
         const subsectionId = subsectionMatch[1];
         const subsectionTitle = subsectionMatch[2];
-        console.log('Found subsection:', subsectionId, subsectionTitle);
         currentSubsection = {
           id: subsectionTitle.toLowerCase().replace(/[^\w\s]/g, '').replace(/\s+/g, '-'),
           title: `${subsectionId} ${subsectionTitle}`,
@@ -113,11 +75,9 @@ const QuantumPhysicsMarkdownContents = () => {
       }
     }
 
-    console.log("Parsed sections:", sections);
     
     // If no sections were found, create a default set based on quantumPhysicsContent
     if (sections.length === 0) {
-      console.log("No sections found in markdown, using default content");
       
       quantumPhysicsContent.sections.forEach(section => {
         const newSection: Section = {
@@ -137,9 +97,44 @@ const QuantumPhysicsMarkdownContents = () => {
         sections.push(newSection);
       });
     }
-    
-    setParsedSections(sections);
-  };
+
+    return sections;
+}
+
+const QuantumPhysicsMarkdownContents = () => {
+  // At build time the prerenderer supplies index.md, so the contents list is in
+  // the static HTML; in the browser it's fetched only if it wasn't embedded.
+  const preload = usePreload();
+  const preloaded = preload.pathname === PAGE_PATH ? preload.markdown ?? '' : '';
+  const [content, setContent] = useState(preloaded);
+  const [error, setError] = useState<string | null>(null);
+  const [expandedSection, setExpandedSection] = useState<string | null>(null);
+  const [parsedSections, setParsedSections] = useState<Section[]>(() => (preloaded ? parseSections(preloaded) : []));
+
+  useEffect(() => {
+    if (preloaded) return;
+    const fetchContent = async () => {
+      try {
+        const response = await fetch(CONTENT_PATH);
+        if (!response.ok) {
+          throw new Error(`Failed to fetch content: ${response.status} ${response.statusText}\nPath: ${CONTENT_PATH}`);
+        }
+        const text = await response.text();
+        // Verify we got markdown content
+        if (text.trim().toLowerCase().startsWith('<!doctype html>')) {
+          throw new Error(`Received HTML instead of markdown. The file may not exist at: ${CONTENT_PATH}`);
+        }
+        setContent(text);
+        setParsedSections(parseSections(text));
+        setError(null);
+      } catch (err) {
+        console.error('Error fetching content:', err);
+        setError(err instanceof Error ? err.message : 'Failed to load content');
+      }
+    };
+
+    fetchContent();
+  }, [preloaded]);
 
   if (error) {
     return (

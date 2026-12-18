@@ -43,6 +43,8 @@ const SEEDS = [
 
 /** Notes URLs → markdown file, mirroring the routes in App.tsx. */
 function markdownFileFor(url) {
+  // Contents page built from a markdown table of contents (QuantumPhysicsMarkdownContents).
+  if (url === '/content/quantum-physics') return '/content/quantum-physics/index.md';
   const parts = url.split('/').filter(Boolean);
   if (parts[0] === 'light' && parts[1] === 'applications' && parts.length === 3) {
     return markdownPathFor('light', undefined, parts[2]);

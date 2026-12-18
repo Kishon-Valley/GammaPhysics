@@ -269,8 +269,9 @@ export function getPageMeta(pathname: string, markdown?: string): PageMeta {
           description: truncate(`AP-style multiple-choice practice for ${pCourse.shortTitle} Unit ${pUnit.number}, ${pUnit.title}, with worked explanations.`),
         }
       : { title: 'Physics Practice Problems', description: DEFAULT_DESCRIPTION };
-  } else if (markdown) meta = metaFromMarkdown(clean, markdown);
-  else if (STATIC_META[clean]) meta = STATIC_META[clean];
+  } else if (STATIC_META[clean]) meta = STATIC_META[clean];
+  // (Static entries win: a contents page may be prerendered with its markdown too.)
+  else if (markdown) meta = metaFromMarkdown(clean, markdown);
   else if (STATIC_META[CANONICAL_ALIASES[clean]]) meta = STATIC_META[CANONICAL_ALIASES[clean]];
   else if (clean.startsWith('/practice')) meta = { title: 'Physics Practice Problems (Coming Soon)', description: DEFAULT_DESCRIPTION };
   else meta = { title: titleFromSlug(clean.split('/').pop() ?? SITE_NAME), description: DEFAULT_DESCRIPTION };

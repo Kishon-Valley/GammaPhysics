@@ -49,8 +49,6 @@ Here, $\mathcal{O}$ is a reference point (often infinity).
 
 The principles of electric fields find extensive applications across physics and engineering, enabling numerous technological advances. 
 
-![Electric Field Applications](/content/images/electromagnetism/field-applications.svg)
-
 In capacitive energy storage systems, parallel plate capacitors create uniform electric fields between conductive surfaces. The field strength depends on the surface charge density σ according to:
 
 $$ \vec{E} = \frac{\sigma}{\epsilon_0}\hat{n} $$
@@ -124,8 +122,6 @@ In devices like linear accelerators, oscillating electric fields accelerate char
 ### Electric Fields in Nature  
 Natural electric fields manifest across various scales in our environment, from atmospheric phenomena to biological systems. 
 
-![Natural Electric Fields](/content/images/electromagnetism/natural-fields.svg)
-
 The relationship between charge separation and electric fields in the atmosphere results in events like lightning. The electric field strength in a thundercloud increases through charge separation until it exceeds air's dielectric strength, approximately 3 MV/m. The potential difference between cloud and ground follows:
 
 $$ V = \int_0^h E(z)dz $$
@@ -184,8 +180,6 @@ These natural electric fields demonstrate the fundamental role of electromagneti
 
 The unification of electric and magnetic fields emerges naturally from the requirement that Maxwell's equations remain invariant under Lorentz transformations. 
 
-![Quantum Electrodynamics](/content/images/electromagnetism/quantum-fields.svg)
-
 The four-dimensional electromagnetic field tensor $F_{\mu\nu}$ elegantly encapsulates this unity:
 
 $$
@@ -242,8 +236,6 @@ $$
 Theory and experiment agree to twelve decimal places, establishing QED as physics' most precisely tested theory.
 
 ## Practice Problems
-
-![Electric Field Problems](/content/images/electromagnetism/practice-problems.svg)
 
 1. A small metal sphere carries a charge of $6.0~\text{μC}$ and creates an electric field. At what distance from the sphere's center will the electric field strength be exactly $500~\text{N/C}$?
 

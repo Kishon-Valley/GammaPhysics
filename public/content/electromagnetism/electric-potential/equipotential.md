@@ -5,8 +5,6 @@
 
 Equipotential surfaces are geometric surfaces where the electric potential remains constant throughout. These surfaces help us understand the structure of electric fields and the behavior of charges in electromagnetic systems. The concept unifies geometric and energetic approaches to electrostatic analysis.
 
-![Equipotential Surfaces](/content/images/electromagnetism/equipotential-surfaces.svg)
-
 ## The Mathematics of Equipotential Surfaces
 
 Equipotential surfaces are defined as the set of points in space where the electric potential is constant:
@@ -26,8 +24,6 @@ $$ \vec{E} \cdot d\vec{r} = 0 $$
 The relationship between electric field and potential is given by the gradient:
 
 $$ \vec{E} = -\nabla V = -\left( \frac{\partial V}{\partial x} \hat{i} + \frac{\partial V}{\partial y} \hat{j} + \frac{\partial V}{\partial z} \hat{k} \right) $$
-
-![Field configurations and equipotential surfaces](/content/images/electromagnetism/field-configurations.svg)
 
 The negative sign shows that the electric field points in the direction of decreasing potential. At each point, the electric field vector is normal to the equipotential surface passing through that point. The magnitude of the electric field relates to the rate of change of potential in the normal direction:
 
@@ -132,8 +128,6 @@ Accuracy depends on mesh refinement near regions of high field gradient and prop
 ## Computational Methods in Electrostatics
 
 For many practical electrostatic systems, analytical solutions are not feasible. Computational methods convert the continuous equations of electrostatics into discrete forms suitable for numerical solution.
-
-![Numerical methods and grid refinement](/content/images/electromagnetism/numerical-methods.svg)
 
 ### Finite Difference Approximations
 

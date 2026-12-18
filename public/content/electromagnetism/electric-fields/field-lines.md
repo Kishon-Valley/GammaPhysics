@@ -91,8 +91,6 @@ $$
 
 ### Single Point Charge
 
-![Electric field lines around a point charge](/content/images/electromagnetism/field-lines-point-charge.svg)
-
 The point charge represents the simplest yet most fundamental configuration in electrostatics. For a point charge $q$ located at the origin, the electric field exhibits perfect spherical symmetry. Field lines emanate radially outward for positive charges or inward for negative charges, forming straight lines that extend to infinity. This radial pattern reflects the underlying physics: the source of the field is concentrated at a single point, and the field's influence spreads uniformly in all directions.
 
 The magnitude of the electric field at any point a distance $r$ from the charge follows the inverse square law:
@@ -111,8 +109,6 @@ where $dN/d\Omega$ represents the number of field lines per unit solid angle, an
 
 ### Electric Dipole
 
-![Electric field lines of a dipole](/content/images/electromagnetism/field-lines-dipole.svg)
-
 The electric dipole configuration consists of two equal but opposite charges, $+q$ and $-q$, separated by a distance $d$. This arrangement generates a more complex field pattern that transitions from the dominant influence of individual charges near the dipole to a characteristic dipolar field at larger distances. Field lines originate at the positive charge and terminate at the negative charge, creating a distinctive pattern that reflects the composite nature of the source.
 
 At distances much larger than the dipole separation ($r \gg d$), the electric field takes on a characteristic form that depends on both the dipole moment $\vec{p} = q\vec{d}$ and the observation position. The field magnitude follows:
@@ -130,8 +126,6 @@ $$ \phi = \frac{1}{4\pi\epsilon_0}\frac{\vec{p}\cdot\hat{r}}{r^2} $$
 This configuration is particularly important as it represents the leading non-zero term in the multipole expansion of any charge distribution with zero net charge. Many molecules, such as water, possess permanent electric dipole moments, making this field pattern fundamental to understanding molecular interactions and dielectric behavior in materials.
 
 ### Parallel Plate Configuration
-
-![Electric field lines between parallel plates](/content/images/electromagnetism/field-lines-parallel-plates.svg)
 
 The parallel plate configuration represents an idealized system that demonstrates the principle of field uniformity. Consider two infinite parallel conducting plates separated by a distance $d$, carrying equal and opposite surface charge densities $+\sigma$ and $-\sigma$. This arrangement creates a remarkably uniform electric field in the region between the plates, with field lines running perpendicular to the plate surfaces.
 
@@ -152,8 +146,6 @@ This configuration forms the basis for capacitors, where the stored energy densi
 $$ u = \frac{1}{2}\epsilon_0E^2 = \frac{\sigma^2}{2\epsilon_0} $$
 
 ### Conducting Sphere
-
-![Electric field lines around a conducting sphere](/content/images/electromagnetism/field-lines-conducting-sphere.svg)
 
 A conducting sphere of radius $R$ carrying a total charge $Q$ exemplifies the principles of charge distribution and field behavior in conductors. In electrostatic equilibrium, the excess charge resides entirely on the sphere's surface due to mutual repulsion of like charges. The resulting field pattern exhibits two distinct regions with markedly different characteristics.
 

@@ -6,7 +6,7 @@
 ### **Introduction to Shock Waves**  
 When an object moves through a medium at a speed greater than the speed of sound in that medium, it generates **shock waves**. These are intense pressure waves that result from the accumulation of sound waves in front of the object. The sudden release of this accumulated energy creates a **sonic boom**, a loud explosive sound heard when the shock wave passes an observer. Shock waves and sonic booms are critical in aerodynamics, astrophysics, and engineering, particularly in the design of supersonic aircraft and spacecraft.
 
-![Shock Wave Formation](/content/waves-and-oscillations/images/shock-wave-formation.svg)
+![Shock Wave Formation](/content/waves-and-oscillations/sound-waves/images/shock-wave-formation.svg)
 
 ---
 

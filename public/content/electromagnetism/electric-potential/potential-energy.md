@@ -31,8 +31,6 @@ $$ U(r) = \frac{kQq}{r} $$
 
 where $k = \frac{1}{4\pi\epsilon_0}$ is Coulomb's constant. This expression reveals several key insights about electrostatic interactions:
 
-![Electric potential energy variation with distance](/content/images/electromagnetism/potential-energy-point-charge.svg)
-
 The potential energy varies inversely with distance, meaning charges experience stronger interactions at closer separations. The sign of the potential energy depends on the product of the charges: like charges (Qq > 0) have positive potential energy, indicating stored energy from pushing them together against their repulsion, while opposite charges (Qq < 0) have negative potential energy, reflecting the work required to pull them apart.
 
 At infinite separation (r → ∞), the potential energy approaches zero, providing a natural reference point. This convention means that the potential energy at any finite separation represents the work required to bring the charges from infinity to that separation.
@@ -60,8 +58,6 @@ For example, in a conductor, excess charges distribute themselves on the surface
 When dealing with extended charge distributions rather than point charges, we must consider the collective contribution of infinitesimal charge elements to the total potential energy. For a continuous distribution, each small element of charge interacts with every other element, leading to a double integral formulation:
 
 $$ U = \frac{k}{2}\iint \frac{dq_1 dq_2}{r_{12}} $$
-
-![Common continuous charge distributions](/content/images/electromagnetism/continuous-charge-distributions.svg)
 
 The factor of $\frac{1}{2}$ in this expression serves a crucial purpose: it prevents double-counting of interactions between charge elements. When we integrate over both charge distributions, each interaction would otherwise be counted twice - once when considering the effect of $dq_1$ on $dq_2$, and again for $dq_2$ on $dq_1$. Since these represent the same physical interaction, we include this factor to obtain the correct total energy.
 
@@ -148,8 +144,6 @@ The transition from classical to quantum mechanics changes our understanding of 
 $$ \hat{H} = -\frac{\hbar^2}{2m}\nabla^2 + \frac{ke^2}{r} $$
 
 This expression, particularly important for atomic systems, shows how quantum mechanics unifies kinetic and potential energy into a single operator that determines the system's evolution. The first term represents the kinetic energy operator, while the second term is the Coulomb potential energy.
-
-![Quantum energy levels and tunneling](/content/images/electromagnetism/quantum-energy-levels.svg)
 
 The quantum mechanical treatment leads to discrete energy levels in atomic systems, given by the eigenvalue equation:
 

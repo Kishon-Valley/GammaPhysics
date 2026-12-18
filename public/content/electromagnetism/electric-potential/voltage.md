@@ -13,8 +13,6 @@ The concept of electric potential emerges naturally from energy considerations i
 
 $$ V = \frac{U}{q} = -\int_\infty^r \vec{E} \cdot d\vec{r} $$
 
-![Electric field lines and equipotential surfaces](/content/images/electromagnetism/potential-field-relationships.svg)
-
 This definition has two main implications: (1) The negative sign shows that the potential is based on work done against the electric field. (2) The path independence of the integral is due to the conservative nature of electrostatic fields, so the potential at a point depends only on the endpoints and not the path taken.
 
 When considering the potential difference between two points, we need only focus on the path connecting them:
@@ -87,8 +85,6 @@ Equipotential surfaces are defined as loci of constant electric potential $V$ in
 
 $$ V(r) = \text{constant} \implies r = \frac{kQ}{V} $$
 
-![Equipotential surfaces and field lines](/content/images/electromagnetism/equipotential-surfaces.svg)
-
 This relationship reveals that equipotential surfaces are more closely spaced near the charge, where the field is stronger, and become more widely separated at greater distances. The spacing between equipotential surfaces directly relates to the strength of the electric field, with closer spacing indicating stronger fields.
 
 ### The Gradient Relationship
@@ -134,8 +130,6 @@ The uniqueness theorem for solutions to Laplace's equation ensures that if we fi
 A central objective in electrostatics is the determination of the electric potential $V$ by solving Laplace's equation, $\nabla^2 V = 0$, within a specified region subject to given boundary conditions. In spherical coordinates, the general solution to Laplace's equation is expressed as an infinite series expansion:
 
 $$ V(r,\theta) = \sum_{l=0}^{\infty} (A_lr^l + B_lr^{-(l+1)})P_l(\cos\theta) $$
-
-![Boundary value solutions and quantum states](/content/images/electromagnetism/boundary-value-solutions.svg)
 
 Here, $P_l(\cos\theta)$ represents the Legendre polynomials, mathematical functions that naturally emerge in the separation of variables approach. The coefficients $A_l$ and $B_l$ are determined by the boundary conditions of the specific problem. The $r^l$ terms describe the potential's behavior at large distances, while the $r^{-(l+1)}$ terms become dominant near the origin.
 
@@ -192,8 +186,6 @@ reveal the fundamental role of symmetry in field theories. This gauge invariance
 The connection between electric potential and electrostatic energy is established by expressing the total potential energy of a charge distribution in two mathematically equivalent forms:
 
 $$ U = \frac{1}{2}\int \rho V\,dV = \frac{\epsilon_0}{2}\int |\nabla V|^2\,dV $$
-
-![Energy storage in electromagnetic systems](/content/images/electromagnetism/potential-energy-storage.svg)
 
 The first form represents the energy as an interaction between charge density ρ and potential V, while the second form expresses it in terms of the electric field strength. These equivalent expressions highlight the dual nature of electromagnetic energy storage: we can view it either as energy stored in charge configurations or as energy stored in the field itself.
 

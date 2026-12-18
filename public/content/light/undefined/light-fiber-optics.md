@@ -2,7 +2,7 @@
 
 ### Introduction
 
-Optical fiber waveguides enable electromagnetic wave propagation at velocities approaching c = 3 × 10⁸ m/s through dielectric cylindrical structures with diameters on the order of 10⁶ m. These waveguides operate on quantum electrodynamic principles where photons, the force carriers of electromagnetic interactions, transmit through silica-based media with minimal attenuation.
+Optical fibers guide light along thin strands of glass. A typical fiber core is only about 8–62.5 µm across (around 10⁻⁵ m), surrounded by a cladding about 125 µm in diameter. In silica glass (refractive index n ≈ 1.45) light travels at about v = c/n ≈ 2 × 10⁸ m/s. Because the core has a slightly higher refractive index than the cladding, light that meets the core–cladding boundary at more than the critical angle undergoes total internal reflection and stays trapped in the core, so it can travel many kilometers with very little loss.
 
 Fiber optic technology implements Maxwell's electromagnetic wave theory in a practical transmission medium, achieving information transfer rates of multiple terabits per second through modulation of optical carriers with frequencies of approximately 10¹⁴ Hz. The waveguiding mechanism relies on the refractive index differential between core and cladding materials, creating the boundary conditions necessary for guided wave propagation.
 
@@ -325,8 +325,6 @@ Just as different roads serve different purposes—from neighborhood streets to 
 
 Imagine a highway with just one lane—traffic flows smoothly without merging or lane changes. Single-mode fibers work on a similar principle, guiding light along a single path. With core diameters of just 8-10 micrometers (about one-tenth the width of a human hair), these fibers permit only the fundamental mode to propagate.
 
-![Single-Mode vs. Multimode Fiber Comparison](/content/images/applications/fiber-singlemode-multimode.svg)
-
 This single-path approach offers significant advantages:
 
 - Virtually unlimited bandwidth-distance products
@@ -403,8 +401,6 @@ PMF implementations include:
 - Elliptical-core or elliptical-cladding designs
 
 #### Photonic Crystal Fibers
-
-![Photonic Crystal Fiber Structure](/content/images/applications/fiber-pcf-structure.svg)
 
 Photonic crystal fibers (PCFs) utilize periodic microstructured air-hole arrays to manipulate waveguide properties. Two primary guidance mechanisms exist:
 
@@ -869,8 +865,6 @@ Fiber-based quantum systems exploit the quantum properties of light for secure c
 
 ## Fiber Optic Communication Systems
 
-![Fiber Optic Communication System Overview](/content/images/applications/fiber-communication-system.svg)
-
 A complete fiber optic communication system integrates multiple components working in harmony to transmit information across vast distances. At its core, the system consists of:
 
 1. **Transmitters** that convert electrical signals to optical pulses using either direct modulation of laser diodes or external modulators for higher performance
@@ -884,8 +878,6 @@ A complete fiber optic communication system integrates multiple components worki
 Modern systems employ sophisticated techniques like wavelength division multiplexing (WDM), where multiple wavelengths of light carry independent data streams through the same fiber, dramatically increasing capacity. The latest coherent optical systems can transmit data at rates exceeding 400 Gbps per wavelength channel, with total system capacities reaching multiple terabits per second.
 
 ## Medical and Industrial Applications
-
-![Fiber Optic Medical Applications](/content/images/applications/fiber-medical-applications.svg)
 
 Beyond telecommunications, fiber optics have transformed numerous fields:
 

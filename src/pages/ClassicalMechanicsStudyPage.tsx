@@ -30,10 +30,8 @@ const ClassicalMechanicsStudyPage: React.FC = () => {
         if (subsectionId) {
           const mapping = pathMap[subsectionId] || { fileName: subsectionId, section: sectionId };
           filePath = `/content/classical-mechanics/${mapping.section}/${mapping.fileName}.md`;
-          console.log('Loading content from:', filePath);
         } else {
           filePath = `/content/classical-mechanics/${sectionId}.md`;
-          console.log('Loading content from:', filePath);
         }
 
         const response = await fetch(filePath);
@@ -42,18 +40,20 @@ const ClassicalMechanicsStudyPage: React.FC = () => {
         }
 
         const text = await response.text();
-        console.log('Raw markdown content:', text.substring(0, 500)); // Debug log
-        
+        // Missing files come back as the site's HTML shell (status 200), not a 404.
+        if (text.trim().toLowerCase().startsWith('<!doctype html')) {
+          throw new Error('missing');
+        }
+
         // Extract Q&A pairs from the content
         const extractedQaPairs = extractQuestionsAndAnswers(text);
-        console.log('Extracted Q&A pairs:', extractedQaPairs); // Debug log
         setQaPairs(extractedQaPairs);
 
         // Don't remove Q&A sections from main content
         setContent(text);
 
       } catch (err) {
-        console.error('Error in fetchContent:', err);
+        if (!(err instanceof Error && err.message === 'missing')) console.error('Error in fetchContent:', err);
         setError(err instanceof Error ? err.message : 'An error occurred');
       } finally {
         setIsLoading(false);
@@ -80,12 +80,18 @@ const ClassicalMechanicsStudyPage: React.FC = () => {
         <Link to="/classical-mechanics" className="inline-block mb-4 text-blue-600 hover:underline">
           ← Back to Classical Mechanics
         </Link>
-        <div className="mt-4 text-red-600">Error: {error}</div>
+        <h1 className="mt-4 mb-2 text-2xl font-bold">This page has moved</h1>
+        <p className="text-gray-700 dark:text-gray-300">
+          The {sectionId?.replace(/-/g, ' ')} notes are listed on the{' '}
+          <Link to="/classical-mechanics" className="text-blue-600 hover:underline">
+            Classical Mechanics contents page
+          </Link>
+          .
+        </p>
       </div>
     );
   }
 
-  console.log('Rendering qaPairs:', qaPairs);
 
   return (
     <div className="p-4 mx-auto max-w-4xl">

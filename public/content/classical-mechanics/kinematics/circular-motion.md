@@ -400,4 +400,4 @@ $$T = \frac{2 \pi r}{v} = \frac{2 \pi \times 7,000,000 \text{ m}}{7000 \text{ m/
 3. Period and frequency are inversely related
 4. Uniform circular motion has constant speed but changing velocity direction
 
-[&larr; Back to Kinematics](/classical-mechanics/kinematics) | [&larr; Back to Classical Mechanics](/classical-mechanics)
+[&larr; Back to Classical Mechanics](/classical-mechanics)

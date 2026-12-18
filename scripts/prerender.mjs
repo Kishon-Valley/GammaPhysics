@@ -121,6 +121,18 @@ function notesUrlsFromFiles() {
   });
 }
 
+/** Renders a page, retrying once on a timeout: the first render of a heavy page
+ *  (the 3D sims) can pass the time limit while its code loads, and the retry is fast
+ *  because the code is then cached. Without this, /free-fall could silently drop out. */
+async function renderWithRetry(url, preload) {
+  try {
+    return await render(url, preload);
+  } catch (err) {
+    if (!/timed out/i.test(String(err?.message ?? err))) throw err;
+    return render(url, preload);
+  }
+}
+
 const queue = [...new Set([...SEEDS, ...notesUrlsFromFiles()])];
 const seen = new Set(queue);
 const written = [];
@@ -141,7 +153,7 @@ while (queue.length) {
 
   let body;
   try {
-    body = await render(url, preload);
+    body = await renderWithRetry(url, preload);
   } catch (err) {
     skipped.push(`${url}  (render error: ${err?.message ?? err})`);
     continue;

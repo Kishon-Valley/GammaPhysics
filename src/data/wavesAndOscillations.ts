@@ -54,6 +54,11 @@ export const wavesAndOscillationsContent: ContentData = {
           id: "mathematical-description",
           title: "1.3 Mathematical Description (Wave Equation, Solutions)",
           content: {}
+        },
+        {
+          id: "wave-impedance-intensity",
+          title: "1.4 Wave Impedance and Intensity",
+          content: {}
         }
       ]
     },

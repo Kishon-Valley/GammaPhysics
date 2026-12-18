@@ -1,8 +1,7 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Book, Brain, Microscope, Menu, X, Heart } from 'lucide-react';
+import { ArrowRight, Book, Brain, Microscope } from 'lucide-react';
 import { topics } from '../data/topics';
-import { useState } from 'react';
 
 const AtomBackground = () => {
   return (
@@ -95,117 +94,13 @@ const AtomBackground = () => {
 };
 
 export function LandingPage() {
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
-
-  const navigationLinks = [
-    { name: 'Home', path: '/' },
-    { name: 'Concepts', path: '/concepts' },
-    { name: 'Simulations', path: 'https://animations.gammaphysics.app/', external: true },
-    { name: 'Definitions', path: '/definitions' },
-    { name: 'Contact', path: '/contact' },
-  ];
-
   return (
     <div className="min-h-screen bg-gradient-to-b from-white to-blue-50">
-      <AtomBackground />
-      
-      {/* Navigation */}
-      <nav className="fixed top-0 right-0 left-0 z-50 shadow-sm backdrop-blur-sm bg-white/80">
-        <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
-          <div className="flex justify-between items-center h-16">
-            <Link to="/" className="flex items-center text-2xl font-bold text-blue-600">
-              <img src="/images/GammaphysicsLogo.jpg" alt="GammaPhysics Logo" className="w-8 h-8 mr-2" />
-              GammaPhysics
-            </Link>
-            
-            {/* Desktop Navigation */}
-            <div className="hidden items-center space-x-8 md:flex">
-              {navigationLinks.map((link) => (
-                link.external ? (
-                  <a
-                    key={link.path}
-                    href={link.path}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-gray-600 transition-colors hover:text-blue-600"
-                  >
-                    {link.name}
-                  </a>
-                ) : (
-                  <Link
-                    key={link.path}
-                    to={link.path}
-                    className="text-gray-600 transition-colors hover:text-blue-600"
-                  >
-                    {link.name}
-                  </Link>
-                )
-              ))}
-              <Link to="/donate">
-                <button className="flex items-center px-4 py-2 text-white bg-pink-600 rounded-full transition-colors hover:bg-pink-700">
-                  <Heart className="mr-2 w-4 h-4" />
-                Support Us
-                </button>
-              </Link>
-            </div>
-
-            {/* Mobile menu button */}
-            <button
-              onClick={() => setIsMenuOpen(!isMenuOpen)}
-              className="p-2 text-gray-600 rounded-md md:hidden hover:text-blue-600"
-            >
-              {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-            </button>
-          </div>
-        </div>
-
-        {/* Mobile Navigation */}
-        {isMenuOpen && (
-          <motion.div
-            initial={{ opacity: 0, y: -20 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="bg-white border-t md:hidden"
-          >
-            <div className="px-4 pt-2 pb-3 space-y-1">
-              {navigationLinks.map((link) => (
-                link.external ? (
-                  <a
-                    key={link.path}
-                    href={link.path}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="block px-3 py-2 text-gray-600 transition-colors hover:text-blue-600"
-                    onClick={() => setIsMenuOpen(false)}
-                  >
-                    {link.name}
-                  </a>
-                ) : (
-                  <Link
-                    key={link.path}
-                    to={link.path}
-                    className="block px-3 py-2 text-gray-600 transition-colors hover:text-blue-600"
-                    onClick={() => setIsMenuOpen(false)}
-                  >
-                    {link.name}
-                  </Link>
-                )
-              ))}
-              <Link to="/donate" onClick={() => setIsMenuOpen(false)}>
-                <button className="flex justify-center items-center px-4 py-2 mt-2 w-full text-white bg-pink-600 rounded-full transition-colors hover:bg-pink-700">
-                  <Heart className="mr-2 w-4 h-4" />
-                  Support Us
-                </button>
-              </Link>
-            </div>
-          </motion.div>
-        )}
-      </nav>
-
-      {/* Add margin-top to account for fixed navbar */}
-      <div className="pt-16">
-        {/* Hero Section */}
+      <div>
+        {/* Hero Section (the atom background stays inside it, behind the text) */}
         <div className="overflow-hidden relative">
-          <div className="px-4 py-24 mx-auto max-w-7xl sm:px-6 lg:px-8">
+          <AtomBackground />
+          <div className="relative px-4 py-24 mx-auto max-w-7xl sm:px-6 lg:px-8">
             <div className="text-center">
               <motion.h1 
                 className="text-6xl font-extrabold tracking-tight md:text-7xl"

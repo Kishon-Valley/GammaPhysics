@@ -1,5 +1,5 @@
-import { lazy, Suspense, useState } from 'react';
-import { Menu, X, Book, Brain, Microscope, Heart, GraduationCap } from 'lucide-react';
+import { lazy, Suspense, useEffect, useState } from 'react';
+import { Menu, X, Book, BookOpen, Brain, Microscope, Heart, GraduationCap } from 'lucide-react';
 import { Routes, Route, Link, useLocation } from 'react-router-dom';
 import { ThemeProvider } from './contexts/ThemeContext';
 import { ThemeToggle } from './components/ThemeToggle';
@@ -47,12 +47,17 @@ const navigationItems = [
   { icon: Book, label: 'Concepts', path: '/concepts' },
   { icon: Microscope, label: 'Simulations', path: '/simulations' },
   { icon: Brain, label: 'Free Fall', path: '/free-fall' },
-  { icon: Brain, label: 'Definitions', path: '/definitions' },
+  { icon: BookOpen, label: 'Definitions', path: '/definitions' },
 ];
 
 function App() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const { pathname } = useLocation();
+
+  // Close the mobile menu whenever the page changes (links, back/forward).
+  useEffect(() => {
+    setIsMenuOpen(false);
+  }, [pathname]);
 
   // Embeddable simulations (for teachers' sites and LMSs): no site menu or footer.
   if (pathname.startsWith('/embed/')) {
@@ -81,33 +86,40 @@ function App() {
                   </Link>
                 </div>
                 
-                {/* Desktop Navigation */}
-                <div className="hidden items-center space-x-6 lg:flex">
-                  {navigationItems.map((item) => (
+                <div className="flex items-center gap-3 lg:gap-6">
+                  {/* Desktop Navigation */}
+                  <div className="hidden items-center space-x-6 lg:flex">
+                    {navigationItems.map((item) => (
+                      <Link
+                        key={item.path}
+                        to={item.path}
+                        className="flex items-center whitespace-nowrap text-gray-600 hover:text-blue-600 dark:text-gray-400 dark:hover:text-blue-400"
+                      >
+                        <item.icon className="mr-2 w-5 h-5" aria-hidden="true" />
+                        {item.label}
+                      </Link>
+                    ))}
+                    {/* Separate Donate Button */}
                     <Link
-                      key={item.path}
-                      to={item.path}
-                      className="flex items-center whitespace-nowrap text-gray-600 hover:text-blue-600 dark:text-gray-400 dark:hover:text-blue-400"
+                      to="/donate"
+                      className="flex items-center px-4 py-2 text-white bg-blue-600 rounded-md hover:bg-blue-700 dark:bg-blue-500 dark:hover:bg-blue-600"
                     >
-                      <item.icon className="mr-2 w-5 h-5" />
-                      {item.label}
+                      <Heart className="mr-2 w-5 h-5" aria-hidden="true" />
+                      Donate
                     </Link>
-                  ))}
-                  {/* Separate Donate Button */}
-                  <Link
-                    to="/donate"
-                    className="flex items-center px-4 py-2 text-white bg-blue-600 rounded-md hover:bg-blue-700 dark:bg-blue-500 dark:hover:bg-blue-600"
-                  >
-                    <Heart className="mr-2 w-5 h-5" />
-                    Donate
-                  </Link>
-                </div>
+                  </div>
 
-                {/* Mobile menu button */}
-                <div className="lg:hidden">
+                  {/* In the nav row (not fixed), so it never covers the menu button or Donate. */}
+                  <ThemeToggle />
+
+                  {/* Mobile menu button */}
                   <button
+                    type="button"
                     onClick={() => setIsMenuOpen(!isMenuOpen)}
-                    className="p-2 text-gray-600 rounded-md hover:text-gray-900 hover:bg-gray-100 dark:text-gray-400 dark:hover:text-gray-100 dark:hover:bg-gray-800"
+                    aria-label={isMenuOpen ? 'Close menu' : 'Open menu'}
+                    aria-expanded={isMenuOpen}
+                    aria-controls="mobile-menu"
+                    className="p-2 text-gray-600 rounded-md lg:hidden hover:text-gray-900 hover:bg-gray-100 dark:text-gray-400 dark:hover:text-gray-100 dark:hover:bg-gray-700"
                   >
                     {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
                   </button>
@@ -116,32 +128,32 @@ function App() {
 
               {/* Mobile Navigation Menu */}
               {isMenuOpen && (
-                <div className="lg:hidden">
+                <div id="mobile-menu" className="lg:hidden">
                   <div className="px-2 pt-2 pb-3 space-y-1">
                     {navigationItems.map((item) => (
                       <Link
                         key={item.path}
                         to={item.path}
-                        className="flex items-center px-3 py-2 text-gray-600 rounded-md hover:text-blue-600 hover:bg-gray-100 dark:text-gray-400 dark:hover:text-blue-400 dark:hover:bg-gray-800"
+                        onClick={() => setIsMenuOpen(false)}
+                        className="flex items-center px-3 py-2 text-gray-600 rounded-md hover:text-blue-600 hover:bg-gray-100 dark:text-gray-400 dark:hover:text-blue-400 dark:hover:bg-gray-700"
                       >
-                        <item.icon className="mr-2 w-5 h-5" />
+                        <item.icon className="mr-2 w-5 h-5" aria-hidden="true" />
                         {item.label}
                       </Link>
                     ))}
                     {/* Mobile Donate Button */}
                     <Link
                       to="/donate"
+                      onClick={() => setIsMenuOpen(false)}
                       className="flex items-center px-3 py-2 mt-2 text-white bg-blue-600 rounded-md hover:bg-blue-700 dark:bg-blue-500 dark:hover:bg-blue-600"
                     >
-                      <Heart className="mr-2 w-5 h-5" />
+                      <Heart className="mr-2 w-5 h-5" aria-hidden="true" />
                       Donate
                     </Link>
                   </div>
                 </div>
               )}
             </div>
-
-            <ThemeToggle />
           </nav>
 
           <main className="px-4 py-8 mx-auto max-w-7xl sm:px-6 lg:px-8">

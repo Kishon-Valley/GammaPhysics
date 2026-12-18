@@ -14,7 +14,9 @@ A fluid is a substance that can flow and deform continuously under applied stres
 
 Density is one of the most fundamental properties of matter that plays a crucial role in fluid mechanics. Represented by the Greek letter $\rho$ (rho), density describes how much mass is packed into a given volume of a substance. Mathematically, we express density as:
 
-$$ \rho = \frac{m}{V} $$
+$$
+\rho = \frac{m}{V}
+$$
 
 This elegant relationship tells us that density is simply the mass of a substance divided by the volume it occupies. In the International System of Units (SI), we measure density in kilograms per cubic meter (kg/m³). This means that a substance with a density of 1000 kg/m³ has 1000 kilograms of mass packed into every cubic meter of volume.
 
@@ -22,7 +24,9 @@ Understanding density helps us explain many everyday phenomena. For instance, wh
 
 Closely related to density is the concept of specific gravity (SG), a dimensionless quantity that compares the density of a substance to that of water at 4°C (where water has its maximum density of 1000 kg/m³). We express specific gravity as:
 
-$$ SG = \frac{\rho_{\text{substance}}}{\rho_{\text{water}}} $$
+$$
+SG = \frac{\rho_{\text{substance}}}{\rho_{\text{water}}}
+$$
 
 Specific gravity provides us with an intuitive way to understand relative densities. A substance with a specific gravity greater than 1 will sink in water, while one with a specific gravity less than 1 will float. For example, mercury has a specific gravity of 13.6, which means it's 13.6 times denser than water. This explains why mercury forms a dense, silvery pool at the bottom of a container when mixed with water.
 
@@ -41,7 +45,9 @@ In engineering applications, understanding density and specific gravity is cruci
 
 Pressure is a fundamental concept in fluid mechanics that describes how forces are transmitted through fluids. At its core, pressure represents the force applied perpendicular to a surface per unit area. This relationship is expressed mathematically as:
 
-$$ P = \frac{F}{A} $$
+$$
+P = \frac{F}{A}
+$$
 
 where $F$ is the force acting perpendicular to the surface and $A$ is the area over which the force is distributed. In the SI system, pressure is measured in Pascals (Pa), where 1 Pascal equals one Newton per square meter (1 Pa = 1 N/m²). To put this in perspective, the atmospheric pressure at sea level is approximately 101,325 Pa, or about 101.3 kPa.
 
@@ -55,7 +61,9 @@ When discussing pressure in fluids, we encounter three important types that help
 
 **Absolute Pressure** represents the total pressure at a point, including all contributions. It's measured relative to a perfect vacuum and is always positive. In mathematical terms:
 
-$$ P_{\text{absolute}} = P_{\text{gauge}} + P_{\text{atmospheric}} $$
+$$
+P_{\text{absolute}} = P_{\text{gauge}} + P_{\text{atmospheric}}
+$$
 
 **Gauge Pressure** is what most pressure measuring devices actually display. It's the pressure relative to atmospheric pressure, and it can be either positive or negative. When you check your car's tire pressure, you're measuring gauge pressure.
 
@@ -88,7 +96,9 @@ Hydrostatic pressure is a fundamental concept that explains how pressure varies 
 
 The mathematical relationship describing hydrostatic pressure is elegantly simple yet profound:
 
-$$ P = P_0 + \rho gh $$
+$$
+P = P_0 + \rho gh
+$$
 
 This equation, often called the hydrostatic pressure equation, tells us a complete story about pressure variation in fluids. Let's understand each term:
 
@@ -126,7 +136,9 @@ In Everyday Life:
 
 A practical example helps illustrate these concepts: Consider a typical swimming pool 2 meters deep. At the bottom, the hydrostatic pressure is:
 
-$$ P = 101,300 + (1000)(9.81)(2) = 120,920 \text{ Pa} $$
+$$
+P = 101,300 + (1000)(9.81)(2) = 120,920 \text{ Pa}
+$$
 
 This means the pressure at the bottom is about 20% higher than at the surface, explaining why your ears feel pressure when diving to the pool's bottom.
 
@@ -136,7 +148,9 @@ Understanding hydrostatic pressure is crucial for many applications, from design
 
 Pascal's Law states that pressure applied to an enclosed fluid is transmitted undiminished throughout the fluid and acts perpendicular to every surface. This principle forms the basis for hydraulic systems and can be expressed mathematically as:
 
-$$ \frac{F_1}{A_1} = \frac{F_2}{A_2} $$
+$$
+\frac{F_1}{A_1} = \frac{F_2}{A_2}
+$$
 
 ![Pascal's Law](../../../images/classical-mechanics/fluid-mechanics/pascals-law.svg)
 *Figure 5: Pascal's Law demonstrated in a hydraulic system*
@@ -149,7 +163,9 @@ Have you ever wondered why massive steel ships float while a small metal coin si
 
 Archimedes' Principle states that any object immersed in a fluid experiences an upward buoyant force equal to the weight of the fluid displaced by that object. This fundamental principle is expressed mathematically as:
 
-$$ F_B = \rho_{\text{fluid}} V_{\text{displaced}} g $$
+$$
+F_B = \rho_{\text{fluid}} V_{\text{displaced}} g
+$$
 
 where:
 - $F_B$ is the buoyant force
@@ -187,7 +203,9 @@ In this scenario, the object's weight exceeds the buoyant force, causing it to s
 
 For floating objects, we can write a balance equation:
 
-$$ \rho_{\text{object}} V_{\text{object}} g = \rho_{\text{fluid}} V_{\text{displaced}} g $$
+$$
+\rho_{\text{object}} V_{\text{object}} g = \rho_{\text{fluid}} V_{\text{displaced}} g
+$$
 
 This equation reveals that the fraction of an object submerged equals the ratio of its density to the fluid's density. For example, if an iceberg's density is 917 kg/m³, then 917/1000 = 91.7% of its volume will be submerged in seawater.
 
@@ -219,7 +237,9 @@ Understanding buoyancy and Archimedes' Principle is crucial not only for enginee
 
 Surface tension ($\gamma$) arises from the cohesive forces between liquid molecules at the surface. It is defined as the force per unit length acting along the surface:
 
-$$ \gamma = \frac{F}{L} $$
+$$
+\gamma = \frac{F}{L}
+$$
 
 ![Surface Tension](../../../images/classical-mechanics/fluid-mechanics/surface-tension.svg)
 *Figure 7: Surface tension effects showing molecular forces and resulting phenomena*
@@ -228,7 +248,9 @@ Surface tension leads to several phenomena:
 
 1. Formation of liquid drops
 2. Capillary action, described by the equation:
-   $$ h = \frac{2\gamma \cos\theta}{\rho g r} $$
+   $$
+   h = \frac{2\gamma \cos\theta}{\rho g r}
+   $$
    where $h$ is the height of liquid rise, $\theta$ is the contact angle, and $r$ is the tube radius
 
 ![Capillary Action](../../../images/classical-mechanics/fluid-mechanics/capillary-action.svg)
@@ -375,8 +397,12 @@ Consider a hydraulic lift system used in an auto repair shop. If the input pisto
 *Figure 10: Schematic diagram of a hydraulic lift system*
 
 Using Pascal's Law:
-$$ \frac{100\text{ N}}{10\text{ cm}^2} = \frac{F_2}{200\text{ cm}^2} $$
-$$ F_2 = 2000\text{ N} $$
+$$
+\frac{100\text{ N}}{10\text{ cm}^2} = \frac{F_2}{200\text{ cm}^2}
+$$
+$$
+F_2 = 2000\text{ N}
+$$
 
 This demonstrates the practical advantage of hydraulic systems in force multiplication.
 

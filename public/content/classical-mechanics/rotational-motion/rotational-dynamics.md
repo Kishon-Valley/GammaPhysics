@@ -17,7 +17,9 @@ Dynamics of rotational motion deals with the causes of rotational motion, specif
 
 Torque is the rotational equivalent of force and is defined as the product of the force applied and the lever arm (the perpendicular distance from the axis of rotation to the line of action of the force).
 
-$$\tau = rF\sin\theta$$
+$$
+\tau = rF\sin\theta
+$$
 
 Where:
 - $\tau$ is the torque.
@@ -31,7 +33,9 @@ Where:
 
 Newton's second law for rotation states that the net torque acting on an object is equal to the product of its moment of inertia and its angular acceleration.
 
-$$\sum \tau = I\alpha$$
+$$
+\sum \tau = I\alpha
+$$
 
 Where:
 - $\sum \tau$ is the net torque.
@@ -43,10 +47,14 @@ Where:
 A force of 10 N is applied tangentially to the edge of a wheel with a radius of 0.5 meters. If the wheel has a moment of inertia of 2 kg⋅m², calculate the angular acceleration.
 
 1. **Calculate the Torque**:
-   $$ \tau = rF = 0.5 \text{ m} \times 10 \text{ N} = 5 \text{ N}\cdot\text{m} $$
+   $$
+   \tau = rF = 0.5 \text{ m} \times 10 \text{ N} = 5 \text{ N}\cdot\text{m}
+   $$
 
 2. **Calculate the Angular Acceleration**:
-   $$ \alpha = \frac{\tau}{I} = \frac{5 \text{ N}\cdot\text{m}}{2 \text{ kg}\cdot\text{m}^2} = 2.5 \text{ rad/s}^2 $$
+   $$
+   \alpha = \frac{\tau}{I} = \frac{5 \text{ N}\cdot\text{m}}{2 \text{ kg}\cdot\text{m}^2} = 2.5 \text{ rad/s}^2
+   $$
 
 
 
@@ -72,7 +80,9 @@ The moment of inertia ($I$) is a measure of an object's resistance to changes in
 
 The parallel axis theorem allows us to calculate the moment of inertia about any axis parallel to an axis through the center of mass.
 
-$$I = I_{\text{cm}} + md^2$$
+$$
+I = I_{\text{cm}} + md^2
+$$
 
 Where:
 - $I_{\text{cm}}$ is the moment of inertia about the center of mass.
@@ -83,7 +93,9 @@ Where:
 
 A solid cylinder has a mass of 5 kg and a radius of 0.2 m. Calculate its moment of inertia about its central axis.
 
-$$ I = \frac{1}{2}mr^2 = \frac{1}{2} \times 5 \text{ kg} \times (0.2 \text{ m})^2 = 0.1 \text{ kg}\cdot\text{m}^2 $$
+$$
+I = \frac{1}{2}mr^2 = \frac{1}{2} \times 5 \text{ kg} \times (0.2 \text{ m})^2 = 0.1 \text{ kg}\cdot\text{m}^2
+$$
 
 
 
@@ -97,7 +109,9 @@ For example, a figure skater spinning with arms extended has a larger moment of 
 
 Rotational kinetic energy is the kinetic energy associated with the rotation of an object. It is given by:
 
-$$ K_{\text{rot}} = \frac{1}{2}I\omega^2 $$
+$$
+K_{\text{rot}} = \frac{1}{2}I\omega^2
+$$
 
 Where:
 - $I$ is the moment of inertia
@@ -107,7 +121,9 @@ Where:
 
 A flywheel with a moment of inertia of 0.5 kg⋅m² is rotating at an angular velocity of 10 rad/s. Calculate its rotational kinetic energy.
 
-$$ K_{\text{rot}} = \frac{1}{2}I\omega^2 = \frac{1}{2} \times 0.5 \text{ kg}\cdot\text{m}^2 \times (10 \text{ rad/s})^2 = 25 \text{ J} $$
+$$
+K_{\text{rot}} = \frac{1}{2}I\omega^2 = \frac{1}{2} \times 0.5 \text{ kg}\cdot\text{m}^2 \times (10 \text{ rad/s})^2 = 25 \text{ J}
+$$
 
 
 
@@ -121,20 +137,26 @@ In rotational motion, work is done when a torque causes an object to rotate thro
 
 The work done by a torque (τ) rotating an object through an angular displacement (θ) is:
 
-$$ W = \tau\theta $$
+$$
+W = \tau\theta
+$$
 
 This equation shows that work in rotational motion depends on both the magnitude of the torque and the angular displacement through which it acts. For example, a torque of 5 N⋅m rotating an object through π radians does 15.7 J of work.
 
 Power in rotational motion represents the rate at which work is done. It is given by:
 
-$$ P = \tau\omega $$
+$$
+P = \tau\omega
+$$
 
 where ω is the angular velocity. This equation parallels the linear motion relationship P = Fv, highlighting the connection between linear and rotational dynamics.
 
 Example:
 A motor exerts a torque of 10 N⋅m on a wheel, causing it to rotate at an angular velocity of 5 rad/s. Calculate the power delivered by the motor.
 
-$$ P = \tau\omega = 10 \text{ N}\cdot\text{m} \times 5 \text{ rad/s} = 50 \text{ W} $$
+$$
+P = \tau\omega = 10 \text{ N}\cdot\text{m} \times 5 \text{ rad/s} = 50 \text{ W}
+$$
 
 This means the motor delivers 50 joules of energy per second to maintain the wheel's rotation.
 

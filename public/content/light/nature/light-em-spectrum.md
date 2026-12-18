@@ -502,7 +502,9 @@ Remote sensing applications span environmental monitoring, agriculture, and reso
 
 2. **Question:** An X-ray machine operates at 50 keV. Calculate the wavelength of these X-rays.
    **Answer:** Using the energy-wavelength relationship $$E = \frac{hc}{\lambda}$$, we find:
-   $$\lambda = \frac{hc}{E} = \frac{(6.626 \times 10^{-34} \text{ J}\cdot\text{s}) \times (3 \times 10^8 \text{ m/s})}{50 \times 10^3 \times 1.602 \times 10^{-19} \text{ J}} = 2.48 \times 10^{-11} \text{ m} = 0.0248 \text{ nm}$$
+   $$
+   \lambda = \frac{hc}{E} = \frac{(6.626 \times 10^{-34} \text{ J}\cdot\text{s}) \times (3 \times 10^8 \text{ m/s})}{50 \times 10^3 \times 1.602 \times 10^{-19} \text{ J}} = 2.48 \times 10^{-11} \text{ m} = 0.0248 \text{ nm}
+   $$
    This wavelength is in the X-ray region of the spectrum.
 
 3. **Question:** A radio station broadcasts at 98.5 MHz. What is the wavelength of these radio waves, and what type of propagation mechanism would they primarily use?
@@ -511,7 +513,9 @@ Remote sensing applications span environmental monitoring, agriculture, and reso
 4. **Question:** In an optical fiber communication system, light with a wavelength of 1550 nm is used. Calculate the frequency and photon energy of this radiation.
    **Answer:** The frequency is $$f = \frac{c}{\lambda} = \frac{3 \times 10^8 \text{ m/s}}{1550 \times 10^{-9} \text{ m}} = 1.94 \times 10^{14} \text{ Hz}$$. 
    The photon energy is:
-   $$E = hf = (6.626 \times 10^{-34} \text{ J}\cdot\text{s}) \times (1.94 \times 10^{14} \text{ Hz}) = 1.28 \times 10^{-19} \text{ J} = 0.80 \text{ eV}$$
+   $$
+   E = hf = (6.626 \times 10^{-34} \text{ J}\cdot\text{s}) \times (1.94 \times 10^{14} \text{ Hz}) = 1.28 \times 10^{-19} \text{ J} = 0.80 \text{ eV}
+   $$
    This infrared radiation is used because silica fibers exhibit minimum attenuation at this wavelength.
 
 5. **Question:** A material has a linear attenuation coefficient $$\mu = 0.5 \text{ cm}^{-1}$$ for a particular X-ray energy. What thickness of this material would reduce the X-ray intensity to 10% of its initial value?
@@ -529,7 +533,9 @@ Remote sensing applications span environmental monitoring, agriculture, and reso
 8. **Question:** A black body at temperature T = 5800 K (approximately the Sun's surface temperature) emits electromagnetic radiation. At what wavelength is the emission intensity maximum?
    **Answer:** Using Wien's displacement law, $$\lambda_{\text{max}} = \frac{b}{T}$$, where $$b \approx 2.898 \times 10^{-3} \text{ m}\cdot\text{K}$$. 
    Therefore:
-   $$\lambda_{\text{max}} = \frac{2.898 \times 10^{-3} \text{ m}\cdot\text{K}}{5800 \text{ K}} = 5.0 \times 10^{-7} \text{ m} = 500 \text{ nm}$$
+   $$
+   \lambda_{\text{max}} = \frac{2.898 \times 10^{-3} \text{ m}\cdot\text{K}}{5800 \text{ K}} = 5.0 \times 10^{-7} \text{ m} = 500 \text{ nm}
+   $$
    This wavelength corresponds to green-blue light in the visible spectrum, which explains why the Sun appears yellow-white (the combined effect of all visible wavelengths with a peak in the green-blue region).
 
 9. **Question:** In a microwave oven operating at 2.45 GHz, what is the primary mechanism by which food is heated?

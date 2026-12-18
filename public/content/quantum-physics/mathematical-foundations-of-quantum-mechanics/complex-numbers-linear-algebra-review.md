@@ -170,23 +170,33 @@ Compute the inner product of the quantum states $|\psi\rangle = \frac{1}{\sqrt{3
 **Answer:**  
 The inner product is calculated as:
 
-$$\langle\phi|\psi\rangle = \langle\phi|(\frac{1}{\sqrt{3}}|0\rangle + \frac{\sqrt{2}}{\sqrt{3}}|1\rangle) = \frac{1}{\sqrt{3}}\langle\phi|0\rangle + \frac{\sqrt{2}}{\sqrt{3}}\langle\phi|1\rangle$$
+$$
+\langle\phi|\psi\rangle = \langle\phi|(\frac{1}{\sqrt{3}}|0\rangle + \frac{\sqrt{2}}{\sqrt{3}}|1\rangle) = \frac{1}{\sqrt{3}}\langle\phi|0\rangle + \frac{\sqrt{2}}{\sqrt{3}}\langle\phi|1\rangle
+$$
 
 Expanding $\langle\phi|$:
 
-$$\langle\phi| = (\frac{1}{2}\langle 0| - \frac{\sqrt{3}}{2}\langle 1|)$$
+$$
+\langle\phi| = (\frac{1}{2}\langle 0| - \frac{\sqrt{3}}{2}\langle 1|)
+$$
 
 Substituting:
 
-$$\langle\phi|\psi\rangle = \frac{1}{\sqrt{3}} \cdot \frac{1}{2} \langle 0|0\rangle - \frac{\sqrt{3}}{2} \cdot \frac{1}{\sqrt{3}} \langle 1|0\rangle + \frac{\sqrt{2}}{\sqrt{3}} \cdot \frac{1}{2} \langle 0|1\rangle - \frac{\sqrt{3}}{2} \cdot \frac{\sqrt{2}}{\sqrt{3}} \langle 1|1\rangle$$
+$$
+\langle\phi|\psi\rangle = \frac{1}{\sqrt{3}} \cdot \frac{1}{2} \langle 0|0\rangle - \frac{\sqrt{3}}{2} \cdot \frac{1}{\sqrt{3}} \langle 1|0\rangle + \frac{\sqrt{2}}{\sqrt{3}} \cdot \frac{1}{2} \langle 0|1\rangle - \frac{\sqrt{3}}{2} \cdot \frac{\sqrt{2}}{\sqrt{3}} \langle 1|1\rangle
+$$
 
 Since $\langle i|j\rangle = \delta_{ij}$ (Kronecker delta), we have $\langle 0|0\rangle = \langle 1|1\rangle = 1$ and $\langle 0|1\rangle = \langle 1|0\rangle = 0$. Therefore:
 
-$$\langle\phi|\psi\rangle = \frac{1}{\sqrt{3}} \cdot \frac{1}{2} \cdot 1 - \frac{\sqrt{3}}{2} \cdot \frac{\sqrt{2}}{\sqrt{3}} \cdot 1 = \frac{1}{2\sqrt{3}} - \frac{\sqrt{2}}{2} = \frac{1}{2\sqrt{3}} - \frac{\sqrt{2}}{2}$$
+$$
+\langle\phi|\psi\rangle = \frac{1}{\sqrt{3}} \cdot \frac{1}{2} \cdot 1 - \frac{\sqrt{3}}{2} \cdot \frac{\sqrt{2}}{\sqrt{3}} \cdot 1 = \frac{1}{2\sqrt{3}} - \frac{\sqrt{2}}{2} = \frac{1}{2\sqrt{3}} - \frac{\sqrt{2}}{2}
+$$
 
 Simplifying:
 
-$$\langle\phi|\psi\rangle = \frac{1}{2\sqrt{3}} - \frac{\sqrt{2}}{2} = \frac{1 - \sqrt{6}}{2\sqrt{3}} \neq 0$$
+$$
+\langle\phi|\psi\rangle = \frac{1}{2\sqrt{3}} - \frac{\sqrt{2}}{2} = \frac{1 - \sqrt{6}}{2\sqrt{3}} \neq 0
+$$
 
 Since the inner product is not zero, the states are not orthogonal.
 
@@ -196,17 +206,23 @@ Verify that the Pauli matrix $\sigma_y$ is both Hermitian and unitary.
 **Answer:**  
 The Pauli matrix $\sigma_y$ is defined as:
 
-$$\sigma_y = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}$$
+$$
+\sigma_y = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}
+$$
 
 To verify that $\sigma_y$ is Hermitian, we need to check if $\sigma_y = \sigma_y^\dagger$. The Hermitian conjugate (adjoint) is the complex conjugate of the transpose:
 
-$$\sigma_y^\dagger = (\sigma_y^*)^T = \begin{pmatrix} 0 & -(-i) \\ -i & 0 \end{pmatrix}^T = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix} = \sigma_y$$
+$$
+\sigma_y^\dagger = (\sigma_y^*)^T = \begin{pmatrix} 0 & -(-i) \\ -i & 0 \end{pmatrix}^T = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix} = \sigma_y
+$$
 
 Since $\sigma_y = \sigma_y^\dagger$, the matrix is Hermitian.
 
 To verify that $\sigma_y$ is unitary, we need to check if $\sigma_y^\dagger \sigma_y = \sigma_y \sigma_y^\dagger = I$. We've already shown that $\sigma_y^\dagger = \sigma_y$, so we need to compute $\sigma_y^2$:
 
-$$\sigma_y^2 = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix} \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix} = \begin{pmatrix} -i \cdot i & 0 \\ 0 & i \cdot (-i) \end{pmatrix} = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} = I$$
+$$
+\sigma_y^2 = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix} \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix} = \begin{pmatrix} -i \cdot i & 0 \\ 0 & i \cdot (-i) \end{pmatrix} = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} = I
+$$
 
 Therefore, $\sigma_y$ is both Hermitian and unitary.
 
@@ -216,45 +232,67 @@ Find the eigenvalues and normalized eigenvectors of the operator $A = \begin{pma
 **Answer:**  
 First, let's verify that $A$ is Hermitian by checking if $A = A^\dagger$:
 
-$$A^\dagger = (A^*)^T = \begin{pmatrix} 3 & 2+i \\ 2-i & 0 \end{pmatrix}^T = \begin{pmatrix} 3 & 2-i \\ 2+i & 0 \end{pmatrix} = A$$
+$$
+A^\dagger = (A^*)^T = \begin{pmatrix} 3 & 2+i \\ 2-i & 0 \end{pmatrix}^T = \begin{pmatrix} 3 & 2-i \\ 2+i & 0 \end{pmatrix} = A
+$$
 
 Since $A = A^\dagger$, the matrix is Hermitian, which means its eigenvalues are real.
 
 To find the eigenvalues, we solve the characteristic equation $\det(A - \lambda I) = 0$:
 
-$$\det\begin{pmatrix} 3-\lambda & 2-i \\ 2+i & -\lambda \end{pmatrix} = 0$$
+$$
+\det\begin{pmatrix} 3-\lambda & 2-i \\ 2+i & -\lambda \end{pmatrix} = 0
+$$
 
-$$(3-\lambda)(-\lambda) - (2-i)(2+i) = 0$$
+$$
+(3-\lambda)(-\lambda) - (2-i)(2+i) = 0
+$$
 
-$$-3\lambda + \lambda^2 - (4 + 1) = 0$$
+$$
+-3\lambda + \lambda^2 - (4 + 1) = 0
+$$
 
-$$\lambda^2 - 3\lambda - 5 = 0$$
+$$
+\lambda^2 - 3\lambda - 5 = 0
+$$
 
 Using the quadratic formula:
 
-$$\lambda = \frac{3 \pm \sqrt{9 + 20}}{2} = \frac{3 \pm \sqrt{29}}{2}$$
+$$
+\lambda = \frac{3 \pm \sqrt{9 + 20}}{2} = \frac{3 \pm \sqrt{29}}{2}
+$$
 
 So the eigenvalues are $\lambda_1 = \frac{3 + \sqrt{29}}{2} \approx 4.19$ and $\lambda_2 = \frac{3 - \sqrt{29}}{2} \approx -1.19$.
 
 For eigenvalue $\lambda_1$, we solve $(A - \lambda_1 I)|v_1\rangle = 0$:
 
-$$\begin{pmatrix} 3-\lambda_1 & 2-i \\ 2+i & -\lambda_1 \end{pmatrix} \begin{pmatrix} v_{11} \\ v_{12} \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \end{pmatrix}$$
+$$
+\begin{pmatrix} 3-\lambda_1 & 2-i \\ 2+i & -\lambda_1 \end{pmatrix} \begin{pmatrix} v_{11} \\ v_{12} \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \end{pmatrix}
+$$
 
 This gives us:
 
-$$(3-\lambda_1)v_{11} + (2-i)v_{12} = 0$$
+$$
+(3-\lambda_1)v_{11} + (2-i)v_{12} = 0
+$$
 
-$$(2+i)v_{11} - \lambda_1 v_{12} = 0$$
+$$
+(2+i)v_{11} - \lambda_1 v_{12} = 0
+$$
 
 From the second equation: $v_{11} = \frac{\lambda_1}{2+i}v_{12}$
 
 Substituting $\lambda_1 = \frac{3 + \sqrt{29}}{2}$ and choosing $v_{12} = 1$ for simplicity:
 
-$$v_{11} = \frac{\frac{3 + \sqrt{29}}{2}}{2+i} = \frac{(3 + \sqrt{29})(2-i)}{2(4+1)} = \frac{(3 + \sqrt{29})(2-i)}{10}$$
+$$
+v_{11} = \frac{\frac{3 + \sqrt{29}}{2}}{2+i} = \frac{(3 + \sqrt{29})(2-i)}{2(4+1)} = \frac{(3 + \sqrt{29})(2-i)}{10}
+$$
 
 Normalizing the eigenvector:
 
-$$|v_1\rangle = \frac{1}{\sqrt{|v_{11}|^2 + |v_{12}|^2}} \begin{pmatrix} v_{11} \\ v_{12} \end{pmatrix}$$
+$$
+|v_1\rangle = \frac{1}{\sqrt{|v_{11}|^2 + |v_{12}|^2}} \begin{pmatrix} v_{11} \\ v_{12} \end{pmatrix}
+$$
 
 Similarly, for eigenvalue $\lambda_2$, we can find the normalized eigenvector $|v_2\rangle$.
 
@@ -266,25 +304,37 @@ The expectation value of an operator $A$ in state $|\psi\rangle$ is given by $\l
 
 For the Pauli matrix $\sigma_x = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$, we need to calculate:
 
-$$\langle \sigma_x \rangle = \langle \psi|\sigma_x|\psi \rangle$$
+$$
+\langle \sigma_x \rangle = \langle \psi|\sigma_x|\psi \rangle
+$$
 
 First, let's find $\sigma_x|\psi \rangle$:
 
-$$\sigma_x|\psi \rangle = \sigma_x(\alpha|0\rangle + \beta|1\rangle) = \alpha\sigma_x|0\rangle + \beta\sigma_x|1\rangle$$
+$$
+\sigma_x|\psi \rangle = \sigma_x(\alpha|0\rangle + \beta|1\rangle) = \alpha\sigma_x|0\rangle + \beta\sigma_x|1\rangle
+$$
 
 Since $\sigma_x|0\rangle = |1\rangle$ and $\sigma_x|1\rangle = |0\rangle$, we have:
 
-$$\sigma_x|\psi \rangle = \alpha|1\rangle + \beta|0\rangle = \frac{1}{\sqrt{2}}|1\rangle + \frac{i}{\sqrt{2}}|0\rangle$$
+$$
+\sigma_x|\psi \rangle = \alpha|1\rangle + \beta|0\rangle = \frac{1}{\sqrt{2}}|1\rangle + \frac{i}{\sqrt{2}}|0\rangle
+$$
 
 Now, we calculate the inner product:
 
-$$\langle \psi|\sigma_x|\psi \rangle = (\alpha^*\langle 0| + \beta^*\langle 1|)(\alpha|1\rangle + \beta|0\rangle)$$
+$$
+\langle \psi|\sigma_x|\psi \rangle = (\alpha^*\langle 0| + \beta^*\langle 1|)(\alpha|1\rangle + \beta|0\rangle)
+$$
 
-$$= \alpha^*\alpha\langle 0|1\rangle + \alpha^*\beta\langle 0|0\rangle + \beta^*\alpha\langle 1|1\rangle + \beta^*\beta\langle 1|0\rangle$$
+$$
+= \alpha^*\alpha\langle 0|1\rangle + \alpha^*\beta\langle 0|0\rangle + \beta^*\alpha\langle 1|1\rangle + \beta^*\beta\langle 1|0\rangle
+$$
 
 Since $\langle 0|1\rangle = \langle 1|0\rangle = 0$ and $\langle 0|0\rangle = \langle 1|1\rangle = 1$, we have:
 
-$$\langle \psi|\sigma_x|\psi \rangle = \alpha^*\beta + \beta^*\alpha = \frac{1}{\sqrt{2}} \cdot \frac{i}{\sqrt{2}} + \frac{-i}{\sqrt{2}} \cdot \frac{1}{\sqrt{2}} = \frac{i - i}{2} = 0$$
+$$
+\langle \psi|\sigma_x|\psi \rangle = \alpha^*\beta + \beta^*\alpha = \frac{1}{\sqrt{2}} \cdot \frac{i}{\sqrt{2}} + \frac{-i}{\sqrt{2}} \cdot \frac{1}{\sqrt{2}} = \frac{i - i}{2} = 0
+$$
 
 Therefore, the expectation value of $\sigma_x$ in the given state is 0.
 
@@ -298,17 +348,23 @@ We need to prove that $W = U \otimes V$ is unitary, i.e., $W^\dagger W = WW^\dag
 
 First, let's calculate $W^\dagger$:
 
-$$W^\dagger = (U \otimes V)^\dagger = U^\dagger \otimes V^\dagger$$
+$$
+W^\dagger = (U \otimes V)^\dagger = U^\dagger \otimes V^\dagger
+$$
 
 This follows from the properties of the tensor product and the definition of the adjoint.
 
 Now, let's calculate $W^\dagger W$:
 
-$$W^\dagger W = (U^\dagger \otimes V^\dagger)(U \otimes V) = (U^\dagger U) \otimes (V^\dagger V) = I_U \otimes I_V = I_W$$
+$$
+W^\dagger W = (U^\dagger \otimes V^\dagger)(U \otimes V) = (U^\dagger U) \otimes (V^\dagger V) = I_U \otimes I_V = I_W
+$$
 
 Similarly, for $WW^\dagger$:
 
-$$WW^\dagger = (U \otimes V)(U^\dagger \otimes V^\dagger) = (UU^\dagger) \otimes (VV^\dagger) = I_U \otimes I_V = I_W$$
+$$
+WW^\dagger = (U \otimes V)(U^\dagger \otimes V^\dagger) = (UU^\dagger) \otimes (VV^\dagger) = I_U \otimes I_V = I_W
+$$
 
 Therefore, $W = U \otimes V$ is unitary.
 
@@ -318,85 +374,133 @@ Determine whether the following operator is Hermitian: $H = \begin{pmatrix} 2 & 
 **Answer:**  
 To determine if $H$ is Hermitian, we check whether $H = H^\dagger$:
 
-$$H^\dagger = (H^*)^T = \begin{pmatrix} 2 & 1-i \\ 1+i & 3 \end{pmatrix}^T = \begin{pmatrix} 2 & 1+i \\ 1-i & 3 \end{pmatrix} = H$$
+$$
+H^\dagger = (H^*)^T = \begin{pmatrix} 2 & 1-i \\ 1+i & 3 \end{pmatrix}^T = \begin{pmatrix} 2 & 1+i \\ 1-i & 3 \end{pmatrix} = H
+$$
 
 Since $H = H^\dagger$, the operator is Hermitian.
 
 To find the eigenvalues, we solve the characteristic equation $\det(H - \lambda I) = 0$:
 
-$$\det\begin{pmatrix} 2-\lambda & 1+i \\ 1-i & 3-\lambda \end{pmatrix} = 0$$
+$$
+\det\begin{pmatrix} 2-\lambda & 1+i \\ 1-i & 3-\lambda \end{pmatrix} = 0
+$$
 
-$$(2-\lambda)(3-\lambda) - (1+i)(1-i) = 0$$
+$$
+(2-\lambda)(3-\lambda) - (1+i)(1-i) = 0
+$$
 
-$$(2-\lambda)(3-\lambda) - (1^2 + i^2) = 0$$
+$$
+(2-\lambda)(3-\lambda) - (1^2 + i^2) = 0
+$$
 
-$$(2-\lambda)(3-\lambda) - (1 - 1) = 0$$
+$$
+(2-\lambda)(3-\lambda) - (1 - 1) = 0
+$$
 
-$$(2-\lambda)(3-\lambda) = 0$$
+$$
+(2-\lambda)(3-\lambda) = 0
+$$
 
 This gives us the eigenvalues $\lambda_1 = 2$ and $\lambda_2 = 3$.
 
 For eigenvalue $\lambda_1 = 2$, we solve $(H - 2I)|v_1\rangle = 0$:
 
-$$\begin{pmatrix} 0 & 1+i \\ 1-i & 1 \end{pmatrix} \begin{pmatrix} v_{11} \\ v_{12} \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \end{pmatrix}$$
+$$
+\begin{pmatrix} 0 & 1+i \\ 1-i & 1 \end{pmatrix} \begin{pmatrix} v_{11} \\ v_{12} \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \end{pmatrix}
+$$
 
 This gives us:
 
-$$(1+i)v_{12} = 0$$
+$$
+(1+i)v_{12} = 0
+$$
 
-$$(1-i)v_{11} + v_{12} = 0$$
+$$
+(1-i)v_{11} + v_{12} = 0
+$$
 
 From the first equation, we get $v_{12} = 0$. Substituting into the second equation, we get $(1-i)v_{11} = 0$, which is satisfied when $v_{11} = 0$. However, this gives us the zero vector, which is not an eigenvector. There must be an error in our calculation.
 
 Let's recalculate the characteristic equation:
 
-$$(2-\lambda)(3-\lambda) - (1+i)(1-i) = 0$$
+$$
+(2-\lambda)(3-\lambda) - (1+i)(1-i) = 0
+$$
 
-$$(2-\lambda)(3-\lambda) - 1^2 - i \cdot (-i) = 0$$
+$$
+(2-\lambda)(3-\lambda) - 1^2 - i \cdot (-i) = 0
+$$
 
-$$(2-\lambda)(3-\lambda) - 1 - (-1) = 0$$
+$$
+(2-\lambda)(3-\lambda) - 1 - (-1) = 0
+$$
 
-$$(2-\lambda)(3-\lambda) - 2 = 0$$
+$$
+(2-\lambda)(3-\lambda) - 2 = 0
+$$
 
-$$6 - 3\lambda - 2\lambda + \lambda^2 - 2 = 0$$
+$$
+6 - 3\lambda - 2\lambda + \lambda^2 - 2 = 0
+$$
 
-$$\lambda^2 - 5\lambda + 4 = 0$$
+$$
+\lambda^2 - 5\lambda + 4 = 0
+$$
 
 Using the quadratic formula:
 
-$$\lambda = \frac{5 \pm \sqrt{25 - 16}}{2} = \frac{5 \pm 3}{2}$$
+$$
+\lambda = \frac{5 \pm \sqrt{25 - 16}}{2} = \frac{5 \pm 3}{2}
+$$
 
 So the eigenvalues are $\lambda_1 = 4$ and $\lambda_2 = 1$.
 
 For eigenvalue $\lambda_1 = 4$, we solve $(H - 4I)|v_1\rangle = 0$:
 
-$$\begin{pmatrix} -2 & 1+i \\ 1-i & -1 \end{pmatrix} \begin{pmatrix} v_{11} \\ v_{12} \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \end{pmatrix}$$
+$$
+\begin{pmatrix} -2 & 1+i \\ 1-i & -1 \end{pmatrix} \begin{pmatrix} v_{11} \\ v_{12} \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \end{pmatrix}
+$$
 
 This gives us:
 
-$$-2v_{11} + (1+i)v_{12} = 0$$
+$$
+-2v_{11} + (1+i)v_{12} = 0
+$$
 
-$$(1-i)v_{11} - v_{12} = 0$$
+$$
+(1-i)v_{11} - v_{12} = 0
+$$
 
 From the second equation, we get $v_{12} = (1-i)v_{11}$. Substituting into the first equation:
 
-$$-2v_{11} + (1+i)(1-i)v_{11} = 0$$
+$$
+-2v_{11} + (1+i)(1-i)v_{11} = 0
+$$
 
-$$-2v_{11} + 2v_{11} = 0$$
+$$
+-2v_{11} + 2v_{11} = 0
+$$
 
 This is satisfied for any $v_{11}$. Let's choose $v_{11} = 1$ for simplicity, which gives $v_{12} = 1-i$.
 
 The unnormalized eigenvector is:
 
-$$|v_1\rangle = \begin{pmatrix} 1 \\ 1-i \end{pmatrix}$$
+$$
+|v_1\rangle = \begin{pmatrix} 1 \\ 1-i \end{pmatrix}
+$$
 
 To normalize, we calculate:
 
-$$\|v_1\| = \sqrt{|1|^2 + |1-i|^2} = \sqrt{1 + (1^2 + 1^2)} = \sqrt{1 + 2} = \sqrt{3}$$
+$$
+\|v_1\| = \sqrt{|1|^2 + |1-i|^2} = \sqrt{1 + (1^2 + 1^2)} = \sqrt{1 + 2} = \sqrt{3}
+$$
 
 The normalized eigenvector is:
 
-$$|v_1\rangle = \frac{1}{\sqrt{3}} \begin{pmatrix} 1 \\ 1-i \end{pmatrix}$$
+$$
+|v_1\rangle = \frac{1}{\sqrt{3}} \begin{pmatrix} 1 \\ 1-i \end{pmatrix}
+$$
 
 Similarly, for eigenvalue $\lambda_2 = 1$, we can find the normalized eigenvector $|v_2\rangle$.
 
@@ -408,23 +512,33 @@ The commutator of two operators $A$ and $B$ is defined as $[A, B] = AB - BA$.
 
 For the Pauli matrices $\sigma_x = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ and $\sigma_y = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}$, we calculate:
 
-$$[\sigma_x, \sigma_y] = \sigma_x\sigma_y - \sigma_y\sigma_x$$
+$$
+[\sigma_x, \sigma_y] = \sigma_x\sigma_y - \sigma_y\sigma_x
+$$
 
 First, let's compute $\sigma_x\sigma_y$:
 
-$$\sigma_x\sigma_y = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix} = \begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix}$$
+$$
+\sigma_x\sigma_y = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix} = \begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix}
+$$
 
 Next, let's compute $\sigma_y\sigma_x$:
 
-$$\sigma_y\sigma_x = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix} \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} = \begin{pmatrix} -i & 0 \\ 0 & i \end{pmatrix}$$
+$$
+\sigma_y\sigma_x = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix} \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} = \begin{pmatrix} -i & 0 \\ 0 & i \end{pmatrix}
+$$
 
 Now, we calculate the commutator:
 
-$$[\sigma_x, \sigma_y] = \sigma_x\sigma_y - \sigma_y\sigma_x = \begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix} - \begin{pmatrix} -i & 0 \\ 0 & i \end{pmatrix} = \begin{pmatrix} 2i & 0 \\ 0 & -2i \end{pmatrix}$$
+$$
+[\sigma_x, \sigma_y] = \sigma_x\sigma_y - \sigma_y\sigma_x = \begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix} - \begin{pmatrix} -i & 0 \\ 0 & i \end{pmatrix} = \begin{pmatrix} 2i & 0 \\ 0 & -2i \end{pmatrix}
+$$
 
 Comparing with the Pauli matrix $\sigma_z = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$, we see that:
 
-$$[\sigma_x, \sigma_y] = 2i\sigma_z$$
+$$
+[\sigma_x, \sigma_y] = 2i\sigma_z
+$$
 
 This is part of the general relation for Pauli matrices: $[\sigma_i, \sigma_j] = 2i\epsilon_{ijk}\sigma_k$, where $\epsilon_{ijk}$ is the Levi-Civita symbol.
 
@@ -434,25 +548,35 @@ A quantum system is described by the Hamiltonian $H = \omega(\sigma_z \otimes I 
 **Answer:**  
 The Hamiltonian is:
 
-$$H = \omega(\sigma_z \otimes I + I \otimes \sigma_z)$$
+$$
+H = \omega(\sigma_z \otimes I + I \otimes \sigma_z)
+$$
 
 where $\sigma_z = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$ and $I = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}$.
 
 First, let's calculate $\sigma_z \otimes I$:
 
-$$\sigma_z \otimes I = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix} \otimes \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} = \begin{pmatrix} 1 \cdot I & 0 \\ 0 & -1 \cdot I \end{pmatrix} = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & -1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix}$$
+$$
+\sigma_z \otimes I = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix} \otimes \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} = \begin{pmatrix} 1 \cdot I & 0 \\ 0 & -1 \cdot I \end{pmatrix} = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & -1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix}
+$$
 
 Next, let's calculate $I \otimes \sigma_z$:
 
-$$I \otimes \sigma_z = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} \otimes \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix} = \begin{pmatrix} 1 \cdot \sigma_z & 0 \\ 0 & 1 \cdot \sigma_z \end{pmatrix} = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & -1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix}$$
+$$
+I \otimes \sigma_z = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} \otimes \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix} = \begin{pmatrix} 1 \cdot \sigma_z & 0 \\ 0 & 1 \cdot \sigma_z \end{pmatrix} = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & -1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix}
+$$
 
 Now, we calculate the Hamiltonian:
 
-$$H = \omega(\sigma_z \otimes I + I \otimes \sigma_z) = \omega \begin{pmatrix} 2 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & -2 \end{pmatrix}$$
+$$
+H = \omega(\sigma_z \otimes I + I \otimes \sigma_z) = \omega \begin{pmatrix} 2 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & -2 \end{pmatrix}
+$$
 
 Actually, there's an error in the calculation. Let's recalculate:
 
-$$\sigma_z \otimes I + I \otimes \sigma_z = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & -1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix} + \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & -1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix} = \begin{pmatrix} 2 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & -2 \end{pmatrix}$$
+$$
+\sigma_z \otimes I + I \otimes \sigma_z = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & -1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix} + \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & -1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix} = \begin{pmatrix} 2 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & -2 \end{pmatrix}
+$$
 
 This is incorrect. Let's use the standard basis for the tensor product space: $|00\rangle$, $|01\rangle$, $|10\rangle$, and $|11\rangle$.
 
@@ -476,23 +600,33 @@ Therefore, the action of $H$ on the basis states is:
 
 This is not correct. Let's calculate the matrix representation of $H$ directly:
 
-$$H = \omega(\sigma_z \otimes I + I \otimes \sigma_z)$$
+$$
+H = \omega(\sigma_z \otimes I + I \otimes \sigma_z)
+$$
 
 The matrix representation of $\sigma_z \otimes I$ in the basis $\{|00\rangle, |01\rangle, |10\rangle, |11\rangle\}$ is:
 
-$$\sigma_z \otimes I = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & -1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix}$$
+$$
+\sigma_z \otimes I = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & -1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix}
+$$
 
 The matrix representation of $I \otimes \sigma_z$ is:
 
-$$I \otimes \sigma_z = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & -1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix}$$
+$$
+I \otimes \sigma_z = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & -1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix}
+$$
 
 Therefore, the Hamiltonian is:
 
-$$H = \omega \begin{pmatrix} 2 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & -2 \end{pmatrix}$$
+$$
+H = \omega \begin{pmatrix} 2 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & -2 \end{pmatrix}
+$$
 
 This is still incorrect. Let's recalculate once more:
 
-$$\sigma_z \otimes I + I \otimes \sigma_z = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & -1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix} + \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & -1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix} = \begin{pmatrix} 2 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & -2 \end{pmatrix}$$
+$$
+\sigma_z \otimes I + I \otimes \sigma_z = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & -1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix} + \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & -1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix} = \begin{pmatrix} 2 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & -2 \end{pmatrix}
+$$
 
 The eigenvalues of $H$ are:
 - $E_1 = 2\omega$ with eigenstate $|00\rangle$
@@ -502,15 +636,21 @@ The eigenvalues of $H$ are:
 
 Wait, this is still not correct. Let's carefully calculate the sum:
 
-$$\sigma_z \otimes I + I \otimes \sigma_z = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & -1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix} + \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & -1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix}$$
+$$
+\sigma_z \otimes I + I \otimes \sigma_z = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & -1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix} + \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & -1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix}
+$$
 
 Adding the corresponding elements:
 
-$$\sigma_z \otimes I + I \otimes \sigma_z = \begin{pmatrix} 1+1 & 0 & 0 & 0 \\ 0 & 1+(-1) & 0 & 0 \\ 0 & 0 & (-1)+1 & 0 \\ 0 & 0 & 0 & (-1)+(-1) \end{pmatrix} = \begin{pmatrix} 2 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & -2 \end{pmatrix}$$
+$$
+\sigma_z \otimes I + I \otimes \sigma_z = \begin{pmatrix} 1+1 & 0 & 0 & 0 \\ 0 & 1+(-1) & 0 & 0 \\ 0 & 0 & (-1)+1 & 0 \\ 0 & 0 & 0 & (-1)+(-1) \end{pmatrix} = \begin{pmatrix} 2 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & -2 \end{pmatrix}
+$$
 
 Therefore, the Hamiltonian is:
 
-$$H = \omega \begin{pmatrix} 2 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & -2 \end{pmatrix}$$
+$$
+H = \omega \begin{pmatrix} 2 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & -2 \end{pmatrix}
+$$
 
 The eigenvalues and corresponding eigenstates of $H$ are:
 - $E_1 = 2\omega$ with eigenstate $|00\rangle$
@@ -526,29 +666,41 @@ Compute the trace and determinant of the matrix $A = \begin{pmatrix} 3+i & 2 \\ 
 **Answer:**  
 The trace of a matrix is the sum of its diagonal elements:
 
-$$\text{Tr}(A) = (3+i) + (4-i) = 7$$
+$$
+\text{Tr}(A) = (3+i) + (4-i) = 7
+$$
 
 The determinant of a $2 \times 2$ matrix is calculated as:
 
-$$\det(A) = (3+i)(4-i) - 2 \cdot 1 = (3+i)(4-i) - 2$$
+$$
+\det(A) = (3+i)(4-i) - 2 \cdot 1 = (3+i)(4-i) - 2
+$$
 
 To multiply the complex numbers, we use $(a+bi)(c+di) = (ac-bd) + (ad+bc)i$:
 
-$$\det(A) = (3 \cdot 4 - 1 \cdot (-1)) + (3 \cdot (-1) + 1 \cdot 4)i - 2 = (12 + 1) + ((-3) + 4)i - 2 = 11 + i - 2 = 9 + i$$
+$$
+\det(A) = (3 \cdot 4 - 1 \cdot (-1)) + (3 \cdot (-1) + 1 \cdot 4)i - 2 = (12 + 1) + ((-3) + 4)i - 2 = 11 + i - 2 = 9 + i
+$$
 
 To determine if the matrix is unitary, we check whether $A^\dagger A = AA^\dagger = I$.
 
 First, we calculate $A^\dagger$:
 
-$$A^\dagger = (A^*)^T = \begin{pmatrix} 3-i & 2 \\ 1 & 4+i \end{pmatrix}^T = \begin{pmatrix} 3-i & 1 \\ 2 & 4+i \end{pmatrix}$$
+$$
+A^\dagger = (A^*)^T = \begin{pmatrix} 3-i & 2 \\ 1 & 4+i \end{pmatrix}^T = \begin{pmatrix} 3-i & 1 \\ 2 & 4+i \end{pmatrix}
+$$
 
 Now, we calculate $A^\dagger A$:
 
-$$A^\dagger A = \begin{pmatrix} 3-i & 1 \\ 2 & 4+i \end{pmatrix} \begin{pmatrix} 3+i & 2 \\ 1 & 4-i \end{pmatrix}$$
+$$
+A^\dagger A = \begin{pmatrix} 3-i & 1 \\ 2 & 4+i \end{pmatrix} \begin{pmatrix} 3+i & 2 \\ 1 & 4-i \end{pmatrix}
+$$
 
 Multiplying the matrices:
 
-$$A^\dagger A = \begin{pmatrix} (3-i)(3+i) + 1 \cdot 1 & (3-i)(2) + 1 \cdot (4-i) \\ 2 \cdot (3+i) + (4+i)(1) & 2 \cdot 2 + (4+i)(4-i) \end{pmatrix}$$
+$$
+A^\dagger A = \begin{pmatrix} (3-i)(3+i) + 1 \cdot 1 & (3-i)(2) + 1 \cdot (4-i) \\ 2 \cdot (3+i) + (4+i)(1) & 2 \cdot 2 + (4+i)(4-i) \end{pmatrix}
+$$
 
 Calculating each element:
 - $(3-i)(3+i) + 1 = (9 - (-1)) + 1 = 10 + 1 = 11$
@@ -558,7 +710,9 @@ Calculating each element:
 
 Therefore:
 
-$$A^\dagger A = \begin{pmatrix} 11 & 10-3i \\ 10+3i & 21 \end{pmatrix} \neq I$$
+$$
+A^\dagger A = \begin{pmatrix} 11 & 10-3i \\ 10+3i & 21 \end{pmatrix} \neq I
+$$
 
 Since $A^\dagger A \neq I$, the matrix is not unitary.
 
@@ -572,11 +726,15 @@ According to the measurement postulate of quantum mechanics, when measuring an o
 
 For the state $|\psi\rangle = \frac{1}{\sqrt{2}}(|0\rangle + |1\rangle)$, the probability of obtaining the eigenvalue $+1$ (corresponding to $|0\rangle$) is:
 
-$$P(+1) = |\langle 0|\psi\rangle|^2 = \left|\frac{1}{\sqrt{2}}\right|^2 = \frac{1}{2}$$
+$$
+P(+1) = |\langle 0|\psi\rangle|^2 = \left|\frac{1}{\sqrt{2}}\right|^2 = \frac{1}{2}
+$$
 
 The probability of obtaining the eigenvalue $-1$ (corresponding to $|1\rangle$) is:
 
-$$P(-1) = |\langle 1|\psi\rangle|^2 = \left|\frac{1}{\sqrt{2}}\right|^2 = \frac{1}{2}$$
+$$
+P(-1) = |\langle 1|\psi\rangle|^2 = \left|\frac{1}{\sqrt{2}}\right|^2 = \frac{1}{2}
+$$
 
 After the measurement, the state of the system collapses to the eigenstate corresponding to the measured eigenvalue. If the outcome is $+1$, the post-measurement state is $|0\rangle$. If the outcome is $-1$, the post-measurement state is $|1\rangle$.
 

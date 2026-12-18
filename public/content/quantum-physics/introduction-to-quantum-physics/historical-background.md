@@ -17,17 +17,23 @@ The blackbody radiation problem represented a significant challenge to classical
 
 Classical physics attempted to describe this phenomenon using the Rayleigh-Jeans law, derived from statistical mechanics and the equipartition theorem:
 
-$$\rho(\nu, T) = \frac{8\pi\nu^2}{c^3}k_BT$$
+$$
+\rho(\nu, T) = \frac{8\pi\nu^2}{c^3}k_BT
+$$
 
 where $\rho(\nu, T)$ is the energy density per unit frequency, $\nu$ is frequency, $T$ is temperature, $k_B$ is Boltzmann's constant, and $c$ is the speed of light. This formula agrees with experimental data at low frequencies but catastrophically diverges at high frequencies—predicting infinite energy density as frequency increases, a problem termed the "ultraviolet catastrophe."
 
 In December 1900, Max Planck resolved this contradiction by introducing a revolutionary hypothesis. Rather than assuming that electromagnetic oscillators could possess any arbitrary energy (as classical physics dictated), Planck proposed that energy could only exist in discrete amounts—quantized as integer multiples of a fundamental unit:
 
-$$E_n = nh\nu$$
+$$
+E_n = nh\nu
+$$
 
 where $n$ is a positive integer and $h$ is a proportionality constant now known as Planck's constant (approximately $6.626 \times 10^{-34}$ joule-seconds). Using this quantization assumption, Planck derived his radiation law:
 
-$$\rho(\nu, T) = \frac{8\pi h\nu^3}{c^3}\frac{1}{e^{h\nu/k_BT} - 1}$$
+$$
+\rho(\nu, T) = \frac{8\pi h\nu^3}{c^3}\frac{1}{e^{h\nu/k_BT} - 1}
+$$
 
 This formula perfectly matched experimental observations across all frequencies. At low frequencies ($h\nu \ll k_BT$), it reduces to the Rayleigh-Jeans law, while at high frequencies, the exponential term dominates, causing the energy density to approach zero rather than infinity.
 
@@ -52,11 +58,15 @@ These observations contradicted classical electromagnetic theory, which predicte
 
 In 1905, Albert Einstein proposed a revolutionary explanation that extended Planck's quantum hypothesis. Einstein suggested that light itself propagates as discrete quanta (later called photons), each carrying energy proportional to frequency:
 
-$$E_{photon} = h\nu$$
+$$
+E_{photon} = h\nu
+$$
 
 In Einstein's model, the photoelectric effect represents a direct particle-particle interaction: a single photon transfers its entire energy to a single electron. This transfer occurs as an all-or-nothing process. The electron must overcome the binding energy (work function $\phi$) of the metal, and any excess energy appears as kinetic energy:
 
-$$K_{max} = h\nu - \phi$$
+$$
+K_{max} = h\nu - \phi
+$$
 
 This equation, now known as Einstein's photoelectric equation, explains all experimental observations:
 - The threshold frequency ($\nu_0$) occurs when $h\nu_0 = \phi$, below which no electrons can escape.
@@ -74,28 +84,38 @@ By the early 20th century, experimental evidence had established that atoms poss
 
 Furthermore, atoms emit and absorb electromagnetic radiation only at specific, discrete frequencies—producing characteristic spectral lines unique to each element. For hydrogen, these spectral lines follow regular patterns described empirically by the Rydberg formula:
 
-$$\frac{1}{\lambda} = R_H\left(\frac{1}{n_1^2} - \frac{1}{n_2^2}\right)$$
+$$
+\frac{1}{\lambda} = R_H\left(\frac{1}{n_1^2} - \frac{1}{n_2^2}\right)
+$$
 
 where $\lambda$ is wavelength, $R_H$ is the Rydberg constant ($1.097 \times 10^7$ m⁻¹), and $n_1$ and $n_2$ are positive integers with $n_2 > n_1$.
 
 In 1913, Niels Bohr synthesized Rutherford's nuclear model with quantum concepts to address these problems. Bohr's model rested on three fundamental postulates:
 
 1. **Quantized Orbits**: Electrons can only occupy certain discrete circular orbits where the angular momentum is quantized as an integer multiple of $\hbar = h/2\pi$:
-   $$L = mvr = n\hbar$$
+   $$
+   L = mvr = n\hbar
+   $$
    where $m$ is the electron mass, $v$ is velocity, $r$ is orbital radius, and $n$ is a positive integer.
 
 2. **Stationary States**: Despite orbiting (accelerating), electrons in these permitted orbits do not emit electromagnetic radiation.
 
 3. **Quantum Jumps**: Radiation is emitted or absorbed only when an electron transitions between stationary states. The frequency of this radiation is determined by the energy difference:
-   $$\Delta E = E_2 - E_1 = h\nu$$
+   $$
+   \Delta E = E_2 - E_1 = h\nu
+   $$
 
 Combining these postulates with electrostatic principles, Bohr derived the energy levels for the hydrogen atom:
 
-$$E_n = -\frac{Z^2e^4m}{8\varepsilon_0^2h^2n^2} = -\frac{13.6 \text{ eV}}{n^2}$$
+$$
+E_n = -\frac{Z^2e^4m}{8\varepsilon_0^2h^2n^2} = -\frac{13.6 \text{ eV}}{n^2}
+$$
 
 where $Z$ is the atomic number (1 for hydrogen), $e$ is the elementary charge, $m$ is the electron mass, $\varepsilon_0$ is the vacuum permittivity, and $n$ is the principal quantum number. The corresponding orbital radii are given by:
 
-$$r_n = \frac{\varepsilon_0h^2n^2}{\pi me^2Z} = n^2 \times 0.0529 \text{ nm}$$
+$$
+r_n = \frac{\varepsilon_0h^2n^2}{\pi me^2Z} = n^2 \times 0.0529 \text{ nm}
+$$
 
 Bohr's model brilliantly explained the Rydberg formula and accurately predicted the spectral lines of hydrogen-like atoms. The different spectral series corresponded to transitions to specific final states: the Lyman series (ultraviolet) for transitions to $n=1$, the Balmer series (visible) for transitions to $n=2$, and the Paschen series (infrared) for transitions to $n=3$.
 
@@ -117,7 +137,9 @@ In 1923, Arthur Holly Compton provided compelling evidence that firmly establish
 
 Compton analyzed this phenomenon by applying relativistic mechanics to a collision between a photon and a free electron, treating the photon as a particle with energy $E = h\nu$ and momentum $p = h\nu/c = h/\lambda$. Using conservation of energy and momentum, he derived the formula for the wavelength shift:
 
-$$\lambda' - \lambda = \frac{h}{m_ec}(1 - \cos\theta)$$
+$$
+\lambda' - \lambda = \frac{h}{m_ec}(1 - \cos\theta)
+$$
 
 where $\lambda$ is the incident wavelength, $\lambda'$ is the scattered wavelength, $m_e$ is the electron mass, and $\theta$ is the scattering angle. The quantity $h/m_ec = 2.43 \times 10^{-12}$ m became known as the Compton wavelength of the electron.
 

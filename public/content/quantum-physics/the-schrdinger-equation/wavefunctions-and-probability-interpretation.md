@@ -18,13 +18,17 @@ Wave functions must satisfy several mathematical requirements to represent physi
 
 3. **Square-Integrability**: The integral of the absolute square of the wave function over all space must be finite:
    
-   $$\int_{-\infty}^{\infty} |\Psi(\mathbf{r},t)|^2 d^3\mathbf{r} < \infty$$
+   $$
+   \int_{-\infty}^{\infty} |\Psi(\mathbf{r},t)|^2 d^3\mathbf{r} < \infty
+   $$
    
    This condition ensures that the probability of finding the particle somewhere in space is finite.
 
 4. **Normalization**: For proper probability interpretation, wave functions are typically normalized such that:
    
-   $$\int_{-\infty}^{\infty} |\Psi(\mathbf{r},t)|^2 d^3\mathbf{r} = 1$$
+   $$
+   \int_{-\infty}^{\infty} |\Psi(\mathbf{r},t)|^2 d^3\mathbf{r} = 1
+   $$
    
    This normalization ensures that the total probability of finding the particle somewhere in space equals one.
 
@@ -32,7 +36,9 @@ Wave functions must satisfy several mathematical requirements to represent physi
 
 Wave functions are generally complex-valued, containing both real and imaginary components. This complex nature is not merely a mathematical convenience but a necessity for describing quantum phenomena. The time evolution of wave functions according to the Schrödinger equation inherently involves complex numbers, as seen in the imaginary unit $i$ appearing in the equation:
 
-$$i\hbar\frac{\partial}{\partial t}\Psi(\mathbf{r},t) = \hat{H}\Psi(\mathbf{r},t)$$
+$$
+i\hbar\frac{\partial}{\partial t}\Psi(\mathbf{r},t) = \hat{H}\Psi(\mathbf{r},t)
+$$
 
 The complex nature allows wave functions to carry information about both the amplitude and phase of quantum states, which is essential for describing interference and superposition effects.
 
@@ -40,7 +46,9 @@ The complex nature allows wave functions to carry information about both the amp
 
 One of the most significant properties of wave functions is that they obey the superposition principle. If $\Psi_1(\mathbf{r},t)$ and $\Psi_2(\mathbf{r},t)$ are valid wave functions, then any linear combination:
 
-$$\Psi(\mathbf{r},t) = c_1\Psi_1(\mathbf{r},t) + c_2\Psi_2(\mathbf{r},t)$$
+$$
+\Psi(\mathbf{r},t) = c_1\Psi_1(\mathbf{r},t) + c_2\Psi_2(\mathbf{r},t)
+$$
 
 where $c_1$ and $c_2$ are complex constants, is also a valid wave function. This principle forms the basis for quantum superposition, where a system can exist in multiple states simultaneously.
 
@@ -54,11 +62,15 @@ When a measurement is performed on a quantum system, the wave function is said t
 
 The probability interpretation of the wave function, formulated by Max Born in 1926, states that the absolute square of the wave function, $|\Psi(\mathbf{r},t)|^2$, represents the probability density for finding the particle at position $\mathbf{r}$ at time $t$. Mathematically, the probability of finding the particle in a volume element $d^3\mathbf{r}$ around position $\mathbf{r}$ is:
 
-$$dP = |\Psi(\mathbf{r},t)|^2 d^3\mathbf{r}$$
+$$
+dP = |\Psi(\mathbf{r},t)|^2 d^3\mathbf{r}
+$$
 
 For a one-dimensional case, the probability of finding the particle in an interval $[a,b]$ is:
 
-$$P(a \leq x \leq b) = \int_a^b |\Psi(x,t)|^2 dx$$
+$$
+P(a \leq x \leq b) = \int_a^b |\Psi(x,t)|^2 dx
+$$
 
 This interpretation connects the abstract wave function to measurable quantities, providing a bridge between theory and experiment.
 
@@ -66,29 +78,41 @@ This interpretation connects the abstract wave function to measurable quantities
 
 The expectation value of an observable $A$ represents the average value one would obtain from many measurements of that observable on identically prepared systems. It is calculated as:
 
-$$\langle A \rangle = \int \Psi^*(\mathbf{r},t) \hat{A} \Psi(\mathbf{r},t) d^3\mathbf{r}$$
+$$
+\langle A \rangle = \int \Psi^*(\mathbf{r},t) \hat{A} \Psi(\mathbf{r},t) d^3\mathbf{r}
+$$
 
 where $\hat{A}$ is the operator corresponding to the observable $A$, and $\Psi^*$ is the complex conjugate of the wave function.
 
 For position and momentum, the expectation values are:
 
-$$\langle \mathbf{r} \rangle = \int \Psi^*(\mathbf{r},t) \mathbf{r} \Psi(\mathbf{r},t) d^3\mathbf{r}$$
+$$
+\langle \mathbf{r} \rangle = \int \Psi^*(\mathbf{r},t) \mathbf{r} \Psi(\mathbf{r},t) d^3\mathbf{r}
+$$
 
-$$\langle \mathbf{p} \rangle = \int \Psi^*(\mathbf{r},t) (-i\hbar\nabla) \Psi(\mathbf{r},t) d^3\mathbf{r}$$
+$$
+\langle \mathbf{p} \rangle = \int \Psi^*(\mathbf{r},t) (-i\hbar\nabla) \Psi(\mathbf{r},t) d^3\mathbf{r}
+$$
 
 ### Probability Current
 
 The probability current density, denoted as $\mathbf{j}(\mathbf{r},t)$, describes the flow of probability in quantum mechanics. It is defined as:
 
-$$\mathbf{j}(\mathbf{r},t) = \frac{\hbar}{2mi} \left[ \Psi^*(\mathbf{r},t) \nabla \Psi(\mathbf{r},t) - \Psi(\mathbf{r},t) \nabla \Psi^*(\mathbf{r},t) \right]$$
+$$
+\mathbf{j}(\mathbf{r},t) = \frac{\hbar}{2mi} \left[ \Psi^*(\mathbf{r},t) \nabla \Psi(\mathbf{r},t) - \Psi(\mathbf{r},t) \nabla \Psi^*(\mathbf{r},t) \right]
+$$
 
 or more compactly:
 
-$$\mathbf{j}(\mathbf{r},t) = \frac{\hbar}{m} \text{Im} \left[ \Psi^*(\mathbf{r},t) \nabla \Psi(\mathbf{r},t) \right]$$
+$$
+\mathbf{j}(\mathbf{r},t) = \frac{\hbar}{m} \text{Im} \left[ \Psi^*(\mathbf{r},t) \nabla \Psi(\mathbf{r},t) \right]
+$$
 
 The probability current satisfies the continuity equation:
 
-$$\frac{\partial}{\partial t} |\Psi(\mathbf{r},t)|^2 + \nabla \cdot \mathbf{j}(\mathbf{r},t) = 0$$
+$$
+\frac{\partial}{\partial t} |\Psi(\mathbf{r},t)|^2 + \nabla \cdot \mathbf{j}(\mathbf{r},t) = 0
+$$
 
 This equation expresses the conservation of probability in quantum mechanics, analogous to the conservation of charge in electromagnetism.
 
@@ -98,27 +122,39 @@ This equation expresses the conservation of probability in quantum mechanics, an
 
 The position representation, which we have been discussing, expresses the wave function as a function of position coordinates. In this representation, the position operator $\hat{\mathbf{r}}$ acts by multiplication:
 
-$$\hat{\mathbf{r}} \Psi(\mathbf{r},t) = \mathbf{r} \Psi(\mathbf{r},t)$$
+$$
+\hat{\mathbf{r}} \Psi(\mathbf{r},t) = \mathbf{r} \Psi(\mathbf{r},t)
+$$
 
 while the momentum operator $\hat{\mathbf{p}}$ acts by differentiation:
 
-$$\hat{\mathbf{p}} \Psi(\mathbf{r},t) = -i\hbar \nabla \Psi(\mathbf{r},t)$$
+$$
+\hat{\mathbf{p}} \Psi(\mathbf{r},t) = -i\hbar \nabla \Psi(\mathbf{r},t)
+$$
 
 ### Momentum Representation
 
 The wave function can also be expressed in the momentum representation, denoted as $\Phi(\mathbf{p},t)$. The position and momentum representations are related by the Fourier transform:
 
-$$\Phi(\mathbf{p},t) = \frac{1}{(2\pi\hbar)^{3/2}} \int e^{-i\mathbf{p} \cdot \mathbf{r}/\hbar} \Psi(\mathbf{r},t) d^3\mathbf{r}$$
+$$
+\Phi(\mathbf{p},t) = \frac{1}{(2\pi\hbar)^{3/2}} \int e^{-i\mathbf{p} \cdot \mathbf{r}/\hbar} \Psi(\mathbf{r},t) d^3\mathbf{r}
+$$
 
-$$\Psi(\mathbf{r},t) = \frac{1}{(2\pi\hbar)^{3/2}} \int e^{i\mathbf{p} \cdot \mathbf{r}/\hbar} \Phi(\mathbf{p},t) d^3\mathbf{p}$$
+$$
+\Psi(\mathbf{r},t) = \frac{1}{(2\pi\hbar)^{3/2}} \int e^{i\mathbf{p} \cdot \mathbf{r}/\hbar} \Phi(\mathbf{p},t) d^3\mathbf{p}
+$$
 
 In the momentum representation, the momentum operator acts by multiplication:
 
-$$\hat{\mathbf{p}} \Phi(\mathbf{p},t) = \mathbf{p} \Phi(\mathbf{p},t)$$
+$$
+\hat{\mathbf{p}} \Phi(\mathbf{p},t) = \mathbf{p} \Phi(\mathbf{p},t)
+$$
 
 while the position operator acts by differentiation:
 
-$$\hat{\mathbf{r}} \Phi(\mathbf{p},t) = i\hbar \nabla_{\mathbf{p}} \Phi(\mathbf{p},t)$$
+$$
+\hat{\mathbf{r}} \Phi(\mathbf{p},t) = i\hbar \nabla_{\mathbf{p}} \Phi(\mathbf{p},t)
+$$
 
 The probability interpretation extends to the momentum representation: $|\Phi(\mathbf{p},t)|^2 d^3\mathbf{p}$ gives the probability of finding the particle with momentum in the range $d^3\mathbf{p}$ around $\mathbf{p}$.
 
@@ -126,7 +162,9 @@ The probability interpretation extends to the momentum representation: $|\Phi(\m
 
 For time-independent systems, the energy representation expresses the wave function in terms of energy eigenstates. If $\psi_n(\mathbf{r})$ are the energy eigenfunctions with corresponding eigenvalues $E_n$, then any wave function can be expanded as:
 
-$$\Psi(\mathbf{r},t) = \sum_n c_n \psi_n(\mathbf{r}) e^{-iE_nt/\hbar}$$
+$$
+\Psi(\mathbf{r},t) = \sum_n c_n \psi_n(\mathbf{r}) e^{-iE_nt/\hbar}
+$$
 
 where $c_n = \langle \psi_n | \Psi(t=0) \rangle$ are the expansion coefficients. The probability of measuring energy $E_n$ is given by $|c_n|^2$.
 
@@ -140,7 +178,9 @@ The wave function embodies the wave-particle duality of quantum objects. While p
 
 The Heisenberg uncertainty principle is a direct consequence of the wave nature of quantum particles. For position and momentum, it states:
 
-$$\Delta x \Delta p \geq \frac{\hbar}{2}$$
+$$
+\Delta x \Delta p \geq \frac{\hbar}{2}
+$$
 
 where $\Delta x$ and $\Delta p$ are the standard deviations of position and momentum measurements. This principle arises from the Fourier relationship between the position and momentum representations of the wave function: a wave function that is highly localized in position space must be spread out in momentum space, and vice versa.
 
@@ -156,7 +196,9 @@ When two or more particles interact, their wave functions can become entangled, 
 
 For a two-particle system, an entangled state might take the form:
 
-$$\Psi(\mathbf{r}_1, \mathbf{r}_2) = \frac{1}{\sqrt{2}} \left[ \psi_A(\mathbf{r}_1) \psi_B(\mathbf{r}_2) \pm \psi_A(\mathbf{r}_2) \psi_B(\mathbf{r}_1) \right]$$
+$$
+\Psi(\mathbf{r}_1, \mathbf{r}_2) = \frac{1}{\sqrt{2}} \left[ \psi_A(\mathbf{r}_1) \psi_B(\mathbf{r}_2) \pm \psi_A(\mathbf{r}_2) \psi_B(\mathbf{r}_1) \right]
+$$
 
 Entanglement leads to non-classical correlations between measurements on the constituent particles, even when they are spatially separated. This property, which Einstein referred to as "spooky action at a distance," has been confirmed experimentally and forms the basis for quantum information technologies.
 
@@ -216,7 +258,9 @@ Quantum computing leverages the superposition and entanglement properties of wav
 
 **Answer:** The uncertainty principle emerges from the mathematical properties of wave functions and their Fourier transforms. The position and momentum representations of a wave function are related by Fourier transformation:
 
-$$\Phi(\mathbf{p}) = \frac{1}{(2\pi\hbar)^{3/2}} \int e^{-i\mathbf{p} \cdot \mathbf{r}/\hbar} \Psi(\mathbf{r}) d^3\mathbf{r}$$
+$$
+\Phi(\mathbf{p}) = \frac{1}{(2\pi\hbar)^{3/2}} \int e^{-i\mathbf{p} \cdot \mathbf{r}/\hbar} \Psi(\mathbf{r}) d^3\mathbf{r}
+$$
 
 A mathematical property of Fourier transforms is that the more localized a function is in one domain, the more spread out its transform must be in the conjugate domain. Quantitatively, if $\Delta x$ is the standard deviation of the position probability distribution $|\Psi(\mathbf{r})|^2$ and $\Delta p$ is the standard deviation of the momentum probability distribution $|\Phi(\mathbf{p})|^2$, then $\Delta x \Delta p \geq \frac{\hbar}{2}$. This inequality is not due to measurement limitations but is a consequence of the wave nature of quantum particles, reflecting the fact that a particle cannot simultaneously have a precisely defined position and momentum.
 
@@ -224,7 +268,9 @@ A mathematical property of Fourier transforms is that the more localized a funct
 
 **Answer:** According to the standard formulation of quantum mechanics, when a measurement of an observable $A$ is performed on a system in state $|\Psi\rangle$, the wave function instantaneously "collapses" from its pre-measurement state to an eigenstate $|\psi_n\rangle$ of the measured observable, with probability $|\langle \psi_n|\Psi\rangle|^2$. Mathematically, if the system is initially in state:
 
-$$|\Psi\rangle = \sum_n c_n |\psi_n\rangle$$
+$$
+|\Psi\rangle = \sum_n c_n |\psi_n\rangle
+$$
 
 where $|\psi_n\rangle$ are the eigenstates of $\hat{A}$ with eigenvalues $a_n$, then upon measuring $A$ and obtaining result $a_m$, the state collapses to $|\psi_m\rangle$. This collapse is not described by the Schrödinger equation, which governs the unitary evolution between measurements, but is postulated as part of the measurement theory. The physical mechanism of collapse remains one of the most debated aspects of quantum mechanics, leading to various interpretations such as decoherence theory, which explains apparent collapse as the result of entanglement with the environment, and the Many-Worlds interpretation, which posits that all possible measurement outcomes occur in different branches of the universe.
 
@@ -234,7 +280,9 @@ where $|\psi_n\rangle$ are the eigenstates of $\hat{A}$ with eigenvalues $a_n$, 
 
 However, when particles interact, their wave functions can become entangled, meaning the state of the system cannot be expressed as a product of individual particle states. An example of an entangled two-particle state is the singlet state of two spin-1/2 particles:
 
-$$|\Psi\rangle = \frac{1}{\sqrt{2}} (|\uparrow\rangle_1 |\downarrow\rangle_2 - |\downarrow\rangle_1 |\uparrow\rangle_2)$$
+$$
+|\Psi\rangle = \frac{1}{\sqrt{2}} (|\uparrow\rangle_1 |\downarrow\rangle_2 - |\downarrow\rangle_1 |\uparrow\rangle_2)
+$$
 
 Entanglement leads to non-classical correlations between measurements on the constituent particles. If a measurement on particle 1 yields spin up, a subsequent measurement on particle 2 will yield spin down with certainty, regardless of the spatial separation between the particles. This "non-local" behavior, confirmed by experiments violating Bell's inequalities, demonstrates that quantum mechanics cannot be described by local hidden variable theories.
 
@@ -242,7 +290,9 @@ Entanglement leads to non-classical correlations between measurements on the con
 
 **Answer:** In a periodic potential, such as that experienced by electrons in a crystalline solid, the wave functions take the form of Bloch waves. According to Bloch's theorem, the eigenfunctions of the Hamiltonian with a periodic potential $V(\mathbf{r}) = V(\mathbf{r} + \mathbf{R})$ (where $\mathbf{R}$ is a lattice vector) can be written as:
 
-$$\psi_{\mathbf{k}}(\mathbf{r}) = e^{i\mathbf{k} \cdot \mathbf{r}} u_{\mathbf{k}}(\mathbf{r})$$
+$$
+\psi_{\mathbf{k}}(\mathbf{r}) = e^{i\mathbf{k} \cdot \mathbf{r}} u_{\mathbf{k}}(\mathbf{r})
+$$
 
 where $u_{\mathbf{k}}(\mathbf{r})$ has the same periodicity as the potential: $u_{\mathbf{k}}(\mathbf{r} + \mathbf{R}) = u_{\mathbf{k}}(\mathbf{r})$, and $\mathbf{k}$ is the crystal momentum.
 
@@ -254,11 +304,15 @@ Bloch waves are characterized by band indices and crystal momenta, rather than d
 
 The Klein-Gordon equation is:
 
-$$\left(\frac{1}{c^2}\frac{\partial^2}{\partial t^2} - \nabla^2 + \frac{m^2c^2}{\hbar^2}\right) \Psi(\mathbf{r},t) = 0$$
+$$
+\left(\frac{1}{c^2}\frac{\partial^2}{\partial t^2} - \nabla^2 + \frac{m^2c^2}{\hbar^2}\right) \Psi(\mathbf{r},t) = 0
+$$
 
 The Dirac equation is:
 
-$$i\hbar\frac{\partial}{\partial t}\Psi = (-i\hbar c \boldsymbol{\alpha} \cdot \nabla + \beta mc^2)\Psi$$
+$$
+i\hbar\frac{\partial}{\partial t}\Psi = (-i\hbar c \boldsymbol{\alpha} \cdot \nabla + \beta mc^2)\Psi
+$$
 
 where $\boldsymbol{\alpha}$ and $\beta$ are matrices.
 
@@ -268,13 +322,17 @@ In relativistic quantum mechanics, the wave function has additional components: 
 
 **Answer:** In quantum chemistry, molecular bonding is described using electronic wave functions that extend over multiple atoms. The simplest approach is the Linear Combination of Atomic Orbitals (LCAO) method, where molecular orbitals are constructed as linear combinations of atomic orbitals:
 
-$$\psi_{\text{molecular}} = \sum_i c_i \phi_i$$
+$$
+\psi_{\text{molecular}} = \sum_i c_i \phi_i
+$$
 
 where $\phi_i$ are atomic orbitals and $c_i$ are coefficients determined by minimizing the energy.
 
 For the hydrogen molecule (H₂), the bonding molecular orbital is approximately:
 
-$$\psi_{\text{bonding}} = \frac{1}{\sqrt{2}}(\phi_{1s,A} + \phi_{1s,B})$$
+$$
+\psi_{\text{bonding}} = \frac{1}{\sqrt{2}}(\phi_{1s,A} + \phi_{1s,B})
+$$
 
 where $\phi_{1s,A}$ and $\phi_{1s,B}$ are the 1s orbitals of hydrogen atoms A and B.
 
@@ -288,7 +346,9 @@ More sophisticated methods, such as Hartree-Fock, configuration interaction, and
 
 The state of a quantum field is described by a vector in Fock space, which is a direct sum of Hilbert spaces for different particle numbers. For example, a state might be a superposition of the vacuum state, one-particle states, two-particle states, and so on:
 
-$$|\Psi\rangle = c_0|0\rangle + \sum_i c_i|1_i\rangle + \sum_{i,j} c_{ij}|1_i, 1_j\rangle + ...$$
+$$
+|\Psi\rangle = c_0|0\rangle + \sum_i c_i|1_i\rangle + \sum_{i,j} c_{ij}|1_i, 1_j\rangle + ...
+$$
 
 The probability interpretation extends to this formalism: the absolute square of the coefficient $c_0$ gives the probability of finding no particles, $|c_i|^2$ gives the probability of finding one particle in state $i$, and so on.
 

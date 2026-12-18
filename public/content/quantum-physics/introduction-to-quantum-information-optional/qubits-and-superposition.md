@@ -12,21 +12,29 @@ The theory of qubits emerges directly from quantum mechanics, where physical sys
 
 Quantum mechanics describes qubit states as vectors in a two-dimensional complex Hilbert space. Using Dirac's bra-ket notation, a general qubit state takes the form:
 
-$$|\psi\rangle = \alpha|0\rangle + \beta|1\rangle$$
+$$
+|\psi\rangle = \alpha|0\rangle + \beta|1\rangle
+$$
 
 The coefficients $\alpha$ and $\beta$ represent complex probability amplitudes that must satisfy the normalization condition:
 
-$$|\alpha|^2 + |\beta|^2 = 1$$
+$$
+|\alpha|^2 + |\beta|^2 = 1
+$$
 
 This constraint ensures the total probability equals unity, reflecting that measurement must yield some outcome. The computational basis states $|0\rangle$ and $|1\rangle$ correspond to the standard basis vectors:
 
-$$|0\rangle = \begin{pmatrix} 1 \\ 0 \end{pmatrix}, \quad |1\rangle = \begin{pmatrix} 0 \\ 1 \end{pmatrix}$$
+$$
+|0\rangle = \begin{pmatrix} 1 \\ 0 \end{pmatrix}, \quad |1\rangle = \begin{pmatrix} 0 \\ 1 \end{pmatrix}
+$$
 
 ### Geometric Visualization
 
 The Bloch sphere provides a geometric interpretation of qubit states. Any pure qubit state maps to a point on this unit sphere through the parametrization:
 
-$$|\psi\rangle = \cos(\theta/2)|0\rangle + e^{i\phi}\sin(\theta/2)|1\rangle$$
+$$
+|\psi\rangle = \cos(\theta/2)|0\rangle + e^{i\phi}\sin(\theta/2)|1\rangle
+$$
 
 Here, $\theta \in [0,\pi]$ represents the polar angle measured from the positive z-axis, while $\phi \in [0,2\pi)$ denotes the azimuthal angle in the xy-plane. This mapping establishes a correspondence between quantum states and spatial directions, offering an intuitive visualization of qubit transformations as rotations on the sphere.
 
@@ -86,22 +94,32 @@ Quantum gates acting on single qubits correspond geometrically to rotations of s
 
 The Pauli operators form a basis for single-qubit operations and correspond to rotations around the principal axes of the Bloch sphere:
 
-$$X = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}, \quad Y = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}, \quad Z = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$$
+$$
+X = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}, \quad Y = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}, \quad Z = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}
+$$
 
 The X operator implements a bit flip, exchanging the amplitudes of $|0\rangle$ and $|1\rangle$ states. The Z operator applies a relative phase shift of $\pi$ between these components. The Y operator combines both operations, equivalent to the matrix product $iXZ$. These operators satisfy the algebraic relations of the Pauli group, with each operator squaring to the identity matrix.
 
 The Hadamard transformation creates equal superpositions from basis states and serves as a change-of-basis operator between the Z and X measurement bases:
 
-$$H = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}$$
+$$
+H = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}
+$$
 
 Applied to computational basis states, it produces:
 
-$$H|0\rangle = \frac{|0\rangle + |1\rangle}{\sqrt{2}} = |+\rangle$$
-$$H|1\rangle = \frac{|0\rangle - |1\rangle}{\sqrt{2}} = |-\rangle$$
+$$
+H|0\rangle = \frac{|0\rangle + |1\rangle}{\sqrt{2}} = |+\rangle
+$$
+$$
+H|1\rangle = \frac{|0\rangle - |1\rangle}{\sqrt{2}} = |-\rangle
+$$
 
 Phase gates introduce controlled rotations around the z-axis of the Bloch sphere:
 
-$$S = \begin{pmatrix} 1 & 0 \\ 0 & i \end{pmatrix}, \quad T = \begin{pmatrix} 1 & 0 \\ 0 & e^{i\pi/4} \end{pmatrix}$$
+$$
+S = \begin{pmatrix} 1 & 0 \\ 0 & i \end{pmatrix}, \quad T = \begin{pmatrix} 1 & 0 \\ 0 & e^{i\pi/4} \end{pmatrix}
+$$
 
 The S gate (also called the phase gate) applies a $\pi/2$ phase shift, while the T gate applies a $\pi/4$ phase shift. These gates, combined with the Hadamard gate, enable arbitrary single-qubit rotations through compositions, making them computationally universal for single-qubit operations.
 

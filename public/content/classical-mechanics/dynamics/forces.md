@@ -31,7 +31,9 @@ Forces can be categorized into several types, depending on their origin and effe
 
 ### 2. **Net Force**
 The **net force** is the vector sum of all forces acting on an object. It determines the object's acceleration according to Newton's Second Law:
-$$\vec{F}_{\text{net}} = m \vec{a}$$
+$$
+\vec{F}_{\text{net}} = m \vec{a}
+$$
 
 The net force ($\vec{F}_{net}$) represents the total effective force acting on an object, calculated as the vector sum of all individual forces. This concept is fundamental to understanding motion in physics, as it directly determines an object's acceleration through Newton's Second Law: $\vec{F}_{net} = m\vec{a}$
 
@@ -241,10 +243,14 @@ A 2 kg block rests on a 30° inclined plane. Find the normal force and friction 
    - Perpendicular to plane: $F_⊥ = mg\cos(30°)$
 
 2. Normal force:
-   $$N = mg\cos(30°) = (2\text{ kg})(9.81\text{ m/s²})\cos(30°) = 17.0\text{ N}$$
+   $$
+   N = mg\cos(30°) = (2\text{ kg})(9.81\text{ m/s²})\cos(30°) = 17.0\text{ N}
+   $$
 
 3. Required friction force:
-   $$f_s = mg\sin(30°) = (2\text{ kg})(9.81\text{ m/s²})\sin(30°) = 9.81\text{ N}$$
+   $$
+   f_s = mg\sin(30°) = (2\text{ kg})(9.81\text{ m/s²})\sin(30°) = 9.81\text{ N}
+   $$
 
 ### Example 2: Tension in a String
 
@@ -255,13 +261,19 @@ Two masses of 3 kg and 5 kg are connected by a string over a pulley. Find the te
 
 **Solution**:
 1. Net force = mass × acceleration:
-   $$(5\text{ kg} - 3\text{ kg})g = (5\text{ kg} + 3\text{ kg})a$$
+   $$
+   (5\text{ kg} - 3\text{ kg})g = (5\text{ kg} + 3\text{ kg})a
+   $$
 
 2. Acceleration:
-   $$a = \frac{2\text{ kg}}{8\text{ kg}}g = 2.45\text{ m/s²}$$
+   $$
+   a = \frac{2\text{ kg}}{8\text{ kg}}g = 2.45\text{ m/s²}
+   $$
 
 3. Tension:
-   $$T = 3\text{ kg}(g + a) = 36.8\text{ N}$$
+   $$
+   T = 3\text{ kg}(g + a) = 36.8\text{ N}
+   $$
 
 ## Common Misconceptions
 
@@ -302,16 +314,26 @@ b) The tension in the string
 ## Key Equations Summary
 
 1. **Weight**:
-   $$\vec{F}_g = m\vec{g}$$
+   $$
+   \vec{F}_g = m\vec{g}
+   $$
 
 2. **Friction**:
-   $$f_s \leq \mu_s N$$
-   $$f_k = \mu_k N$$
+   $$
+   f_s \leq \mu_s N
+   $$
+   $$
+   f_k = \mu_k N
+   $$
 
 3. **Spring Force**:
-   $$\vec{F}_s = -k\vec{x}$$
+   $$
+   \vec{F}_s = -k\vec{x}
+   $$
 
 4. **Drag Force**:
-   $$F_D = \frac{1}{2}\rho v^2 C_D A$$
+   $$
+   F_D = \frac{1}{2}\rho v^2 C_D A
+   $$
 
 [← Back to Dynamics](/classical-mechanics/dynamics)

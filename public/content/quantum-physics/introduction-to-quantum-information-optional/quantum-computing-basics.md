@@ -4,7 +4,9 @@
 
 When we examine the world at the quantum scale, the rules of information processing change. Classical computers work with bits—binary digits that are either 0 or 1. Quantum computers, however, operate with quantum bits or qubits that exist in a more nuanced state. A qubit can be in a superposition, mathematically described as:
 
-$$|\psi\rangle = \alpha|0\rangle + \beta|1\rangle$$
+$$
+|\psi\rangle = \alpha|0\rangle + \beta|1\rangle
+$$
 
 Here, $\alpha$ and $\beta$ are complex numbers called probability amplitudes, with $|\alpha|^2 + |\beta|^2 = 1$ ensuring proper normalization. This mathematical structure allows a qubit to encode more information than a classical bit. When measured, quantum mechanics dictates that the superposition collapses—yielding state $|0\rangle$ with probability $|\alpha|^2$ or state $|1\rangle$ with probability $|\beta|^2$.
 
@@ -22,7 +24,9 @@ The most basic quantum operations involve single-qubit gates. The Pauli gates (X
 
 Perhaps the most distinctive quantum gate is the Hadamard gate, which creates equal superpositions:
 
-$$H = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}$$
+$$
+H = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}
+$$
 
 When applied to $|0\rangle$, it produces $\frac{1}{\sqrt{2}}(|0\rangle + |1\rangle)$—a state with equal probability of measuring 0 or 1.
 
@@ -32,7 +36,9 @@ Other important single-qubit operations include phase gates:
 
 To create quantum algorithms, we need interactions between qubits. The controlled-NOT (CNOT) gate serves as the quantum equivalent of the classical XOR operation:
 
-$$\text{CNOT} = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 0 & 1 \\ 0 & 0 & 1 & 0 \end{pmatrix}$$
+$$
+\text{CNOT} = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 0 & 1 \\ 0 & 0 & 1 & 0 \end{pmatrix}
+$$
 
 This gate flips the second qubit (target) only when the first qubit (control) is in state $|1\rangle$. The CNOT gate enables entanglement creation—a capability with no classical analog.
 
@@ -242,10 +248,14 @@ Since the first qubit is definitely in state $|1\rangle$, the function is balanc
 
 The QFT on an n-qubit state $|j\rangle$ is defined as:
 
-$$\text{QFT}|j\rangle = \frac{1}{\sqrt{2^n}}\sum_{k=0}^{2^n-1}e^{2\pi i jk/2^n}|k\rangle$$
+$$
+\text{QFT}|j\rangle = \frac{1}{\sqrt{2^n}}\sum_{k=0}^{2^n-1}e^{2\pi i jk/2^n}|k\rangle
+$$
 
 For $|01\rangle$ (j=1):
-$$\text{QFT}|01\rangle = \frac{1}{2}\sum_{k=0}^{3}e^{2\pi i \cdot 1 \cdot k/4}|k\rangle$$
+$$
+\text{QFT}|01\rangle = \frac{1}{2}\sum_{k=0}^{3}e^{2\pi i \cdot 1 \cdot k/4}|k\rangle
+$$
 
 Computing each term:
 - k=0: $e^{2\pi i \cdot 0/4} = 1$
@@ -254,7 +264,9 @@ Computing each term:
 - k=3: $e^{2\pi i \cdot 3/4} = e^{3\pi i/2} = -i$
 
 Therefore:
-$$\text{QFT}|01\rangle = \frac{1}{2}(|00\rangle + i|01\rangle - |10\rangle - i|11\rangle)$$
+$$
+\text{QFT}|01\rangle = \frac{1}{2}(|00\rangle + i|01\rangle - |10\rangle - i|11\rangle)
+$$
 
 This can be verified by applying the QFT circuit: Hadamard gates on both qubits, followed by a controlled-phase gate with phase $\pi/2$.
 
@@ -267,13 +279,19 @@ This can be verified by applying the QFT circuit: Hadamard gates on both qubits,
 In quantum teleportation, Alice and Bob share a Bell state $|\Phi^+\rangle = \frac{1}{\sqrt{2}}(|00\rangle + |11\rangle)$.
 
 The initial three-qubit state is:
-$$|\Psi\rangle = \left(\frac{1}{\sqrt{3}}|0\rangle + \sqrt{\frac{2}{3}}|1\rangle\right) \otimes \frac{1}{\sqrt{2}}(|00\rangle + |11\rangle)$$
+$$
+|\Psi\rangle = \left(\frac{1}{\sqrt{3}}|0\rangle + \sqrt{\frac{2}{3}}|1\rangle\right) \otimes \frac{1}{\sqrt{2}}(|00\rangle + |11\rangle)
+$$
 
 After Alice applies CNOT and Hadamard gates, the state becomes:
-$$|\Psi'\rangle = \frac{1}{2\sqrt{3}}|00\rangle\left(|0\rangle + \sqrt{2}|1\rangle\right) + \frac{1}{2\sqrt{3}}|01\rangle\left(|1\rangle + \sqrt{2}|0\rangle\right) + \frac{1}{2\sqrt{3}}|10\rangle\left(|0\rangle - \sqrt{2}|1\rangle\right) + \frac{1}{2\sqrt{3}}|11\rangle\left(|1\rangle - \sqrt{2}|0\rangle\right)$$
+$$
+|\Psi'\rangle = \frac{1}{2\sqrt{3}}|00\rangle\left(|0\rangle + \sqrt{2}|1\rangle\right) + \frac{1}{2\sqrt{3}}|01\rangle\left(|1\rangle + \sqrt{2}|0\rangle\right) + \frac{1}{2\sqrt{3}}|10\rangle\left(|0\rangle - \sqrt{2}|1\rangle\right) + \frac{1}{2\sqrt{3}}|11\rangle\left(|1\rangle - \sqrt{2}|0\rangle\right)
+$$
 
 When Alice measures $|00\rangle$, Bob's qubit collapses to:
-$$|\phi_B\rangle = \frac{1}{\sqrt{3}}|0\rangle + \sqrt{\frac{2}{3}}|1\rangle = |\psi\rangle$$
+$$
+|\phi_B\rangle = \frac{1}{\sqrt{3}}|0\rangle + \sqrt{\frac{2}{3}}|1\rangle = |\psi\rangle
+$$
 
 Since Bob's state is already $|\psi\rangle$, no correction operation is needed.
 
@@ -309,13 +327,19 @@ This restores the original encoded state, protecting against a single phase-flip
 We need to prove that H₂ · CNOT · H₂ = CZ, where H₂ indicates a Hadamard gate on the second qubit.
 
 The controlled-Z gate in the computational basis is:
-$$CZ = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix}$$
+$$
+CZ = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix}
+$$
 
 The Hadamard gate is:
-$$H = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}$$
+$$
+H = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}
+$$
 
 The CNOT gate is:
-$$CNOT = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 0 & 1 \\ 0 & 0 & 1 & 0 \end{pmatrix}$$
+$$
+CNOT = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 0 & 1 \\ 0 & 0 & 1 & 0 \end{pmatrix}
+$$
 
 Applying H₂ to the basis states:
 - H₂|00⟩ = |0⟩ ⊗ H|0⟩ = |0⟩ ⊗ (|0⟩+|1⟩)/√2 = (|00⟩+|01⟩)/√2

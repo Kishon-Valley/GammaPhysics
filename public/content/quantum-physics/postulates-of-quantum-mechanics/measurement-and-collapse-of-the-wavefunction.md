@@ -14,7 +14,9 @@ When we perform a measurement on a quantum system, the possible outcomes are res
 
 The probabilistic nature of quantum mechanics emerges in the measurement process. If a system is in state $|\psi\rangle$, the probability of obtaining a specific eigenvalue $\lambda$ upon measurement is given by the Born rule:
 
-$$P(\lambda) = |\langle \lambda|\psi\rangle|^2$$
+$$
+P(\lambda) = |\langle \lambda|\psi\rangle|^2
+$$
 
 Here, $|\lambda\rangle$ represents the eigenstate corresponding to eigenvalue $\lambda$. This expression quantifies the overlap between the system's state and the eigenstate associated with the measurement outcome.
 
@@ -28,7 +30,9 @@ This measurement postulate introduces a profound asymmetry in quantum mechanics.
 
 The concept of wavefunction collapse lies at the heart of quantum measurement theory. To understand this process mathematically, consider a quantum system in state $|\psi\rangle$ that exists as a superposition of eigenstates $\{|\phi_n\rangle\}$ of an observable $A$. We can express this state as:
 
-$$|\psi\rangle = \sum_n c_n |\phi_n\rangle$$
+$$
+|\psi\rangle = \sum_n c_n |\phi_n\rangle
+$$
 
 The complex coefficients $c_n = \langle\phi_n|\psi\rangle$ encode both the amplitude and phase information for each component of the superposition. Prior to measurement, the system genuinely exists in this liminal state—neither here nor there, but rather in a complex superposition of all possibilities simultaneously. This superposition is not merely a reflection of our ignorance about the system's true state; according to standard quantum mechanics, it represents the actual physical reality of the unmeasured system.
 
@@ -36,7 +40,9 @@ When we perform a measurement of observable $A$, the quantum formalism tells us 
 
 Immediately following the measurement that yields eigenvalue $a_n$, the system undergoes a dramatic transformation. Its state changes to:
 
-$$|\psi'\rangle = \frac{P_n|\psi\rangle}{\sqrt{\langle\psi|P_n|\psi\rangle}}$$
+$$
+|\psi'\rangle = \frac{P_n|\psi\rangle}{\sqrt{\langle\psi|P_n|\psi\rangle}}
+$$
 
 Here, $P_n = |\phi_n\rangle\langle\phi_n|$ represents the projection operator onto the eigenstate $|\phi_n\rangle$. For the common case where the eigenvalue is non-degenerate (associated with only one eigenstate), this expression simplifies to $|\psi'\rangle = |\phi_n\rangle$. The system's state collapses from a complex superposition to a single definite state corresponding to the measurement outcome.
 
@@ -48,7 +54,9 @@ The Stern-Gerlach experiment provides an elegant demonstration of quantum measur
 
 Consider silver atoms initially prepared in a superposition of spin states:
 
-$$|\psi\rangle = \alpha|\uparrow\rangle + \beta|\downarrow\rangle$$
+$$
+|\psi\rangle = \alpha|\uparrow\rangle + \beta|\downarrow\rangle
+$$
 
 Here, $|\uparrow\rangle$ and $|\downarrow\rangle$ represent the spin-up and spin-down states along a chosen axis, with complex coefficients $\alpha$ and $\beta$ satisfying $|\alpha|^2 + |\beta|^2 = 1$.
 
@@ -68,7 +76,9 @@ The von Neumann measurement scheme recognizes that any measurement process invol
 
 Consider a quantum system initially in a superposition state $|\psi\rangle = \sum_n c_n |\phi_n\rangle$, where $|\phi_n\rangle$ are eigenstates of the observable we wish to measure. The measuring device starts in some initial ready state $|d_0\rangle$. The measurement interaction causes these systems to evolve into an entangled state:
 
-$$|\Psi\rangle = \sum_n c_n |\phi_n\rangle \otimes |d_n\rangle$$
+$$
+|\Psi\rangle = \sum_n c_n |\phi_n\rangle \otimes |d_n\rangle
+$$
 
 In this expression, $|d_n\rangle$ represents the pointer state of the measuring device that corresponds to the system being in eigenstate $|\phi_n\rangle$. This entanglement creates a correlation between the quantum system and the measuring apparatus—the pointer position becomes correlated with the system's state.
 
@@ -82,11 +92,15 @@ Positive Operator-Valued Measure (POVM) formalism represents a significant advan
 
 Unlike projective measurements that are represented by a set of orthogonal projection operators, POVMs consist of a set of positive operators $\{E_m\}$ that sum to the identity operator:
 
-$$\sum_m E_m = I$$
+$$
+\sum_m E_m = I
+$$
 
 Each operator $E_m$ corresponds to a possible measurement outcome, and the probability of obtaining outcome $m$ when measuring a system in state $|\psi\rangle$ is given by:
 
-$$P(m) = \langle\psi|E_m|\psi\rangle$$
+$$
+P(m) = \langle\psi|E_m|\psi\rangle
+$$
 
 The power of the POVM formalism lies in its flexibility. It can describe measurements that don't necessarily collapse the state to an eigenstate of some observable. This includes weak measurements, where the system is minimally disturbed; unsharp measurements, where there's inherent uncertainty in the measurement apparatus; and measurements on subsystems of entangled states.
 
@@ -169,13 +183,19 @@ c) After measuring $A$ and obtaining the result 1, what is the new state of the 
 **Solution**:
 
 a) The probability of measuring $A = 0$ is:
-   $$P(A = 0) = |\langle 0|\psi\rangle|^2 = \left|\frac{3}{5}\right|^2 = \frac{9}{25} = 0.36 \text{ or } 36\%$$
+   $$
+   P(A = 0) = |\langle 0|\psi\rangle|^2 = \left|\frac{3}{5}\right|^2 = \frac{9}{25} = 0.36 \text{ or } 36\%
+   $$
 
 b) The expectation value of $A$ is:
-   $$\langle A \rangle = \sum_i a_i P(a_i) = 0 \times \frac{9}{25} + 1 \times \frac{16}{25} = \frac{16}{25} = 0.64$$
+   $$
+   \langle A \rangle = \sum_i a_i P(a_i) = 0 \times \frac{9}{25} + 1 \times \frac{16}{25} = \frac{16}{25} = 0.64
+   $$
 
 c) After measuring $A$ and obtaining the result 1, the state collapses to the corresponding eigenstate:
-   $$|\psi'\rangle = |1\rangle$$
+   $$
+   |\psi'\rangle = |1\rangle
+   $$
 
 ### Problem 2: Sequential Measurements
 
@@ -188,15 +208,21 @@ c) If $\sigma_z$ is measured and yields +1, and then $\sigma_x$ is measured, wha
 **Solution**:
 
 a) Substituting the expressions for $|+\rangle$ and $|-\rangle$:
-   $$|\psi\rangle = \frac{1}{\sqrt{2}}\left[\frac{1}{\sqrt{2}}(|\uparrow\rangle + |\downarrow\rangle) + \frac{1}{\sqrt{2}}(|\uparrow\rangle - |\downarrow\rangle)\right]$$
-   $$|\psi\rangle = \frac{1}{2}(2|\uparrow\rangle) = |\uparrow\rangle$$
+   $$
+   |\psi\rangle = \frac{1}{\sqrt{2}}\left[\frac{1}{\sqrt{2}}(|\uparrow\rangle + |\downarrow\rangle) + \frac{1}{\sqrt{2}}(|\uparrow\rangle - |\downarrow\rangle)\right]
+   $$
+   $$
+   |\psi\rangle = \frac{1}{2}(2|\uparrow\rangle) = |\uparrow\rangle
+   $$
 
 b) Since $|\psi\rangle = |\uparrow\rangle$, which is an eigenstate of $\sigma_z$ with eigenvalue +1, the measurement of $\sigma_z$ will yield:
    - Outcome +1 with probability 100%
    - Outcome -1 with probability 0%
 
 c) After measuring $\sigma_z$ and obtaining +1, the state is $|\uparrow\rangle$. In terms of the eigenstates of $\sigma_x$:
-   $$|\uparrow\rangle = \frac{1}{\sqrt{2}}|+\rangle + \frac{1}{\sqrt{2}}|-\rangle$$
+   $$
+   |\uparrow\rangle = \frac{1}{\sqrt{2}}|+\rangle + \frac{1}{\sqrt{2}}|-\rangle
+   $$
    
    Therefore, measuring $\sigma_x$ will yield:
    - Outcome +1 with probability $\left|\frac{1}{\sqrt{2}}\right|^2 = \frac{1}{2} = 50\%$
@@ -213,18 +239,30 @@ c) Explain the physical meaning of the result in part (b).
 **Solution**:
 
 a) The time evolution operator is $U(t) = e^{-iHt/\hbar} = e^{-i\omega t\sigma_x}$. For a two-level system with Hamiltonian proportional to $\sigma_x$, the probability of transition from $|0\rangle$ to $|1\rangle$ after time $t$ is:
-   $$P_{0\rightarrow 1}(t) = \sin^2(\omega t)$$
+   $$
+   P_{0\rightarrow 1}(t) = \sin^2(\omega t)
+   $$
 
 b) With $N$ measurements at intervals $\Delta t = t/N$, the probability of finding the system in state $|0\rangle$ after each measurement is:
-   $$P_{0\rightarrow 0}(\Delta t) = \cos^2(\omega\Delta t) = \cos^2\left(\frac{\omega t}{N}\right)$$
+   $$
+   P_{0\rightarrow 0}(\Delta t) = \cos^2(\omega\Delta t) = \cos^2\left(\frac{\omega t}{N}\right)
+   $$
    
    The probability of finding the system in state $|0\rangle$ after all $N$ measurements is:
-   $$P_{0\rightarrow 0}(t) = \left[\cos^2\left(\frac{\omega t}{N}\right)\right]^N$$
+   $$
+   P_{0\rightarrow 0}(t) = \left[\cos^2\left(\frac{\omega t}{N}\right)\right]^N
+   $$
    
    In the limit of large $N$:
-   $$\lim_{N\rightarrow\infty} \left[\cos^2\left(\frac{\omega t}{N}\right)\right]^N = \lim_{N\rightarrow\infty} \left[1 - \sin^2\left(\frac{\omega t}{N}\right)\right]^N$$
-   $$\approx \lim_{N\rightarrow\infty} \left[1 - \frac{(\omega t)^2}{N^2}\right]^N$$
-   $$\approx \lim_{N\rightarrow\infty} e^{-(\omega t)^2/N} = 1$$
+   $$
+   \lim_{N\rightarrow\infty} \left[\cos^2\left(\frac{\omega t}{N}\right)\right]^N = \lim_{N\rightarrow\infty} \left[1 - \sin^2\left(\frac{\omega t}{N}\right)\right]^N
+   $$
+   $$
+   \approx \lim_{N\rightarrow\infty} \left[1 - \frac{(\omega t)^2}{N^2}\right]^N
+   $$
+   $$
+   \approx \lim_{N\rightarrow\infty} e^{-(\omega t)^2/N} = 1
+   $$
 
 c) This result demonstrates the quantum Zeno effect: frequent measurements inhibit the natural evolution of the quantum system. As the number of measurements increases, the system is increasingly likely to remain in its initial state, effectively "freezing" its evolution. This occurs because each measurement collapses the wavefunction, forcing the system to "restart" its evolution from a definite state.
 

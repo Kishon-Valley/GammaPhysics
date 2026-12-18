@@ -8,7 +8,9 @@ Spectroscopy is the study of the interaction between matter and electromagnetic 
 
 The fundamental relationship between energy and frequency in spectroscopy is given by:
 
-$$ E = h\nu = \frac{hc}{\lambda} $$
+$$
+E = h\nu = \frac{hc}{\lambda}
+$$
 
 where $h = 6.626 \times 10^{-34}$ J·s is Planck's constant, $\nu$ is the frequency, $c$ is the speed of light, and $\lambda$ is the wavelength.
 
@@ -20,7 +22,9 @@ Absorption spectroscopy measures the absorption of radiation as a function of fr
 
 The Beer-Lambert law quantifies the relationship between absorption and sample concentration:
 
-$$ A = \log_{10}\left(\frac{I_0}{I}\right) = \varepsilon c l $$
+$$
+A = \log_{10}\left(\frac{I_0}{I}\right) = \varepsilon c l
+$$
 
 where $A$ is the absorbance, $I_0$ is the incident light intensity, $I$ is the transmitted light intensity, $\varepsilon$ is the molar absorptivity coefficient, $c$ is the concentration of the absorbing species, and $l$ is the path length through the sample.
 
@@ -30,7 +34,9 @@ UV-Visible spectroscopy examines absorption in the ultraviolet (190-400 nm) and 
 
 The absorption of UV-Visible radiation corresponds to the excitation of electrons from ground state to higher energy states. The energy gap between these states determines the wavelength of absorption:
 
-$$ \Delta E = E_2 - E_1 = h\nu = \frac{hc}{\lambda} $$
+$$
+\Delta E = E_2 - E_1 = h\nu = \frac{hc}{\lambda}
+$$
 
 For conjugated systems, the wavelength of maximum absorption ($\lambda_{max}$) can be estimated using the Woodward-Fieser rules, which relate structural features to absorption characteristics.
 
@@ -38,17 +44,23 @@ For conjugated systems, the wavelength of maximum absorption ($\lambda_{max}$) c
 
 Infrared (IR) spectroscopy investigates the vibrational modes of molecules, typically in the mid-infrared region (4000-400 cm$^{-1}$). The frequency of vibration for a diatomic molecule can be approximated using the harmonic oscillator model:
 
-$$ \nu = \frac{1}{2\pi}\sqrt{\frac{k}{\mu}} $$
+$$
+\nu = \frac{1}{2\pi}\sqrt{\frac{k}{\mu}}
+$$
 
 where $k$ is the force constant of the bond and $\mu$ is the reduced mass of the system, given by:
 
-$$ \mu = \frac{m_1 m_2}{m_1 + m_2} $$
+$$
+\mu = \frac{m_1 m_2}{m_1 + m_2}
+$$
 
 The selection rule for IR absorption is that the molecular vibration must cause a change in the dipole moment of the molecule.
 
 Fourier Transform Infrared (FTIR) spectroscopy utilizes an interferometer to collect the infrared spectrum more efficiently. The measured interferogram is converted to a spectrum using the Fourier transform:
 
-$$ S(\nu) = \int_{-\infty}^{\infty} I(\delta)e^{-i2\pi\nu\delta} d\delta $$
+$$
+S(\nu) = \int_{-\infty}^{\infty} I(\delta)e^{-i2\pi\nu\delta} d\delta
+$$
 
 where $S(\nu)$ is the spectrum as a function of frequency, $I(\delta)$ is the interferogram as a function of optical path difference, and $\delta$ is the optical path difference.
 
@@ -56,13 +68,17 @@ where $S(\nu)$ is the spectrum as a function of frequency, $I(\delta)$ is the in
 
 Emission spectroscopy analyzes the wavelengths of photons emitted by atoms or molecules during their transition from an excited state to a lower energy state. The energy of the emitted photon is equal to the energy difference between the two states:
 
-$$ E_{photon} = E_2 - E_1 $$
+$$
+E_{photon} = E_2 - E_1
+$$
 
 #### Atomic Emission Spectroscopy
 
 In atomic emission spectroscopy, atoms are excited by thermal or electrical energy. The excited electrons then return to lower energy levels, emitting photons with wavelengths characteristic of the element. The Rydberg formula describes the wavelengths of spectral lines for hydrogen-like atoms:
 
-$$ \frac{1}{\lambda} = R_H \left(\frac{1}{n_1^2} - \frac{1}{n_2^2}\right) $$
+$$
+\frac{1}{\lambda} = R_H \left(\frac{1}{n_1^2} - \frac{1}{n_2^2}\right)
+$$
 
 where $R_H = 1.097 \times 10^7$ m$^{-1}$ is the Rydberg constant, and $n_1$ and $n_2$ are the principal quantum numbers of the lower and upper energy levels, respectively.
 
@@ -72,13 +88,17 @@ Fluorescence spectroscopy measures the emission of light from a substance that h
 
 The fluorescence quantum yield ($\Phi_F$) quantifies the efficiency of the fluorescence process:
 
-$$ \Phi_F = \frac{\text{Number of photons emitted}}{\text{Number of photons absorbed}} = \frac{k_r}{k_r + k_{nr}} $$
+$$
+\Phi_F = \frac{\text{Number of photons emitted}}{\text{Number of photons absorbed}} = \frac{k_r}{k_r + k_{nr}}
+$$
 
 where $k_r$ is the radiative decay rate constant and $k_{nr}$ is the non-radiative decay rate constant.
 
 The fluorescence lifetime ($\tau$) represents the average time a molecule remains in the excited state before returning to the ground state:
 
-$$ \tau = \frac{1}{k_r + k_{nr}} $$
+$$
+\tau = \frac{1}{k_r + k_{nr}}
+$$
 
 ### Raman Spectroscopy
 
@@ -86,13 +106,17 @@ Raman spectroscopy examines the inelastic scattering of monochromatic light, usu
 
 The Raman shift ($\Delta \nu$) is typically reported in wavenumbers (cm$^{-1}$):
 
-$$ \Delta \nu = \frac{1}{\lambda_{incident}} - \frac{1}{\lambda_{scattered}} $$
+$$
+\Delta \nu = \frac{1}{\lambda_{incident}} - \frac{1}{\lambda_{scattered}}
+$$
 
 The selection rule for Raman activity is that the molecular vibration must cause a change in the polarizability of the molecule.
 
 The intensity of Raman scattering ($I_R$) is proportional to the fourth power of the frequency of the incident radiation:
 
-$$ I_R \propto \nu^4 $$
+$$
+I_R \propto \nu^4
+$$
 
 This relationship explains why shorter wavelength lasers (higher frequency) produce stronger Raman signals.
 
@@ -102,17 +126,23 @@ Nuclear Magnetic Resonance (NMR) spectroscopy exploits the magnetic properties o
 
 In an external magnetic field ($B_0$), the energy difference between nuclear spin states is given by:
 
-$$ \Delta E = \gamma \hbar B_0 $$
+$$
+\Delta E = \gamma \hbar B_0
+$$
 
 where $\gamma$ is the gyromagnetic ratio of the nucleus and $\hbar$ is the reduced Planck constant.
 
 The resonance frequency, known as the Larmor frequency ($\nu_L$), is:
 
-$$ \nu_L = \frac{\gamma B_0}{2\pi} $$
+$$
+\nu_L = \frac{\gamma B_0}{2\pi}
+$$
 
 The chemical shift ($\delta$) in NMR is reported in parts per million (ppm) and is calculated as:
 
-$$ \delta = \frac{\nu_{sample} - \nu_{reference}}{\nu_{reference}} \times 10^6 $$
+$$
+\delta = \frac{\nu_{sample} - \nu_{reference}}{\nu_{reference}} \times 10^6
+$$
 
 Spin-spin coupling provides additional structural information through the J-coupling constant, which measures the interaction between nuclear spins through chemical bonds.
 
@@ -122,13 +152,17 @@ Mass spectrometry measures the mass-to-charge ratio (m/z) of ions to identify an
 
 The resolution (R) of a mass spectrometer is defined as:
 
-$$ R = \frac{m}{\Delta m} $$
+$$
+R = \frac{m}{\Delta m}
+$$
 
 where $m$ is the mass of the ion and $\Delta m$ is the smallest mass difference that can be distinguished.
 
 Time-of-flight (TOF) mass analyzers separate ions based on their velocity, which depends on their mass-to-charge ratio. The time of flight ($t$) is related to m/z by:
 
-$$ t = L \sqrt{\frac{m}{2zeV}} $$
+$$
+t = L \sqrt{\frac{m}{2zeV}}
+$$
 
 where $L$ is the flight path length, $z$ is the charge number, $e$ is the elementary charge, and $V$ is the acceleration potential.
 
@@ -138,13 +172,17 @@ X-ray spectroscopy techniques analyze the interaction of X-ray radiation with ma
 
 In XRD, the Bragg condition describes the angles at which diffraction occurs:
 
-$$ n\lambda = 2d\sin\theta $$
+$$
+n\lambda = 2d\sin\theta
+$$
 
 where $n$ is an integer, $\lambda$ is the wavelength of the X-rays, $d$ is the interplanar spacing, and $\theta$ is the angle of incidence.
 
 X-ray photoelectron spectroscopy (XPS) measures the kinetic energy of electrons ejected from a material by X-ray radiation. The binding energy ($E_B$) of the electron is calculated using:
 
-$$ E_B = h\nu - E_K - \phi $$
+$$
+E_B = h\nu - E_K - \phi
+$$
 
 where $h\nu$ is the energy of the incident X-ray photon, $E_K$ is the kinetic energy of the ejected electron, and $\phi$ is the work function of the spectrometer.
 
@@ -166,7 +204,9 @@ The time resolution of these techniques ranges from seconds to femtoseconds, dep
 
 The evolution of a system after excitation often follows first-order kinetics, with the concentration of the excited state species decaying exponentially:
 
-$$ [A^*]_t = [A^*]_0 e^{-kt} $$
+$$
+[A^*]_t = [A^*]_0 e^{-kt}
+$$
 
 where $[A^*]_t$ is the concentration at time $t$, $[A^*]_0$ is the initial concentration, and $k$ is the rate constant.
 
@@ -176,7 +216,9 @@ Surface-enhanced spectroscopy techniques amplify spectroscopic signals from mole
 
 The enhancement factor (EF) in SERS is calculated as:
 
-$$ EF = \frac{I_{SERS}/N_{SERS}}{I_{normal}/N_{normal}} $$
+$$
+EF = \frac{I_{SERS}/N_{SERS}}{I_{normal}/N_{normal}}
+$$
 
 where $I$ is the intensity of the Raman signal and $N$ is the number of molecules contributing to the signal, for both SERS and normal Raman conditions.
 
@@ -326,7 +368,9 @@ For conjugated systems, L can be approximated as the length of the π-electron s
 $L \approx 5 \times 0.14 \text{ nm} = 0.70 \text{ nm}$
 
 Substituting the values:
-$$ \lambda_{\text{max}} = \frac{8m L^2 c}{7h} = \frac{8 \times 9.11 \times 10^{-31}\,\text{kg} \times (0.70 \times 10^{-9}\,\text{m})^2 \times 3.00 \times 10^8\,\text{m/s}}{7 \times 6.626 \times 10^{-34}\,\text{J}\cdot\text{s}} = 2.87 \times 10^{-7}\,\text{m} = 287\,\text{nm} $$
+$$
+\lambda_{\text{max}} = \frac{8m L^2 c}{7h} = \frac{8 \times 9.11 \times 10^{-31}\,\text{kg} \times (0.70 \times 10^{-9}\,\text{m})^2 \times 3.00 \times 10^8\,\text{m/s}}{7 \times 6.626 \times 10^{-34}\,\text{J}\cdot\text{s}} = 2.87 \times 10^{-7}\,\text{m} = 287\,\text{nm}
+$$
 
 This is a simplified estimation; the actual λ$_{max}$ for 1,3,5-hexatriene is approximately 258 nm.
 

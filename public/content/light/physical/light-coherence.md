@@ -92,13 +92,19 @@ c) How many wavelengths fit within the coherence length?
 
 **Solution**:
 a) Coherence length:
-   $$L_c = \frac{\lambda^2}{\Delta\lambda} = \frac{(632.8 \times 10^{-9})^2}{0.002 \times 10^{-9}} = 0.2\text{ m}$$
+   $$
+   L_c = \frac{\lambda^2}{\Delta\lambda} = \frac{(632.8 \times 10^{-9})^2}{0.002 \times 10^{-9}} = 0.2\text{ m}
+   $$
 
 b) Coherence time:
-   $$\tau_c = \frac{L_c}{c} = \frac{0.2}{3 \times 10^8} = 0.67\text{ ns}$$
+   $$
+   \tau_c = \frac{L_c}{c} = \frac{0.2}{3 \times 10^8} = 0.67\text{ ns}
+   $$
 
 c) Number of wavelengths:
-   $$N = \frac{L_c}{\lambda} = \frac{0.2}{632.8 \times 10^{-9}} = 316,000$$
+   $$
+   N = \frac{L_c}{\lambda} = \frac{0.2}{632.8 \times 10^{-9}} = 316,000
+   $$
 
 ### Problem 2: Spatial Coherence
 
@@ -111,13 +117,19 @@ c) How does doubling the source size affect coherence area?
 
 **Solution**:
 a) Coherence area:
-   $$A_c = \left(\frac{\lambda R}{a}\right)^2 = \left(\frac{500 \times 10^{-9} \times 1}{0.1 \times 10^{-3}}\right)^2 = 2.5 \times 10^{-8}\text{ m}^2$$
+   $$
+   A_c = \left(\frac{\lambda R}{a}\right)^2 = \left(\frac{500 \times 10^{-9} \times 1}{0.1 \times 10^{-3}}\right)^2 = 2.5 \times 10^{-8}\text{ m}^2
+   $$
 
 b) Angular coherence:
-   $$\Delta\theta = \frac{\lambda}{a} = 5 \times 10^{-3}\text{ rad}$$
+   $$
+   \Delta\theta = \frac{\lambda}{a} = 5 \times 10^{-3}\text{ rad}
+   $$
 
 c) Effect of doubling:
-   $$A_{c,new} = \frac{A_c}{4}$$
+   $$
+   A_{c,new} = \frac{A_c}{4}
+   $$
    Coherence area reduces to one-fourth
 
 ### Problem 3: White Light Coherence
@@ -131,13 +143,19 @@ c) Calculate the minimum path difference for fringe visibility < 10%
 
 **Solution**:
 a) Coherence length:
-   $$L_c = \frac{\lambda^2}{\Delta\lambda} = \frac{(550 \times 10^{-9})^2}{300 \times 10^{-9}} = 1.01\text{ μm}$$
+   $$
+   L_c = \frac{\lambda^2}{\Delta\lambda} = \frac{(550 \times 10^{-9})^2}{300 \times 10^{-9}} = 1.01\text{ μm}
+   $$
 
 b) Number of fringes:
-   $$N = \frac{L_c}{\lambda} = \frac{1.01 \times 10^{-6}}{550 \times 10^{-9}} \approx 2$$
+   $$
+   N = \frac{L_c}{\lambda} = \frac{1.01 \times 10^{-6}}{550 \times 10^{-9}} \approx 2
+   $$
 
 c) Minimum path difference:
-   $$\Delta L = L_c\ln(10) = 2.33\text{ μm}$$
+   $$
+   \Delta L = L_c\ln(10) = 2.33\text{ μm}
+   $$
 
 ### Problem 4: LED Source Coherence
 
@@ -150,13 +168,19 @@ c) Compare coherence length to a laser (Δλ = 0.01 nm)
 
 **Solution**:
 a) Coherence time:
-   $$\tau_c = \frac{\lambda^2}{c\Delta\lambda} = \frac{(470 \times 10^{-9})^2}{3 \times 10^8 \times 30 \times 10^{-9}} = 24.6\text{ fs}$$
+   $$
+   \tau_c = \frac{\lambda^2}{c\Delta\lambda} = \frac{(470 \times 10^{-9})^2}{3 \times 10^8 \times 30 \times 10^{-9}} = 24.6\text{ fs}
+   $$
 
 b) Optimum aperture:
-   $$\text{NA}_{cond} = 0.75 \times 0.5 = 0.375$$
+   $$
+   \text{NA}_{cond} = 0.75 \times 0.5 = 0.375
+   $$
 
 c) Ratio of coherence lengths:
-   $$\frac{L_{c,laser}}{L_{c,LED}} = \frac{\Delta\lambda_{LED}}{\Delta\lambda_{laser}} = 3000$$
+   $$
+   \frac{L_{c,laser}}{L_{c,LED}} = \frac{\Delta\lambda_{LED}}{\Delta\lambda_{laser}} = 3000
+   $$
 
 ### Problem 5: Interference Filter Effects
 
@@ -169,13 +193,19 @@ c) What is the coherence area if source diameter is 0.5 mm?
 
 **Solution**:
 a) Coherence length ratio:
-   $$\frac{L_{c,new}}{L_{c,old}} = \frac{\Delta\lambda_{old}}{\Delta\lambda_{new}} = 10$$
+   $$
+   \frac{L_{c,new}}{L_{c,old}} = \frac{\Delta\lambda_{old}}{\Delta\lambda_{new}} = 10
+   $$
 
 b) Maximum delay:
-   $$\tau_{max} = \frac{\lambda^2}{c\Delta\lambda_{new}} = 0.37\text{ ps}$$
+   $$
+   \tau_{max} = \frac{\lambda^2}{c\Delta\lambda_{new}} = 0.37\text{ ps}
+   $$
 
 c) Coherence area:
-   $$A_c = \pi\left(\frac{\lambda R}{2a}\right)^2 = 1.96 \times 10^{-7}\text{ m}^2$$
+   $$
+   A_c = \pi\left(\frac{\lambda R}{2a}\right)^2 = 1.96 \times 10^{-7}\text{ m}^2
+   $$
 
 ### Problem 6: X-ray Coherence
 
@@ -188,13 +218,19 @@ c) What source size gives 1 mm coherence width?
 
 **Solution**:
 a) Longitudinal coherence:
-   $$L_c = \frac{\lambda^2}{\Delta\lambda} = 10\text{ nm}$$
+   $$
+   L_c = \frac{\lambda^2}{\Delta\lambda} = 10\text{ nm}
+   $$
 
 b) Transverse coherence:
-   $$\xi_t = \frac{\lambda R}{2\pi a} = 159\text{ μm}$$
+   $$
+   \xi_t = \frac{\lambda R}{2\pi a} = 159\text{ μm}
+   $$
 
 c) Required source size:
-   $$a = \frac{\lambda R}{2\pi\xi_t} = 0.16\text{ μm}$$
+   $$
+   a = \frac{\lambda R}{2\pi\xi_t} = 0.16\text{ μm}
+   $$
 
 ### Problem 7: Coherence in Imaging
 
@@ -207,13 +243,19 @@ c) How does resolution compare to coherent imaging?
 
 **Solution**:
 a) Coherence factor:
-   $$σ = \frac{\text{NA}_{cond}}{\text{NA}_{obj}} = 0.75$$
+   $$
+   σ = \frac{\text{NA}_{cond}}{\text{NA}_{obj}} = 0.75
+   $$
 
 b) Optimum aperture:
-   $$\text{NA}_{cond} = 0.75 \times 0.5 = 0.375$$
+   $$
+   \text{NA}_{cond} = 0.75 \times 0.5 = 0.375
+   $$
 
 c) Resolution ratio:
-   $$\frac{r_{partial}}{r_{coherent}} = 0.84$$
+   $$
+   \frac{r_{partial}}{r_{coherent}} = 0.84
+   $$
 
 ### Problem 8: Coherence in Communications
 
@@ -226,13 +268,19 @@ c) How does dispersion affect coherence?
 
 **Solution**:
 a) Maximum data rate:
-   $$R_{max} = \frac{1}{\tau_c} = \frac{c\Delta\lambda}{\lambda^2} = 125\text{ GHz}$$
+   $$
+   R_{max} = \frac{1}{\tau_c} = \frac{c\Delta\lambda}{\lambda^2} = 125\text{ GHz}
+   $$
 
 b) Coherence length in fiber:
-   $$L_c = \frac{\lambda^2}{n\Delta\lambda} = 1.6\text{ mm}$$
+   $$
+   L_c = \frac{\lambda^2}{n\Delta\lambda} = 1.6\text{ mm}
+   $$
 
 c) Dispersion effect:
-   $$L_{c,effective} = \frac{L_c}{\sqrt{1 + (D\Delta\lambda L)^2}}$$
+   $$
+   L_{c,effective} = \frac{L_c}{\sqrt{1 + (D\Delta\lambda L)^2}}
+   $$
 
 ### Problem 9: Quantum Coherence
 
@@ -245,13 +293,19 @@ c) How many photons occupy the coherence length?
 
 **Solution**:
 a) Coherence time:
-   $$\tau_c = \frac{1}{2\pi\Delta\nu} = 159\text{ ps}$$
+   $$
+   \tau_c = \frac{1}{2\pi\Delta\nu} = 159\text{ ps}
+   $$
 
 b) Coherence length:
-   $$L_c = c\tau_c = 47.7\text{ mm}$$
+   $$
+   L_c = c\tau_c = 47.7\text{ mm}
+   $$
 
 c) Photon occupation:
-   $$N = 1$$ 
+   $$
+   N = 1
+   $$
    (single photon source)
 
 ### Problem 10: Coherence in Holography
@@ -265,13 +319,19 @@ c) How does coherence affect maximum hologram size?
 
 **Solution**:
 a) Allowable path difference:
-   $$\Delta L = L_c\ln(1/0.9) = 0.105L_c$$
+   $$
+   \Delta L = L_c\ln(1/0.9) = 0.105L_c
+   $$
 
 b) Required source size:
-   $$a = \frac{\lambda R}{w} = 5.32\text{ μm}$$
+   $$
+   a = \frac{\lambda R}{w} = 5.32\text{ μm}
+   $$
 
 c) Maximum size:
-   $$D_{max} = \sqrt{\frac{L_c\lambda}{2}}$$
+   $$
+   D_{max} = \sqrt{\frac{L_c\lambda}{2}}
+   $$
    for path difference < coherence length
 
 

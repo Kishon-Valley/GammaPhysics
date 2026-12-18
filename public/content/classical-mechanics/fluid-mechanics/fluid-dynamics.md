@@ -34,7 +34,9 @@ The Reynolds number (Re) is a dimensionless quantity that helps predict flow pat
 
 The Reynolds number is expressed as:
 
-$$ Re = \frac{\text{Inertial Forces}}{\text{Viscous Forces}} = \frac{\rho vL}{\mu} = \frac{vL}{\nu} $$
+$$
+Re = \frac{\text{Inertial Forces}}{\text{Viscous Forces}} = \frac{\rho vL}{\mu} = \frac{vL}{\nu}
+$$
 
 Where:
 - ρ (rho) = fluid density [kg/m³]
@@ -44,7 +46,9 @@ Where:
 - ν (nu) = kinematic viscosity [m²/s]
 
 The relationship between dynamic and kinematic viscosity is:
-$$ \nu = \frac{\mu}{\rho} $$
+$$
+\nu = \frac{\mu}{\rho}
+$$
 
 #### Physical Significance of Reynolds Number
 
@@ -70,21 +74,29 @@ These critical values serve as waypoints in fluid dynamics, helping engineers pr
 
 1. **Pipe Flow Design**
    The pressure drop in a pipe can be calculated using the Darcy-Weisbach equation:
-   $$ \Delta P = f\frac{L}{D}\frac{\rho v^2}{2} $$
+   $$
+   \Delta P = f\frac{L}{D}\frac{\rho v^2}{2}
+   $$
    where f (friction factor) depends on Re:
    - Laminar: f = 64/Re
    - Turbulent: f = f(Re, ε/D) (from Moody diagram)
 
 2. **Aerodynamics**
    The drag coefficient (Cd) of objects varies with Re:
-   $$ F_d = \frac{1}{2}\rho v^2 C_d A $$
+   $$
+   F_d = \frac{1}{2}\rho v^2 C_d A
+   $$
    where Cd is a function of Re and object shape.
 
 3. **Scale Modeling**
    For dynamic similarity between model and prototype:
-   $$ Re_{model} = Re_{prototype} $$
+   $$
+   Re_{model} = Re_{prototype}
+   $$
    This leads to the scaling relationship:
-   $$ \frac{v_m L_m}{\nu_m} = \frac{v_p L_p}{\nu_p} $$
+   $$
+   \frac{v_m L_m}{\nu_m} = \frac{v_p L_p}{\nu_p}
+   $$
 
 #### Practical Examples
 
@@ -92,25 +104,33 @@ These critical values serve as waypoints in fluid dynamics, helping engineers pr
    - Diameter (D) ≈ 4 mm
    - Velocity (v) ≈ 0.3 m/s
    - Blood kinematic viscosity (ν) ≈ 4 × 10⁻⁶ m²/s
-   $$ Re = \frac{(0.3)(0.004)}{4 × 10^{-6}} = 300 $$
+   $$
+   Re = \frac{(0.3)(0.004)}{4 × 10^{-6}} = 300
+   $$
    Indicates laminar flow in healthy arteries.
 
 2. **Air Flow Around a Car**
    - Length (L) ≈ 4.5 m
    - Velocity (v) ≈ 25 m/s
    - Air kinematic viscosity (ν) ≈ 1.5 × 10⁻⁵ m²/s
-   $$ Re = \frac{(25)(4.5)}{1.5 × 10^{-5}} = 7.5 × 10^6 $$
+   $$
+   Re = \frac{(25)(4.5)}{1.5 × 10^{-5}} = 7.5 × 10^6
+   $$
    Indicates turbulent flow, requiring careful aerodynamic design.
 
 #### Experimental Methods
 
 Reynolds number can be measured using:
 1. Flow visualization techniques
-   $$ Re = \frac{4Q}{\pi D\nu} $$
+   $$
+   Re = \frac{4Q}{\pi D\nu}
+   $$
    where Q is the volumetric flow rate
 
 2. Pressure drop measurements
-   $$ Re = \frac{\rho vD}{\mu} = \frac{4\rho Q}{\pi D\mu} $$
+   $$
+   Re = \frac{\rho vD}{\mu} = \frac{4\rho Q}{\pi D\mu}
+   $$
 
 This dimensionless number remains one of the most important parameters in fluid dynamics, crucial for:
 - Predicting flow patterns
@@ -129,21 +149,29 @@ When studying fluid motion, we need to understand how much fluid passes through 
 
 Volume flow rate (Q) measures the volume of fluid passing through a cross-section per unit time. Imagine water flowing through a pipe - the volume flow rate tells us how many cubic meters of water pass through any cross-section of the pipe each second. This is expressed mathematically as:
 
-$$ Q = Av $$
+$$
+Q = Av
+$$
 
 In this equation, A represents the cross-sectional area through which the fluid flows (in m²), and v is the fluid's velocity (in m/s). The resulting Q gives us the volume flow rate in cubic meters per second (m³/s).
 
 Consider a garden hose with a cross-sectional area of 0.0001 m² (1 cm²). If water flows at 2 m/s, the volume flow rate would be:
-$$ Q = (0.0001 \text{ m}^2)(2 \text{ m/s}) = 0.0002 \text{ m}^3/\text{s} = 0.2 \text{ L/s} $$
+$$
+Q = (0.0001 \text{ m}^2)(2 \text{ m/s}) = 0.0002 \text{ m}^3/\text{s} = 0.2 \text{ L/s}
+$$
 
 ### **Mass Flow Rate: Adding Density to the Picture**
 
 While volume flow rate is useful, in many engineering applications we need to know the mass of fluid flowing per unit time. This is where mass flow rate (ṁ) becomes important. Mass flow rate is calculated by multiplying the volume flow rate by the fluid's density:
 
-$$ \dot{m} = \rho Q = \rho Av $$
+$$
+\dot{m} = \rho Q = \rho Av
+$$
 
 Here, ṁ is measured in kilograms per second (kg/s), and ρ (rho) is the fluid's density in kg/m³. For water (ρ = 1000 kg/m³) flowing through our garden hose example:
-$$ \dot{m} = (1000 \text{ kg/m}^3)(0.0002 \text{ m}^3/\text{s}) = 0.2 \text{ kg/s} $$
+$$
+\dot{m} = (1000 \text{ kg/m}^3)(0.0002 \text{ m}^3/\text{s}) = 0.2 \text{ kg/s}
+$$
 
 ### **Viscosity: The Fluid's Resistance to Flow**
 
@@ -155,7 +183,9 @@ Dynamic Viscosity (μ) measures the force required to move one layer of fluid ov
 
 Kinematic Viscosity (ν) is the ratio of dynamic viscosity to density:
 
-$$ \nu = \frac{\mu}{\rho} $$
+$$
+\nu = \frac{\mu}{\rho}
+$$
 
 Measured in m²/s, kinematic viscosity is particularly useful when dealing with effects of viscous forces relative to inertial forces, as in the Reynolds number calculation.
 
@@ -163,7 +193,9 @@ Measured in m²/s, kinematic viscosity is particularly useful when dealing with 
 
 When an object moves through a fluid (or when fluid flows past an object), it experiences a resistance force called drag. This force depends on several factors and is described by the drag equation:
 
-$$ F_D = \frac{1}{2}\rho v^2C_DA $$
+$$
+F_D = \frac{1}{2}\rho v^2C_DA
+$$
 
 Let's break down what influences drag force:
 1. The fluid's density (ρ) - denser fluids create more drag
@@ -179,7 +211,9 @@ The drag coefficient (C_D) is particularly interesting as it varies with object 
 Real-World Application:
 Consider a car moving through air (ρ = 1.225 kg/m³) at 100 km/h (27.8 m/s) with a frontal area of 2.2 m² and C_D = 0.3:
 
-$$ F_D = \frac{1}{2}(1.225)(27.8)^2(0.3)(2.2) = 276.8 \text{ N} $$
+$$
+F_D = \frac{1}{2}(1.225)(27.8)^2(0.3)(2.2) = 276.8 \text{ N}
+$$
 
 This drag force is why vehicles consume more fuel at higher speeds - the power needed to overcome drag increases with the cube of velocity! This understanding has led to the development of more aerodynamic vehicle designs, reducing fuel consumption and improving performance.
 
@@ -197,7 +231,9 @@ The continuity equation is based on a simple but powerful idea: in a flowing flu
 
 For a steady flow (where conditions don't change with time) and incompressible fluid (like water), this principle is expressed mathematically as:
 
-$$ A_1v_1 = A_2v_2 $$
+$$
+A_1v_1 = A_2v_2
+$$
 
 Let's understand what this means. Imagine a pipe that narrows from a wider section (position 1) to a narrower section (position 2):
 - A₁ represents the cross-sectional area of the wider section
@@ -211,7 +247,9 @@ This equation tells us that when the pipe narrows (A₂ becomes smaller), the ve
 
 While the simple form works well for liquids like water, some fluids (like air) can be compressed, changing their density. For these cases, we need a more general form of the continuity equation:
 
-$$ \rho_1A_1v_1 = \rho_2A_2v_2 $$
+$$
+\rho_1A_1v_1 = \rho_2A_2v_2
+$$
 
 Here, ρ (rho) represents the fluid's density, which might change between positions 1 and 2. This equation ensures that the mass flow rate remains constant throughout the flow.
 

@@ -30,18 +30,26 @@ The non-intersection principle of electric field lines emerges from the fundamen
 
 Consider the differential form of Gauss's law and the irrotational nature of the electrostatic field:
 
-$$ \nabla \cdot \vec{E} = \frac{\rho}{\epsilon_0} $$
-$$ \nabla \times \vec{E} = 0 $$
+$$
+\nabla \cdot \vec{E} = \frac{\rho}{\epsilon_0}
+$$
+$$
+\nabla \times \vec{E} = 0
+$$
 
 These equations, combined with appropriate boundary conditions, ensure that the electric field at any point is uniquely determined by the charge distribution $\rho(\vec{r})$. If field lines were to intersect at a point $\vec{r}_0$, this would imply the existence of two different field vectors $\vec{E}_1(\vec{r}_0)$ and $\vec{E}_2(\vec{r}_0)$ at that point. Such a situation would violate the uniqueness theorem.
 
 The fact that electric field lines cannot intersect follows directly from the uniqueness of the electric potential $\phi$, which defines a single electric field vector at every point in space. Since $\vec{E} = -\nabla \phi$, the electric field lines are everywhere perpendicular to equipotential surfaces. At any point, the gradient of the scalar potential $\phi$ defines a unique direction for $\vec{E}$:
 
-$$ \vec{E} = -\left(\frac{\partial \phi}{\partial x}\hat{x} + \frac{\partial \phi}{\partial y}\hat{y} + \frac{\partial \phi}{\partial z}\hat{z}\right) $$
+$$
+\vec{E} = -\left(\frac{\partial \phi}{\partial x}\hat{x} + \frac{\partial \phi}{\partial y}\hat{y} + \frac{\partial \phi}{\partial z}\hat{z}\right)
+$$
 
 The potential $\phi$ satisfies Poisson's equation:
 
-$$ \nabla^2\phi = -\frac{\rho}{\epsilon_0} $$
+$$
+\nabla^2\phi = -\frac{\rho}{\epsilon_0}
+$$
 
 This elliptic partial differential equation, subject to appropriate boundary conditions, has a unique solution. Consequently, at each point, there can only be one direction for the electric field vector, precluding the possibility of intersecting field lines.
 
@@ -95,15 +103,21 @@ The point charge represents the simplest yet most fundamental configuration in e
 
 The magnitude of the electric field at any point a distance $r$ from the charge follows the inverse square law:
 
-$$ |\vec{E}| = \frac{1}{4\pi\epsilon_0}\frac{q}{r^2} $$
+$$
+|\vec{E}| = \frac{1}{4\pi\epsilon_0}\frac{q}{r^2}
+$$
 
 This relationship emerges naturally from Gauss's law. Consider a spherical Gaussian surface of radius $r$ centered on the charge. The electric flux through this surface is:
 
-$$ \oint_S \vec{E} \cdot d\vec{A} = |\vec{E}|(4\pi r^2) = \frac{q}{\epsilon_0} $$
+$$
+\oint_S \vec{E} \cdot d\vec{A} = |\vec{E}|(4\pi r^2) = \frac{q}{\epsilon_0}
+$$
 
 The field lines pierce this surface perpendicularly, and their density decreases as $1/r^2$, precisely matching the field strength's radial dependence. The total number of field lines remains constant through any concentric spherical surface, reflecting the conservation of electric flux. The angular distribution of these lines follows:
 
-$$ \frac{dN}{d\Omega} = \frac{|q|}{4\pi\epsilon_0 k} $$
+$$
+\frac{dN}{d\Omega} = \frac{|q|}{4\pi\epsilon_0 k}
+$$
 
 where $dN/d\Omega$ represents the number of field lines per unit solid angle, and $k$ is a proportionality constant.
 
@@ -113,15 +127,21 @@ The electric dipole configuration consists of two equal but opposite charges, $+
 
 At distances much larger than the dipole separation ($r \gg d$), the electric field takes on a characteristic form that depends on both the dipole moment $\vec{p} = q\vec{d}$ and the observation position. The field magnitude follows:
 
-$$ |\vec{E}| = \frac{1}{4\pi\epsilon_0}\frac{p}{r^3}\sqrt{1 + 3\cos^2\theta} $$
+$$
+|\vec{E}| = \frac{1}{4\pi\epsilon_0}\frac{p}{r^3}\sqrt{1 + 3\cos^2\theta}
+$$
 
 where $\theta$ is the angle from the dipole axis. This $1/r^3$ dependence represents a more rapid decay than the $1/r^2$ behavior of point charges, reflecting the partial cancellation of fields from the positive and negative charges. The complete vector field is given by:
 
-$$ \vec{E} = \frac{1}{4\pi\epsilon_0}\left[\frac{3(\vec{p}\cdot\hat{r})\hat{r} - \vec{p}}{r^3}\right] $$
+$$
+\vec{E} = \frac{1}{4\pi\epsilon_0}\left[\frac{3(\vec{p}\cdot\hat{r})\hat{r} - \vec{p}}{r^3}\right]
+$$
 
 Near the dipole ($r \sim d$), the field pattern is dominated by the individual charges, transitioning smoothly to the characteristic dipolar pattern at larger distances. The equipotential surfaces evolve from nearly spherical shapes close to each charge to more elongated forms that reflect the dipolar symmetry. The potential itself varies as $1/r^2$:
 
-$$ \phi = \frac{1}{4\pi\epsilon_0}\frac{\vec{p}\cdot\hat{r}}{r^2} $$
+$$
+\phi = \frac{1}{4\pi\epsilon_0}\frac{\vec{p}\cdot\hat{r}}{r^2}
+$$
 
 This configuration is particularly important as it represents the leading non-zero term in the multipole expansion of any charge distribution with zero net charge. Many molecules, such as water, possess permanent electric dipole moments, making this field pattern fundamental to understanding molecular interactions and dielectric behavior in materials.
 
@@ -131,19 +151,27 @@ The parallel plate configuration represents an idealized system that demonstrate
 
 The field's uniformity can be derived from Gauss's law. Consider a Gaussian pillbox with cross-sectional area $A$, with its ends parallel to the plates. The electric flux through the sides of the pillbox vanishes due to the field's perpendicular orientation. The net flux equals the contribution from the ends:
 
-$$ \oint_S \vec{E} \cdot d\vec{A} = EA = \frac{q_{\text{enc}}}{\epsilon_0} = \frac{\sigma A}{\epsilon_0} $$
+$$
+\oint_S \vec{E} \cdot d\vec{A} = EA = \frac{q_{\text{enc}}}{\epsilon_0} = \frac{\sigma A}{\epsilon_0}
+$$
 
 This yields the uniform field magnitude:
 
-$$ |\vec{E}| = \frac{\sigma}{\epsilon_0} $$
+$$
+|\vec{E}| = \frac{\sigma}{\epsilon_0}
+$$
 
 The field's independence from position between the plates arises from the plates' infinite extent, which eliminates edge effects. In practice, finite plates approximate this behavior well when the plate separation $d$ is much smaller than the plate dimensions. The potential difference between the plates varies linearly with distance:
 
-$$ V = Ed = \frac{\sigma d}{\epsilon_0} $$
+$$
+V = Ed = \frac{\sigma d}{\epsilon_0}
+$$
 
 This configuration forms the basis for capacitors, where the stored energy density in the electric field is:
 
-$$ u = \frac{1}{2}\epsilon_0E^2 = \frac{\sigma^2}{2\epsilon_0} $$
+$$
+u = \frac{1}{2}\epsilon_0E^2 = \frac{\sigma^2}{2\epsilon_0}
+$$
 
 ### Conducting Sphere
 
@@ -151,19 +179,27 @@ A conducting sphere of radius $R$ carrying a total charge $Q$ exemplifies the pr
 
 Outside the sphere ($r > R$), the field is identical to that of a point charge $Q$ located at the center:
 
-$$ |\vec{E}| = \frac{1}{4\pi\epsilon_0}\frac{Q}{r^2} \quad \text{for } r > R $$
+$$
+|\vec{E}| = \frac{1}{4\pi\epsilon_0}\frac{Q}{r^2} \quad \text{for } r > R
+$$
 
 This external field arises from Gauss's law applied to a spherical surface of radius $r > R$:
 
-$$ \oint_S \vec{E} \cdot d\vec{A} = E(4\pi r^2) = \frac{Q}{\epsilon_0} $$
+$$
+\oint_S \vec{E} \cdot d\vec{A} = E(4\pi r^2) = \frac{Q}{\epsilon_0}
+$$
 
 Inside the sphere ($r < R$), the electric field vanishes completely:
 
-$$ |\vec{E}| = 0 \quad \text{for } r < R $$
+$$
+|\vec{E}| = 0 \quad \text{for } r < R
+$$
 
 This internal field cancellation is a consequence of conductor electrostatics: any non-zero field would cause charge redistribution until equilibrium is achieved. The surface charge density $\sigma$ distributes uniformly over the sphere's surface:
 
-$$ \sigma = \frac{Q}{4\pi R^2} $$
+$$
+\sigma = \frac{Q}{4\pi R^2}
+$$
 
 The potential varies as:
 
@@ -206,16 +242,24 @@ The field pattern follows from the principles of conductor electrostatics and su
 a) For r < 10 cm: $\vec{E} = 0$ (inside conductor)
 
 b) For 10 cm < r < 30 cm:
-$$ |\vec{E}| = \frac{1}{4\pi\epsilon_0}\frac{2.0 \times 10^{-6}}{r^2} \text{ N/C} $$
+$$
+|\vec{E}| = \frac{1}{4\pi\epsilon_0}\frac{2.0 \times 10^{-6}}{r^2} \text{ N/C}
+$$
 
 c) For r > 30 cm:
-$$ |\vec{E}| = \frac{1}{4\pi\epsilon_0}\frac{-1.0 \times 10^{-6}}{r^2} \text{ N/C} $$
+$$
+|\vec{E}| = \frac{1}{4\pi\epsilon_0}\frac{-1.0 \times 10^{-6}}{r^2} \text{ N/C}
+$$
 
 d) At r = 20 cm:
-$$ |\vec{E}| = \frac{1}{4\pi\epsilon_0}\frac{2.0 \times 10^{-6}}{(0.20)^2} = 4.5 \times 10^5 \text{ N/C} $$
+$$
+|\vec{E}| = \frac{1}{4\pi\epsilon_0}\frac{2.0 \times 10^{-6}}{(0.20)^2} = 4.5 \times 10^5 \text{ N/C}
+$$
 
 e) At r = 40 cm:
-$$ |\vec{E}| = \frac{1}{4\pi\epsilon_0}\frac{-1.0 \times 10^{-6}}{(0.40)^2} = -5.6 \times 10^4 \text{ N/C} $$
+$$
+|\vec{E}| = \frac{1}{4\pi\epsilon_0}\frac{-1.0 \times 10^{-6}}{(0.40)^2} = -5.6 \times 10^4 \text{ N/C}
+$$
 
 ### Problem 2: Parallel Plate Analysis
 
@@ -231,16 +275,24 @@ Solution:
 Let's solve this systematically using the relationships derived for parallel plate configurations.
 
 a) From $|\vec{E}| = \frac{\sigma}{\epsilon_0}$:
-$$ \sigma = \epsilon_0|\vec{E}| = (8.85 \times 10^{-12})(3.0 \times 10^4) = 2.66 \times 10^{-7} \text{ C/m²} $$
+$$
+\sigma = \epsilon_0|\vec{E}| = (8.85 \times 10^{-12})(3.0 \times 10^4) = 2.66 \times 10^{-7} \text{ C/m²}
+$$
 
 b) Total charge Q = σA:
-$$ Q = (2.66 \times 10^{-7})(0.50) = 1.33 \times 10^{-7} \text{ C} $$
+$$
+Q = (2.66 \times 10^{-7})(0.50) = 1.33 \times 10^{-7} \text{ C}
+$$
 
 c) Potential difference V = Ed:
-$$ V = (3.0 \times 10^4)(2.0 \times 10^{-3}) = 60 \text{ V} $$
+$$
+V = (3.0 \times 10^4)(2.0 \times 10^{-3}) = 60 \text{ V}
+$$
 
 d) Energy density $u = \frac{1}{2}\epsilon_0E^2$, total energy U = uAd:
-$$ U = \frac{1}{2}\epsilon_0E^2Ad = \frac{1}{2}(8.85 \times 10^{-12})(3.0 \times 10^4)^2(0.50)(2.0 \times 10^{-3}) = 4.0 \times 10^{-6} \text{ J} $$
+$$
+U = \frac{1}{2}\epsilon_0E^2Ad = \frac{1}{2}(8.85 \times 10^{-12})(3.0 \times 10^4)^2(0.50)(2.0 \times 10^{-3}) = 4.0 \times 10^{-6} \text{ J}
+$$
 
 ### Problem 3: Electric Dipole Field
 
@@ -255,13 +307,19 @@ Solution:
 This problem tests understanding of dipole field patterns and their angular dependence.
 
 a) Dipole moment p = qd:
-$$ p = (2.0 \times 10^{-9})(1.0 \times 10^{-2}) = 2.0 \times 10^{-11} \text{ C⋅m} $$
+$$
+p = (2.0 \times 10^{-9})(1.0 \times 10^{-2}) = 2.0 \times 10^{-11} \text{ C⋅m}
+$$
 
 b) Along the axis (θ = 0°), the field magnitude is:
-$$ |\vec{E}| = \frac{2p}{4\pi\epsilon_0r^3} = \frac{2(2.0 \times 10^{-11})}{4\pi(8.85 \times 10^{-12})(0.050)^3} = 7.2 \text{ N/C} $$
+$$
+|\vec{E}| = \frac{2p}{4\pi\epsilon_0r^3} = \frac{2(2.0 \times 10^{-11})}{4\pi(8.85 \times 10^{-12})(0.050)^3} = 7.2 \text{ N/C}
+$$
 
 c) Perpendicular to the axis (θ = 90°), the field magnitude is:
-$$ |\vec{E}| = \frac{p}{4\pi\epsilon_0r^3} = \frac{2.0 \times 10^{-11}}{4\pi(8.85 \times 10^{-12})(0.050)^3} = 3.6 \text{ N/C} $$
+$$
+|\vec{E}| = \frac{p}{4\pi\epsilon_0r^3} = \frac{2.0 \times 10^{-11}}{4\pi(8.85 \times 10^{-12})(0.050)^3} = 3.6 \text{ N/C}
+$$
 
 These problems illustrate key concepts about electric field lines and their relationship to charge distributions. They demonstrate how field patterns change with distance and geometry, and how mathematical analysis quantifies these relationships.
 

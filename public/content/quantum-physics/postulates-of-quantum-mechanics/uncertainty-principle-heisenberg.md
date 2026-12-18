@@ -10,21 +10,29 @@ The Heisenberg uncertainty principle is a key concept in quantum mechanics, mark
 
 Werner Heisenberg first proposed the uncertainty principle in 1927, with the most common form relating position and momentum. The principle states that the product of the standard deviations of position and momentum measurements cannot be smaller than a fixed value:
 
-$$\Delta x \cdot \Delta p \geq \frac{\hbar}{2}$$
+$$
+\Delta x \cdot \Delta p \geq \frac{\hbar}{2}
+$$
 
 In this expression, $\Delta x$ represents the standard deviation of position, $\Delta p$ is the standard deviation of momentum, and $\hbar = \frac{h}{2\pi}$ is the reduced Planck constant. This inequality establishes a trade-off: as the uncertainty in position ($\Delta x$) decreases, the uncertainty in momentum ($\Delta p$) must increase, and vice versa. The uncertainty principle thus sets a limit on the precision with which incompatible observables can be known simultaneously.
 
 The principle extends beyond position and momentum to other pairs of complementary variables. For energy and time, the uncertainty relation takes the form:
 
-$$\Delta E \cdot \Delta t \geq \frac{\hbar}{2}$$
+$$
+\Delta E \cdot \Delta t \geq \frac{\hbar}{2}
+$$
 
 This relation implies that the more precisely we determine the energy of a system, the less precisely we can specify the time at which the system has that energy. For components of angular momentum, the uncertainty relation becomes:
 
-$$\Delta L_x \cdot \Delta L_y \geq \frac{\hbar}{2}|⟨L_z⟩|$$
+$$
+\Delta L_x \cdot \Delta L_y \geq \frac{\hbar}{2}|⟨L_z⟩|
+$$
 
 Similarly, for angle and angular momentum:
 
-$$\Delta \phi \cdot \Delta L_z \geq \frac{\hbar}{2}$$
+$$
+\Delta \phi \cdot \Delta L_z \geq \frac{\hbar}{2}
+$$
 
 These relations all stem from a more general formulation of the uncertainty principle for any two quantum mechanical operators.
 
@@ -40,7 +48,9 @@ This interpretation connects the uncertainty principle to the mathematical prope
 
 In the mathematical formalism of quantum mechanics, physical observables are represented by operators. The uncertainty principle applies to pairs of non-commuting operators. Two operators $\hat{A}$ and $\hat{B}$ representing physical observables satisfy the generalized uncertainty relation:
 
-$$\Delta A \cdot \Delta B \geq \frac{1}{2}|⟨[\hat{A}, \hat{B}]⟩|$$
+$$
+\Delta A \cdot \Delta B \geq \frac{1}{2}|⟨[\hat{A}, \hat{B}]⟩|
+$$
 
 Where $[\hat{A}, \hat{B}] = \hat{A}\hat{B} - \hat{B}\hat{A}$ is the commutator of the operators. For position and momentum operators, $[\hat{x}, \hat{p}] = i\hbar$, which leads directly to the standard form of the uncertainty principle.
 
@@ -74,7 +84,9 @@ In modern technologies, the uncertainty principle influences the design and oper
 
 Certain quantum states achieve the minimum uncertainty allowed by the uncertainty principle, satisfying the equality:
 
-$$\Delta x \cdot \Delta p = \frac{\hbar}{2}$$
+$$
+\Delta x \cdot \Delta p = \frac{\hbar}{2}
+$$
 
 The most important minimum uncertainty states are coherent states and squeezed states. Coherent states minimize uncertainty equally between position and momentum, with the ground state of the quantum harmonic oscillator being a prime example. These states most closely approximate classical behavior while still respecting quantum constraints.
 

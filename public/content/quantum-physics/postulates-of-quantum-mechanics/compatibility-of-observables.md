@@ -10,15 +10,21 @@ The compatibility of observables represents a cornerstone concept in quantum mec
 
 The compatibility of two observables in quantum mechanics is determined by examining whether their corresponding operators commute. For two observables represented by operators Â and B̂, we calculate their commutator:
 
-$$[\hat{A}, \hat{B}] = \hat{A}\hat{B} - \hat{B}\hat{A}$$
+$$
+[\hat{A}, \hat{B}] = \hat{A}\hat{B} - \hat{B}\hat{A}
+$$
 
 When this commutator equals zero, the observables are said to be compatible or simultaneously measurable. Conversely, when the commutator does not vanish, the observables are incompatible. The mathematical significance of this relationship emerges from the uncertainty relations developed by Heisenberg, which establish a lower bound on the product of uncertainties for incompatible observables:
 
-$$\Delta A \cdot \Delta B \geq \frac{1}{2}|⟨[\hat{A}, \hat{B}]⟩|$$
+$$
+\Delta A \cdot \Delta B \geq \frac{1}{2}|⟨[\hat{A}, \hat{B}]⟩|
+$$
 
 where ΔA and ΔB represent the standard deviations of measurements for observables A and B, respectively, and the right side involves the expectation value of their commutator. The most famous example is the position-momentum uncertainty relation, where the position operator x̂ and momentum operator p̂ yield a commutator of [x̂, p̂] = iħ, leading to the familiar form:
 
-$$\Delta x \cdot \Delta p \geq \frac{\hbar}{2}$$
+$$
+\Delta x \cdot \Delta p \geq \frac{\hbar}{2}
+$$
 
 This relation establishes that as the uncertainty in position decreases, the uncertainty in momentum must increase proportionally, and vice versa, ensuring their product never falls below ħ/2.
 
@@ -40,21 +46,31 @@ The concept of compatible and incompatible observables can be visualized through
 
 For instance, consider two compatible observables Â and B̂ with shared eigenstates |ψᵢ⟩:
 
-$$\hat{A}|ψᵢ⟩ = a_i|ψᵢ⟩$$
-$$\hat{B}|ψᵢ⟩ = b_i|ψᵢ⟩$$
+$$
+\hat{A}|ψᵢ⟩ = a_i|ψᵢ⟩
+$$
+$$
+\hat{B}|ψᵢ⟩ = b_i|ψᵢ⟩
+$$
 
 In this case, measuring one observable does not disturb the eigenstate of the other. The measurement outcomes for both observables can be predicted with certainty if the system is prepared in one of their common eigenstates.
 
 In contrast, incompatible observables like position and momentum have eigenbases that are maximally misaligned—they are related through a Fourier transform. The position eigenstates |x⟩ and momentum eigenstates |p⟩ represent complementary descriptions:
 
-$$⟨x|p⟩ = \frac{1}{\sqrt{2\pi\hbar}}e^{ipx/\hbar}$$
+$$
+⟨x|p⟩ = \frac{1}{\sqrt{2\pi\hbar}}e^{ipx/\hbar}
+$$
 
 This relationship illustrates that a state well-localized in position must be spread out in momentum space, and vice versa. The wave-particle duality in quantum mechanics can be understood as a manifestation of this complementarity between position and momentum observables.
 
 Another instructive visualization comes from the Stern-Gerlach experiment with spin-1/2 particles. Measuring spin along the z-axis produces either "spin-up" |↑⟩ or "spin-down" |↓⟩ states. If we subsequently measure the spin along the x-axis, we disturb the z-spin state because the operators σ̂z and σ̂x are incompatible. The eigenstates of x-spin, |→⟩ and |←⟩, are equal superpositions of z-spin eigenstates:
 
-$$|→⟩ = \frac{1}{\sqrt{2}}(|↑⟩ + |↓⟩)$$
-$$|←⟩ = \frac{1}{\sqrt{2}}(|↑⟩ - |↓⟩)$$
+$$
+|→⟩ = \frac{1}{\sqrt{2}}(|↑⟩ + |↓⟩)
+$$
+$$
+|←⟩ = \frac{1}{\sqrt{2}}(|↑⟩ - |↓⟩)
+$$
 
 This relationship between complementary spin measurements provides a concrete demonstration of how incompatible observables relate to each other and why measuring one necessarily disturbs the other.
 
@@ -80,7 +96,9 @@ In practice, compatible observables allow physicists to classify quantum states 
 
 The hydrogen atom provides an excellent practical example of compatible observables in quantum mechanics. The Hamiltonian for an electron in a hydrogen atom is:
 
-$$\hat{H} = -\frac{\hbar^2}{2m_e}\nabla^2 - \frac{e^2}{4\pi\epsilon_0 r}$$
+$$
+\hat{H} = -\frac{\hbar^2}{2m_e}\nabla^2 - \frac{e^2}{4\pi\epsilon_0 r}
+$$
 
 This Hamiltonian commutes with several important operators:
 
@@ -96,7 +114,9 @@ These compatible observables allow us to label the eigenstates of the hydrogen a
 
 The wave functions for these states are expressed as:
 
-$$\psi_{n\ell m}(r,\theta,\phi) = R_{n\ell}(r)Y_{\ell m}(\theta,\phi)$$
+$$
+\psi_{n\ell m}(r,\theta,\phi) = R_{n\ell}(r)Y_{\ell m}(\theta,\phi)
+$$
 
 where R_{n\ell}(r) is the radial function and Y_{\ell m}(\theta,\phi) are spherical harmonics.
 
@@ -186,16 +206,26 @@ This confirms that the squared magnitude of angular momentum and its z-component
 
 **Solution:**
 The Pauli matrices are:
-$$\sigma_x = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}, \sigma_y = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}, \sigma_z = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$$
+$$
+\sigma_x = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}, \sigma_y = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}, \sigma_z = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}
+$$
 
 Calculating the commutators:
-$$[\sigma_x, \sigma_y] = \sigma_x\sigma_y - \sigma_y\sigma_x = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}\begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix} - \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$$
+$$
+[\sigma_x, \sigma_y] = \sigma_x\sigma_y - \sigma_y\sigma_x = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}\begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix} - \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}
+$$
 
-$$= \begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix} - \begin{pmatrix} -i & 0 \\ 0 & i \end{pmatrix} = \begin{pmatrix} 2i & 0 \\ 0 & -2i \end{pmatrix} = 2i\sigma_z$$
+$$
+= \begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix} - \begin{pmatrix} -i & 0 \\ 0 & i \end{pmatrix} = \begin{pmatrix} 2i & 0 \\ 0 & -2i \end{pmatrix} = 2i\sigma_z
+$$
 
 Similarly, we can show that:
-$$[\sigma_y, \sigma_z] = 2i\sigma_x$$
-$$[\sigma_z, \sigma_x] = 2i\sigma_y$$
+$$
+[\sigma_y, \sigma_z] = 2i\sigma_x
+$$
+$$
+[\sigma_z, \sigma_x] = 2i\sigma_y
+$$
 
 Since none of these commutators vanish, no pair of spin components is compatible. This means that if we know the spin component along one axis, the spin components along the other axes are inherently uncertain.
 

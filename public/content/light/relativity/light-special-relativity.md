@@ -26,7 +26,9 @@ Consider a train moving at 100 km/h. If a passenger walks forward at 5 km/h rela
 However, if the passenger shines a flashlight forward, the light does not travel at c + 100 km/h. Instead, both the passenger and the platform observer measure exactly the same speed of light: c = 299,792,458 m/s. This constancy of light speed, verified by numerous experiments, forces us to reconsider our notions of space and time.
 
 The mathematical formulation of this postulate is simply:
-$$ c = \text{constant in all inertial reference frames} $$
+$$
+c = \text{constant in all inertial reference frames}
+$$
 
 This constancy leads directly to the phenomena of time dilation and length contraction, as the universe adjusts space and time measurements to ensure light's speed remains invariant.
 
@@ -39,7 +41,9 @@ This constancy leads directly to the phenomena of time dilation and length contr
 Special relativity introduces the concept of spacetime, a four-dimensional continuum where space and time are inherently connected. In Newtonian physics, space and time are separate entities, with time flowing uniformly for all observers. Einstein showed that this view is incorrect—space and time are aspects of a unified spacetime, and different observers experience them differently.
 
 The spacetime interval between two events is given by:
-$$ \Delta s^2 = c^2 \Delta t^2 - \Delta x^2 - \Delta y^2 - \Delta z^2 $$
+$$
+\Delta s^2 = c^2 \Delta t^2 - \Delta x^2 - \Delta y^2 - \Delta z^2
+$$
 
 This interval remains invariant across all inertial reference frames, even as the individual components (time and space) transform. The spacetime interval can be:
 - Timelike (Δs² > 0): Events that can be causally connected
@@ -58,10 +62,18 @@ This relativity of simultaneity arises directly from the constancy of light spee
 
 The mathematical relationship between events in different reference frames is given by the Lorentz transformations:
 
-$$ t' = \gamma \left( t - \frac{vx}{c^2} \right) $$
-$$ x' = \gamma (x - vt) $$
-$$ y' = y $$
-$$ z' = z $$
+$$
+t' = \gamma \left( t - \frac{vx}{c^2} \right)
+$$
+$$
+x' = \gamma (x - vt)
+$$
+$$
+y' = y
+$$
+$$
+z' = z
+$$
 
 Where $\gamma = \frac{1}{\sqrt{1-v^2/c^2}}$ is the Lorentz factor.
 
@@ -69,13 +81,17 @@ The Lorentz transformations reveal several important features of spacetime:
 
 Time Dilation:
 For an object at rest in S' (dx' = 0), the time interval measured in S is:
-$$ dt = \gamma dt' $$
+$$
+dt = \gamma dt'
+$$
 
 This means that moving clocks run slower when observed from a stationary reference frame. The factor γ approaches infinity as v approaches c, indicating that time effectively stops for objects moving at the speed of light.
 
 Length Contraction:
 For an object at rest in S' with proper length L₀, the length measured in S is:
-$$ L = \frac{L_0}{\gamma} $$
+$$
+L = \frac{L_0}{\gamma}
+$$
 
 This contraction occurs only in the direction of motion and becomes significant as speeds approach c.
 
@@ -86,10 +102,14 @@ This contraction occurs only in the direction of motion and becomes significant 
 Time dilation is a direct consequence of the constancy of light speed. To understand this phenomenon, consider a light clock: a device that measures time by bouncing a light pulse between two mirrors separated by a distance d.
 
 For an observer at rest relative to the clock, the time for one tick is:
-$$ \Delta t_0 = \frac{2d}{c} $$
+$$
+\Delta t_0 = \frac{2d}{c}
+$$
 
 For an observer moving relative to the clock at velocity v, the light pulse follows a longer path (a zigzag pattern when viewed from this frame), while still traveling at speed c. The time for one tick becomes:
-$$ \Delta t = \frac{2d/\cos\theta}{c} = \frac{\Delta t_0}{\sqrt{1-v^2/c^2}} = \gamma \Delta t_0 $$
+$$
+\Delta t = \frac{2d/\cos\theta}{c} = \frac{\Delta t_0}{\sqrt{1-v^2/c^2}} = \gamma \Delta t_0
+$$
 
 Where θ is the angle created by the light path due to the clock's motion.
 
@@ -114,7 +134,9 @@ The twin paradox illustrates time dilation through a thought experiment: one twi
 This seems paradoxical because each twin could view the other as moving, suggesting both should age less. The resolution lies in recognizing that the traveling twin experiences acceleration during the journey (to turn around), breaking the symmetry between the reference frames. The traveling twin passes through non-inertial reference frames and thus experiences proper time differently.
 
 The age difference can be calculated using:
-$$ \Delta \tau = \Delta t \sqrt{1-v^2/c^2} $$
+$$
+\Delta \tau = \Delta t \sqrt{1-v^2/c^2}
+$$
 
 Where Δτ is the proper time experienced by the traveling twin and Δt is the coordinate time measured by the Earth-bound twin.
 
@@ -128,7 +150,9 @@ Length contraction stands as one of the most notable predictions of special rela
 
 The mathematical expression of length contraction shows its direct connection to the structure of spacetime. When an object of proper length $L_0$ moves with velocity v relative to an observer, its measured length L becomes:
 
-$$ L = L_0 \sqrt{1-\frac{v^2}{c^2}} = \frac{L_0}{\gamma} $$
+$$
+L = L_0 \sqrt{1-\frac{v^2}{c^2}} = \frac{L_0}{\gamma}
+$$
 
 This contraction occurs only along the direction of relative motion. Dimensions perpendicular to the direction of motion remain unchanged. The effect becomes significant only at relativistic speeds—at 10% of light speed, the contraction is merely 0.5%, but at 99.5% of light speed, an object would appear compressed to about 10% of its proper length.
 
@@ -156,18 +180,26 @@ In materials science, relativistic length contraction contributes to the behavio
 
 The mass-energy relationship emerges from relativistic dynamics:
 
-$$ E = mc^2 $$
+$$
+E = mc^2
+$$
 
 This famous equation reveals that mass and energy are equivalent forms of the same physical entity. The total energy of a particle includes both its rest energy and kinetic energy:
 
-$$ E = \gamma m_0 c^2 $$
+$$
+E = \gamma m_0 c^2
+$$
 
 Where $m_0$ is the rest mass and $\gamma$ is the Lorentz factor.
 
 The concept of relativistic mass—that mass increases with velocity—has fallen out of favor among physicists, who prefer to maintain mass as an invariant quantity while describing the increase in momentum and energy with velocity:
 
-$$ p = \gamma m_0 v $$
-$$ E = \gamma m_0 c^2 $$
+$$
+p = \gamma m_0 v
+$$
+$$
+E = \gamma m_0 c^2
+$$
 
 These equations correctly predict the behavior of particles at all speeds, including the observation that no massive object can reach the speed of light, as doing so would require infinite energy.
 
@@ -189,23 +221,31 @@ The practical significance of $E = mc^2$ extends to everyday technologies. Nucle
 
 In special relativity, the classical conservation laws for momentum and energy remain valid but must be reformulated. The relativistic momentum of a particle is:
 
-$$ \vec{p} = \gamma m_0 \vec{v} $$
+$$
+\vec{p} = \gamma m_0 \vec{v}
+$$
 
 This definition ensures that momentum remains conserved in all inertial reference frames. As velocity approaches c, momentum approaches infinity, providing another explanation for why massive objects cannot reach light speed.
 
 The total energy of a particle includes both rest energy and kinetic energy:
 
-$$ E = \gamma m_0 c^2 = m_0 c^2 + K $$
+$$
+E = \gamma m_0 c^2 = m_0 c^2 + K
+$$
 
 Where the kinetic energy K is given by:
 
-$$ K = (\gamma - 1) m_0 c^2 $$
+$$
+K = (\gamma - 1) m_0 c^2
+$$
 
 At low velocities (v << c), this reduces to the classical formula $K = \frac{1}{2}m_0v^2$.
 
 Energy and momentum form a four-vector in spacetime, with the invariant quantity:
 
-$$ E^2 - (pc)^2 = (m_0c^2)^2 $$
+$$
+E^2 - (pc)^2 = (m_0c^2)^2
+$$
 
 This relationship holds for all particles, including those with zero rest mass like photons, for which $E = pc$.
 
@@ -225,20 +265,32 @@ In relativistic collisions, both energy and momentum must be conserved in all re
 Calculate the kinetic energy of a proton (rest mass 1.67 × 10⁻²⁷ kg) moving at 0.9c.
 
 Solution:
-$$ \gamma = \frac{1}{\sqrt{1-v^2/c^2}} = \frac{1}{\sqrt{1-0.9^2}} \approx 2.29 $$
-$$ K = (\gamma - 1) m_0 c^2 = (2.29 - 1) \times 1.67 \times 10^{-27} \times (3 \times 10^8)^2 \approx 3.9 \times 10^{-10} \text{ J} $$
-$$ K \approx 2.4 \text{ GeV} $$
+$$
+\gamma = \frac{1}{\sqrt{1-v^2/c^2}} = \frac{1}{\sqrt{1-0.9^2}} \approx 2.29
+$$
+$$
+K = (\gamma - 1) m_0 c^2 = (2.29 - 1) \times 1.67 \times 10^{-27} \times (3 \times 10^8)^2 \approx 3.9 \times 10^{-10} \text{ J}
+$$
+$$
+K \approx 2.4 \text{ GeV}
+$$
 
 #### Example 2: Mass-Energy Conversion in Nuclear Fusion
 In nuclear fusion, four hydrogen nuclei (protons) combine to form one helium nucleus. The mass difference is 0.0304 u (atomic mass units). Calculate the energy released per fusion reaction.
 
 Solution:
 Convert mass to kg:
-$$ \Delta m = 0.0304\text{ u} \times 1.66054 \times 10^{-27}\text{ kg/u} = 5.048 \times 10^{-29}\text{ kg} $$
+$$
+\Delta m = 0.0304\text{ u} \times 1.66054 \times 10^{-27}\text{ kg/u} = 5.048 \times 10^{-29}\text{ kg}
+$$
 
 Calculate energy:
-$$ E = \Delta m c^2 = 5.048 \times 10^{-29} \times (3 \times 10^8)^2 = 4.54 \times 10^{-12} \text{ J} $$
-$$ E \approx 28.3 \text{ MeV} $$
+$$
+E = \Delta m c^2 = 5.048 \times 10^{-29} \times (3 \times 10^8)^2 = 4.54 \times 10^{-12} \text{ J}
+$$
+$$
+E \approx 28.3 \text{ MeV}
+$$
 
 This energy release powers stars like our Sun and forms the basis for fusion energy research.
 

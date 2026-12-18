@@ -152,18 +152,34 @@ $$
 
 **Solution**:
 Using change in kinetic energy:
-$$\Delta KE = \frac{1}{2}m(v_f^2 - v_i^2)$$
-$$200,000 = \frac{1}{2}m(25^2 - 15^2)$$
-$$200,000 = \frac{1}{2}m(625 - 225)$$
-$$200,000 = 200m$$
-$$m = 1,000 \text{ kg}$$
+$$
+\Delta KE = \frac{1}{2}m(v_f^2 - v_i^2)
+$$
+$$
+200,000 = \frac{1}{2}m(25^2 - 15^2)
+$$
+$$
+200,000 = \frac{1}{2}m(625 - 225)
+$$
+$$
+200,000 = 200m
+$$
+$$
+m = 1,000 \text{ kg}
+$$
 
 **Problem 1.3**: A bullet of mass 10 g has a kinetic energy of 2000 J. Calculate its velocity.
 
 **Solution**:
-$$KE = \frac{1}{2}mv^2$$
-$$2000 = \frac{1}{2}(0.01)v^2$$
-$$v = \sqrt{\frac{4000}{0.01}} = 632.46 \text{ m/s}$$
+$$
+KE = \frac{1}{2}mv^2
+$$
+$$
+2000 = \frac{1}{2}(0.01)v^2
+$$
+$$
+v = \sqrt{\frac{4000}{0.01}} = 632.46 \text{ m/s}
+$$
 
 ### Problem 2: Gravitational Potential Energy
 
@@ -177,16 +193,26 @@ $$
 **Problem 2.2**: A water reservoir contains 1 million kg of water at a height of 50 meters. Calculate its potential energy and the theoretical maximum electrical energy it could generate.
 
 **Solution**:
-$$PE = mgh = 1,000,000 \times 9.81 \times 50 = 490,500,000 \text{ J}$$
+$$
+PE = mgh = 1,000,000 \times 9.81 \times 50 = 490,500,000 \text{ J}
+$$
 Assuming 100% efficiency (theoretical):
-$$E_{electrical} = 490.5 \text{ MJ} = 136.25 \text{ kWh}$$
+$$
+E_{electrical} = 490.5 \text{ MJ} = 136.25 \text{ kWh}
+$$
 
 **Problem 2.3**: At what height would a 2 kg book need to be placed to have the same gravitational potential energy as a 5 kg ball at 3 meters height?
 
 **Solution**:
-$$m_1gh_1 = m_2gh_2$$
-$$5 \times 9.81 \times 3 = 2 \times 9.81 \times h$$
-$$h = \frac{5 \times 3}{2} = 7.5 \text{ meters}$$
+$$
+m_1gh_1 = m_2gh_2
+$$
+$$
+5 \times 9.81 \times 3 = 2 \times 9.81 \times h
+$$
+$$
+h = \frac{5 \times 3}{2} = 7.5 \text{ meters}
+$$
 
 ### Problem 3: Elastic Potential Energy
 
@@ -201,16 +227,26 @@ $$
 
 **Solution**:
 Effective spring constant for series springs:
-$$k_{eff} = \frac{k}{2} = 150 \text{ N/m}$$
+$$
+k_{eff} = \frac{k}{2} = 150 \text{ N/m}
+$$
 Elastic potential energy:
-$$PE = \frac{1}{2}k_{eff}x^2 = \frac{1}{2}(150)(0.15)^2 = 1.69 \text{ J}$$
+$$
+PE = \frac{1}{2}k_{eff}x^2 = \frac{1}{2}(150)(0.15)^2 = 1.69 \text{ J}
+$$
 
 **Problem 3.3**: A spring requires 50 J of energy to stretch it by 0.25 meters. What is its spring constant?
 
 **Solution**:
-$$PE = \frac{1}{2}kx^2$$
-$$50 = \frac{1}{2}k(0.25)^2$$
-$$k = \frac{100}{0.0625} = 1600 \text{ N/m}$$
+$$
+PE = \frac{1}{2}kx^2
+$$
+$$
+50 = \frac{1}{2}k(0.25)^2
+$$
+$$
+k = \frac{100}{0.0625} = 1600 \text{ N/m}
+$$
 
 ### Problem 4: Conservation of Energy
 
@@ -221,83 +257,145 @@ $$k = \frac{100}{0.0625} = 1600 \text{ N/m}$$
 
 **Solution**:
 Using conservation of energy:
-$$PE_{\text{initial}} = KE_{\text{final}}$$
-$$mgh = \frac{1}{2}mv^2$$
-$$v = \sqrt{2gh} = \sqrt{2 \times 9.81 \times 10} \approx 14 \text{ m/s}$$
+$$
+PE_{\text{initial}} = KE_{\text{final}}
+$$
+$$
+mgh = \frac{1}{2}mv^2
+$$
+$$
+v = \sqrt{2gh} = \sqrt{2 \times 9.81 \times 10} \approx 14 \text{ m/s}
+$$
 
 **Problem 4.2**: A pendulum bob of mass 0.5 kg swings from a height of 0.2 meters. Calculate its velocity at the lowest point.
 
 **Solution**:
 Using conservation of energy:
-$$PE_{initial} = KE_{final}$$
-$$mgh = \frac{1}{2}mv^2$$
-$$v = \sqrt{2gh} = \sqrt{2 \times 9.81 \times 0.2} = 1.98 \text{ m/s}$$
+$$
+PE_{initial} = KE_{final}
+$$
+$$
+mgh = \frac{1}{2}mv^2
+$$
+$$
+v = \sqrt{2gh} = \sqrt{2 \times 9.81 \times 0.2} = 1.98 \text{ m/s}
+$$
 
 **Problem 4.3**: A roller coaster car of mass 1000 kg starts from rest at a height of 50 meters. If it loses 20% of its energy to friction, what is its speed at a height of 20 meters?
 
 **Solution**:
 Initial energy:
-$$E_i = mgh_i = 1000 \times 9.81 \times 50 = 490,500 \text{ J}$$
+$$
+E_i = mgh_i = 1000 \times 9.81 \times 50 = 490,500 \text{ J}
+$$
 Energy after 20% loss:
-$$E_f = 0.8 \times 490,500 = 392,400 \text{ J}$$
+$$
+E_f = 0.8 \times 490,500 = 392,400 \text{ J}
+$$
 At height 20 m:
-$$392,400 = \frac{1}{2}mv^2 + mgh_f$$
-$$392,400 = 500v^2 + 196,200$$
-$$v = \sqrt{\frac{196,200}{500}} = 19.8 \text{ m/s}$$
+$$
+392,400 = \frac{1}{2}mv^2 + mgh_f
+$$
+$$
+392,400 = 500v^2 + 196,200
+$$
+$$
+v = \sqrt{\frac{196,200}{500}} = 19.8 \text{ m/s}
+$$
 
 ### Problem 5: Mechanical Energy
 
 **Problem 5.1**: A 3 kg object is moving at 8 m/s at a height of 4 meters. What is its total mechanical energy? (Assume $g = 9.81 \text{ m/s}^2$)
 
 **Solution**:
-$$E_{\text{mech}} = KE + PE = \frac{1}{2}mv^2 + mgh$$
-$$E_{\text{mech}} = \frac{1}{2}(3)(8)^2 + 3(9.81)(4)$$
-$$E_{\text{mech}} = 96 + 117.72 = 213.72 \text{ J}$$
+$$
+E_{\text{mech}} = KE + PE = \frac{1}{2}mv^2 + mgh
+$$
+$$
+E_{\text{mech}} = \frac{1}{2}(3)(8)^2 + 3(9.81)(4)
+$$
+$$
+E_{\text{mech}} = 96 + 117.72 = 213.72 \text{ J}
+$$
 
 **Problem 5.2**: A 0.2 kg ball is thrown horizontally at 15 m/s from a height of 25 meters. Calculate its total mechanical energy and the time it takes to reach the ground.
 
 **Solution**:
 Initial mechanical energy:
-$$E = \frac{1}{2}mv^2 + mgh = \frac{1}{2}(0.2)(15)^2 + 0.2(9.81)(25)$$
-$$E = 22.5 + 49.05 = 71.55 \text{ J}$$
+$$
+E = \frac{1}{2}mv^2 + mgh = \frac{1}{2}(0.2)(15)^2 + 0.2(9.81)(25)
+$$
+$$
+E = 22.5 + 49.05 = 71.55 \text{ J}
+$$
 Time to ground (using kinematics):
-$$y = \frac{1}{2}gt^2$$
-$$25 = \frac{1}{2}(9.81)t^2$$
-$$t = \sqrt{\frac{50}{9.81}} = 2.26 \text{ seconds}$$
+$$
+y = \frac{1}{2}gt^2
+$$
+$$
+25 = \frac{1}{2}(9.81)t^2
+$$
+$$
+t = \sqrt{\frac{50}{9.81}} = 2.26 \text{ seconds}
+$$
 
 **Problem 5.3**: A spring-mass system consists of a 0.5 kg mass on a spring with k = 200 N/m. If the mass is oscillating with amplitude 0.1 m, find the total mechanical energy at any point.
 
 **Solution**:
 Maximum potential energy (at maximum displacement):
-$$PE_{max} = \frac{1}{2}kA^2 = \frac{1}{2}(200)(0.1)^2 = 1 \text{ J}$$
+$$
+PE_{max} = \frac{1}{2}kA^2 = \frac{1}{2}(200)(0.1)^2 = 1 \text{ J}
+$$
 Total mechanical energy (conserved):
-$$E_{total} = 1 \text{ J}$$
+$$
+E_{total} = 1 \text{ J}
+$$
 
 ### Problem 6: Energy Transformation
 
 **Problem 6.1**: A 1 kg object is thrown vertically upward with an initial velocity of 20 m/s. What is its maximum height? (Assume $g = 9.81 \text{ m/s}^2$)
 
 **Solution**:
-$$KE_{\text{initial}} = PE_{\text{final}}$$
-$$\frac{1}{2}mv^2 = mgh$$
-$$h = \frac{v^2}{2g} = \frac{400}{19.62} = 20.4 \text{ m}$$
+$$
+KE_{\text{initial}} = PE_{\text{final}}
+$$
+$$
+\frac{1}{2}mv^2 = mgh
+$$
+$$
+h = \frac{v^2}{2g} = \frac{400}{19.62} = 20.4 \text{ m}
+$$
 
 **Problem 6.2**: A 50 g arrow is shot from a bow that has an elastic potential energy of 100 J. If 80% of the energy is transferred to the arrow, what is its velocity?
 
 **Solution**:
 Energy transferred to arrow:
-$$KE = 0.8 \times 100 = 80 \text{ J}$$
-$$80 = \frac{1}{2}(0.05)v^2$$
-$$v = \sqrt{\frac{160}{0.05}} = 56.57 \text{ m/s}$$
+$$
+KE = 0.8 \times 100 = 80 \text{ J}
+$$
+$$
+80 = \frac{1}{2}(0.05)v^2
+$$
+$$
+v = \sqrt{\frac{160}{0.05}} = 56.57 \text{ m/s}
+$$
 
 **Problem 6.3**: A 2 kg block slides down a frictionless inclined plane of height 3 m. At what point along the incline will its speed be 5 m/s?
 
 **Solution**:
 Using conservation of energy:
-$$mgh_1 = mgh_2 + \frac{1}{2}mv^2$$
-$$2(9.81)(3) = 2(9.81)h_2 + \frac{1}{2}(2)(5)^2$$
-$$58.86 = 19.62h_2 + 25$$
-$$h_2 = 1.73 \text{ meters}$$
+$$
+mgh_1 = mgh_2 + \frac{1}{2}mv^2
+$$
+$$
+2(9.81)(3) = 2(9.81)h_2 + \frac{1}{2}(2)(5)^2
+$$
+$$
+58.86 = 19.62h_2 + 25
+$$
+$$
+h_2 = 1.73 \text{ meters}
+$$
 
 ### Problem 7: Elastic Potential Energy to Kinetic Energy
 
@@ -307,58 +405,102 @@ $$h_2 = 1.73 \text{ meters}$$
 **Problem 7.1**: A spring with a spring constant of 500 N/m is compressed by 0.1 meters and then released. What is the maximum velocity of a 2 kg object attached to the spring?
 
 **Solution**:
-$$PE_{\text{elastic}} = KE$$
-$$\frac{1}{2}kx^2 = \frac{1}{2}mv^2$$
-$$v = \sqrt{\frac{kx^2}{m}} = \sqrt{\frac{500(0.1)^2}{2}} = 1.58 \text{ m/s}$$
+$$
+PE_{\text{elastic}} = KE
+$$
+$$
+\frac{1}{2}kx^2 = \frac{1}{2}mv^2
+$$
+$$
+v = \sqrt{\frac{kx^2}{m}} = \sqrt{\frac{500(0.1)^2}{2}} = 1.58 \text{ m/s}
+$$
 
 **Problem 7.2**: Two springs with spring constants k₁ = 300 N/m and k₂ = 400 N/m are connected in parallel and compressed 0.2 m. What velocity will they give to a 1 kg mass?
 
 **Solution**:
 Combined spring constant:
-$$k_{total} = k_1 + k_2 = 700 \text{ N/m}$$
+$$
+k_{total} = k_1 + k_2 = 700 \text{ N/m}
+$$
 Using energy conservation:
-$$\frac{1}{2}k_{total}x^2 = \frac{1}{2}mv^2$$
-$$v = \sqrt{\frac{700(0.2)^2}{1}} = 5.29 \text{ m/s}$$
+$$
+\frac{1}{2}k_{total}x^2 = \frac{1}{2}mv^2
+$$
+$$
+v = \sqrt{\frac{700(0.2)^2}{1}} = 5.29 \text{ m/s}
+$$
 
 **Problem 7.3**: A 0.5 kg mass attached to a spring oscillates with amplitude 0.15 m. If its maximum speed is 2 m/s, what is the spring constant?
 
 **Solution**:
 Maximum KE equals maximum PE:
-$$\frac{1}{2}mv_{max}^2 = \frac{1}{2}kA^2$$
-$$\frac{1}{2}(0.5)(2)^2 = \frac{1}{2}k(0.15)^2$$
-$$k = \frac{1 \times 4}{0.0225} = 177.78 \text{ N/m}$$
+$$
+\frac{1}{2}mv_{max}^2 = \frac{1}{2}kA^2
+$$
+$$
+\frac{1}{2}(0.5)(2)^2 = \frac{1}{2}k(0.15)^2
+$$
+$$
+k = \frac{1 \times 4}{0.0225} = 177.78 \text{ N/m}
+$$
 
 ### Problem 8: Energy Lost to Friction
 
 **Problem 8.1**: A 5 kg object slides down a ramp from a height of 3 meters. If the object reaches the bottom with a velocity of 4 m/s, how much energy was lost to friction? (Assume $g = 9.81 \text{ m/s}^2$)
 
 **Solution**:
-$$E_{\text{initial}} = mgh = 5 \times 9.81 \times 3 = 147.15 \text{ J}$$
-$$E_{\text{final}} = \frac{1}{2}mv^2 = \frac{1}{2} \times 5 \times 4^2 = 40 \text{ J}$$
-$$E_{\text{lost}} = 147.15 - 40 = 107.15 \text{ J}$$
+$$
+E_{\text{initial}} = mgh = 5 \times 9.81 \times 3 = 147.15 \text{ J}
+$$
+$$
+E_{\text{final}} = \frac{1}{2}mv^2 = \frac{1}{2} \times 5 \times 4^2 = 40 \text{ J}
+$$
+$$
+E_{\text{lost}} = 147.15 - 40 = 107.15 \text{ J}
+$$
 
 **Problem 8.2**: A 1000 kg car moving at 20 m/s applies its brakes and comes to a stop over a distance of 40 meters. Calculate the average friction force and the energy lost to heat.
 
 **Solution**:
 Initial kinetic energy:
-$$KE_i = \frac{1}{2}mv^2 = \frac{1}{2}(1000)(20)^2 = 200,000 \text{ J}$$
+$$
+KE_i = \frac{1}{2}mv^2 = \frac{1}{2}(1000)(20)^2 = 200,000 \text{ J}
+$$
 Average friction force:
-$$W = Fd = 200,000 \text{ J}$$
-$$F = \frac{200,000}{40} = 5000 \text{ N}$$
+$$
+W = Fd = 200,000 \text{ J}
+$$
+$$
+F = \frac{200,000}{40} = 5000 \text{ N}
+$$
 Energy lost to heat = 200,000 J
 
 **Problem 8.3**: A 2 kg block starts from rest at the top of a 30° incline that is 4 meters long. If it reaches the bottom with a speed of 5 m/s, what is the coefficient of kinetic friction?
 
 **Solution**:
 Initial potential energy:
-$$h = 4\sin(30°) = 2 \text{ m}$$
-$$PE_i = mgh = 2(9.81)(2) = 39.24 \text{ J}$$
+$$
+h = 4\sin(30°) = 2 \text{ m}
+$$
+$$
+PE_i = mgh = 2(9.81)(2) = 39.24 \text{ J}
+$$
 Final kinetic energy:
-$$KE_f = \frac{1}{2}mv^2 = \frac{1}{2}(2)(5)^2 = 25 \text{ J}$$
+$$
+KE_f = \frac{1}{2}mv^2 = \frac{1}{2}(2)(5)^2 = 25 \text{ J}
+$$
 Energy lost to friction:
-$$E_{lost} = 39.24 - 25 = 14.24 \text{ J}$$
+$$
+E_{lost} = 39.24 - 25 = 14.24 \text{ J}
+$$
 Normal force:
-$$N = mg\cos(30°) = 2(9.81)(0.866) = 17 \text{ N}$$
+$$
+N = mg\cos(30°) = 2(9.81)(0.866) = 17 \text{ N}
+$$
 Using work-energy:
-$$\mu Nd = 14.24$$
-$$\mu = \frac{14.24}{17(4)} = 0.21$$
+$$
+\mu Nd = 14.24
+$$
+$$
+\mu = \frac{14.24}{17(4)} = 0.21
+$$

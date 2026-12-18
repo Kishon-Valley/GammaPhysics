@@ -119,10 +119,14 @@ b) The time taken for light to travel through a 1 mm thick diamond
 
 **Solution:**
 1. Speed of light in medium:
-   $$ v = \frac{c}{n} = \frac{3 \times 10^8\text{ m/s}}{2.417} = 1.24 \times 10^8\text{ m/s} $$
+   $$
+   v = \frac{c}{n} = \frac{3 \times 10^8\text{ m/s}}{2.417} = 1.24 \times 10^8\text{ m/s}
+   $$
 
 2. Time taken:
-   $$ t = \frac{d}{v} = \frac{1 \times 10^{-3}\text{ m}}{1.24 \times 10^8\text{ m/s}} = 8.06 \times 10^{-12}\text{ s} = 8.06\text{ ps} $$
+   $$
+   t = \frac{d}{v} = \frac{1 \times 10^{-3}\text{ m}}{1.24 \times 10^8\text{ m/s}} = 8.06 \times 10^{-12}\text{ s} = 8.06\text{ ps}
+   $$
 
 #### Problem 2: Critical Angle and Total Internal Reflection
 ![Total Internal Reflection](/content/images/optical-properties/total-internal-reflection.svg)
@@ -134,13 +138,19 @@ c) The maximum acceptance angle in air
 
 **Solution:**
 1. Critical angle:
-   $$ \theta_c = \sin^{-1}\left(\frac{n_2}{n_1}\right) = \sin^{-1}\left(\frac{1.32}{1.48}\right) = 63.2° $$
+   $$
+   \theta_c = \sin^{-1}\left(\frac{n_2}{n_1}\right) = \sin^{-1}\left(\frac{1.32}{1.48}\right) = 63.2°
+   $$
 
 2. Numerical aperture:
-   $$ NA = \sqrt{n_1^2 - n_2^2} = \sqrt{1.48^2 - 1.32^2} = 0.68 $$
+   $$
+   NA = \sqrt{n_1^2 - n_2^2} = \sqrt{1.48^2 - 1.32^2} = 0.68
+   $$
 
 3. Maximum acceptance angle:
-   $$ \theta_{max} = \sin^{-1}(NA) = \sin^{-1}(0.68) = 42.8° $$
+   $$
+   \theta_{max} = \sin^{-1}(NA) = \sin^{-1}(0.68) = 42.8°
+   $$
 
 #### Problem 3: Brewster's Angle
 ![Brewster's Angle](/content/images/optical-properties/brewsters-angle.svg)
@@ -151,11 +161,17 @@ b) The angle of refraction at Brewster's angle
 
 **Solution:**
 1. Brewster's angle:
-   $$ \theta_B = \tan^{-1}(n) = \tan^{-1}(1.52) = 56.7° $$
+   $$
+   \theta_B = \tan^{-1}(n) = \tan^{-1}(1.52) = 56.7°
+   $$
 
 2. Angle of refraction (using Snell's law):
-   $$ n_1\sin\theta_1 = n_2\sin\theta_2 $$
-   $$ \sin\theta_2 = \frac{\sin(56.7°)}{1.52} = 33.3° $$
+   $$
+   n_1\sin\theta_1 = n_2\sin\theta_2
+   $$
+   $$
+   \sin\theta_2 = \frac{\sin(56.7°)}{1.52} = 33.3°
+   $$
    Note: At Brewster's angle, reflected and refracted rays are perpendicular ($\theta_1 + \theta_2 = 90°$)
 
 #### Problem 4: Dispersion in Optical Materials
@@ -167,12 +183,18 @@ b) The angular dispersion for a prism angle of 60°
 
 **Solution:**
 1. Abbe number:
-   $$ V_d = \frac{n_d - 1}{n_v - n_r} $$
+   $$
+   V_d = \frac{n_d - 1}{n_v - n_r}
+   $$
    Using $n_d = 1.523$ (for $\lambda = 587.6\text{ nm}$):
-   $$ V_d = \frac{1.523 - 1}{1.532 - 1.514} = 29.1 $$
+   $$
+   V_d = \frac{1.523 - 1}{1.532 - 1.514} = 29.1
+   $$
 
 2. Angular dispersion:
-   $$ \Delta\theta = (n_v - n_r)\tan A = (1.532 - 1.514)\tan(60°) = 0.031\text{ rad} = 1.78° $$
+   $$
+   \Delta\theta = (n_v - n_r)\tan A = (1.532 - 1.514)\tan(60°) = 0.031\text{ rad} = 1.78°
+   $$
 
 #### Problem 5: Absorption and Transmission
 ![Beer-Lambert Law](/content/images/optical-properties/absorption.svg)
@@ -183,12 +205,18 @@ b) The thickness needed for 50% intensity reduction
 
 **Solution:**
 1. Intensity transmission (Beer-Lambert law):
-   $$ I = I_0e^{-\alpha x} = I_0e^{-0.5\text{ cm}^{-1} \times 0.2\text{ cm}} = 0.905I_0 $$
+   $$
+   I = I_0e^{-\alpha x} = I_0e^{-0.5\text{ cm}^{-1} \times 0.2\text{ cm}} = 0.905I_0
+   $$
    Therefore, 90.5% of light is transmitted
 
 2. Thickness for 50% reduction:
-   $$ 0.5 = e^{-0.5x} $$
-   $$ x = -\frac{\ln(0.5)}{0.5} = 1.386\text{ cm} = 13.86\text{ mm} $$
+   $$
+   0.5 = e^{-0.5x}
+   $$
+   $$
+   x = -\frac{\ln(0.5)}{0.5} = 1.386\text{ cm} = 13.86\text{ mm}
+   $$
 
 ---
 

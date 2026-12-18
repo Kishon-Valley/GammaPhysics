@@ -89,9 +89,13 @@ Velocity isn’t just about speed; it’s speed with a direction. If you’re ru
 
 **Average Velocity**  
 This is the total displacement divided by the total time:  
-$$\bar{v}=\frac{\Delta x}{\Delta t}$$  
+$$
+\bar{v}=\frac{\Delta x}{\Delta t}
+$$
 For example, if a car travels **100 meters in 10 seconds**, the average velocity is:  
-$$\bar{v}=\frac{100 \text{ m}}{10 \text{ s}} = 10 \text{ m/s}$$  
+$$
+\bar{v}=\frac{100 \text{ m}}{10 \text{ s}} = 10 \text{ m/s}
+$$
 
 **Instantaneous Velocity**  
 The velocity at a specific moment in time, like what you see on a car’s speedometer. It tells you exactly how fast the object is moving **right now**, not over a period of time.

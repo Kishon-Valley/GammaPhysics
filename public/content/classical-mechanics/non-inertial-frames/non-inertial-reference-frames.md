@@ -10,7 +10,9 @@ Fictitious forces are not real interactions but artifacts of observing motion fr
 
 If a frame accelerates linearly with acceleration **A**, objects in that frame experience a backward-directed fictitious force:
 
-$$ \mathbf{F} = -m\mathbf{A} $$
+$$
+\mathbf{F} = -m\mathbf{A}
+$$
 
 For instance, when an elevator accelerates upward, occupants feel heavier because the floor exerts a normal force greater than *mg*. Conversely, if the elevator accelerates downward, occupants feel lighter.
 
@@ -18,7 +20,9 @@ For instance, when an elevator accelerates upward, occupants feel heavier becaus
 
 In a rotating frame (e.g., a merry-go-round), objects appear to experience an outward radial force called the **centrifugal force**:
 
-$$ \mathbf{F} = -m\boldsymbol{\omega} \times (\boldsymbol{\omega} \times \mathbf{r'}) $$
+$$
+\mathbf{F} = -m\boldsymbol{\omega} \times (\boldsymbol{\omega} \times \mathbf{r'})
+$$
 
 Where:
 - 𝛚 is the angular velocity
@@ -30,7 +34,9 @@ This force explains why water in a spinning bucket climbs the walls or why drive
 
 The **Coriolis force** acts on objects moving *within* a rotating frame:
 
-$$ \mathbf{F} = -2m\boldsymbol{\omega} \times \mathbf{v'} $$
+$$
+\mathbf{F} = -2m\boldsymbol{\omega} \times \mathbf{v'}
+$$
 
 Where:
 - **v'** is the velocity in the rotating frame
@@ -41,7 +47,9 @@ This force causes hurricanes to rotate counterclockwise in the Northern Hemisphe
 
 When a rotating frame's angular velocity changes, the **Euler force** appears:
 
-$$ \mathbf{F} = -m(\frac{d\boldsymbol{\omega}}{dt} \times \mathbf{r'}) $$
+$$
+\mathbf{F} = -m(\frac{d\boldsymbol{\omega}}{dt} \times \mathbf{r'})
+$$
 
 ## Mathematical Framework: The Dance of Reference Frames
 
@@ -67,7 +75,9 @@ Consider two reference frames:
 
 The fundamental position transformation equation is:
 
-$$ \mathbf{r} = \mathbf{R} + \mathbf{r'} $$
+$$
+\mathbf{r} = \mathbf{R} + \mathbf{r'}
+$$
 
 Where:
 - **r** is the position vector in the inertial frame *S*
@@ -83,7 +93,9 @@ Where:
 
 The velocity transformation includes three terms:
 
-$$ \mathbf{v} = \mathbf{V} + \mathbf{v'} + \boldsymbol{\omega} \times \mathbf{r'} $$
+$$
+\mathbf{v} = \mathbf{V} + \mathbf{v'} + \boldsymbol{\omega} \times \mathbf{r'}
+$$
 
 Where:
 - **V** is the velocity of *S'*'s origin
@@ -105,7 +117,9 @@ Where:
 
 The acceleration transformation is more complex, containing five terms:
 
-$$ \mathbf{a} = \mathbf{A} + \mathbf{a'} + 2\boldsymbol{\omega} \times \mathbf{v'} + \boldsymbol{\omega} \times (\boldsymbol{\omega} \times \mathbf{r'}) + \frac{d\boldsymbol{\omega}}{dt} \times \mathbf{r'} $$
+$$
+\mathbf{a} = \mathbf{A} + \mathbf{a'} + 2\boldsymbol{\omega} \times \mathbf{v'} + \boldsymbol{\omega} \times (\boldsymbol{\omega} \times \mathbf{r'}) + \frac{d\boldsymbol{\omega}}{dt} \times \mathbf{r'}
+$$
 
 Each term has a specific physical meaning:
 1. **A**: Linear acceleration of the non-inertial frame
@@ -127,11 +141,15 @@ We can calculate each acceleration component:
 
 In the non-inertial frame, Newton's Second Law becomes:
 
-$$ \mathbf{F}_{real} + \mathbf{F}_{fictitious} = m\mathbf{a'} $$
+$$
+\mathbf{F}_{real} + \mathbf{F}_{fictitious} = m\mathbf{a'}
+$$
 
 The fictitious forces exactly balance the apparent paradoxes in the non-inertial frame:
 
-$$ \mathbf{F}_{fictitious} = -m\mathbf{A} - 2m\boldsymbol{\omega} \times \mathbf{v'} - m\boldsymbol{\omega} \times (\boldsymbol{\omega} \times \mathbf{r'}) - m(\frac{d\boldsymbol{\omega}}{dt} \times \mathbf{r'}) $$
+$$
+\mathbf{F}_{fictitious} = -m\mathbf{A} - 2m\boldsymbol{\omega} \times \mathbf{v'} - m\boldsymbol{\omega} \times (\boldsymbol{\omega} \times \mathbf{r'}) - m(\frac{d\boldsymbol{\omega}}{dt} \times \mathbf{r'})
+$$
 
 Each term corresponds to a specific fictitious force:
 1. -m**A**: Force due to linear acceleration
@@ -145,7 +163,9 @@ When stirring tea, the liquid surface becomes parabolic because:
 - Gravity pulls liquid downward
 - Surface shape balances these forces according to:
 
-$$ h(r) = \frac{\omega^2r^2}{2g} $$
+$$
+h(r) = \frac{\omega^2r^2}{2g}
+$$
 
 Where h(r) is the height of the liquid surface at radius r from the rotation axis.
 
@@ -227,7 +247,9 @@ b) What is their velocity vector in the inertial frame?
 **Solution:**
 
 First, let's analyze the position:
-$$ \mathbf{r'} = (0.5 \text{ m/s})(3 \text{ s})\hat{r} = 1.5\text{ m}\hat{r} $$
+$$
+\mathbf{r'} = (0.5 \text{ m/s})(3 \text{ s})\hat{r} = 1.5\text{ m}\hat{r}
+$$
 
 For velocity, we combine three terms:
 1. Frame velocity (**V** = 0)
@@ -235,7 +257,9 @@ For velocity, we combine three terms:
 3. Rotational velocity (**ω** × **r'** = 3 m/s $\hat{\theta}$)
 
 Total velocity magnitude:
-$$ |\mathbf{v}| = \sqrt{(0.5\text{ m/s})^2 + (3\text{ m/s})^2} = 3.04\text{ m/s} $$
+$$
+|\mathbf{v}| = \sqrt{(0.5\text{ m/s})^2 + (3\text{ m/s})^2} = 3.04\text{ m/s}
+$$
 
 Direction: θ = tan⁻¹(3/0.5) = 80.5° from radial direction
 
@@ -247,15 +271,25 @@ On a rotating platform (ω = 4 rad/s), a particle moves with constant radial vel
 **Solution:**
 
 1. Coriolis Acceleration:
-$$ \mathbf{a}_{cor} = 2\boldsymbol{\omega} \times \mathbf{v'} $$
-$$ |\mathbf{a}_{cor}| = 2(4\text{ rad/s})(1\text{ m/s}) = 8\text{ m/s}^2 $$
+$$
+\mathbf{a}_{cor} = 2\boldsymbol{\omega} \times \mathbf{v'}
+$$
+$$
+|\mathbf{a}_{cor}| = 2(4\text{ rad/s})(1\text{ m/s}) = 8\text{ m/s}^2
+$$
 
 2. Centripetal Acceleration:
-$$ \mathbf{a}_{cent} = -\omega^2\mathbf{r'} $$
-$$ |\mathbf{a}_{cent}| = (4\text{ rad/s})^2(0.5\text{ m}) = 8\text{ m/s}^2 $$
+$$
+\mathbf{a}_{cent} = -\omega^2\mathbf{r'}
+$$
+$$
+|\mathbf{a}_{cent}| = (4\text{ rad/s})^2(0.5\text{ m}) = 8\text{ m/s}^2
+$$
 
 3. Total Acceleration:
-$$ |\mathbf{a}_{total}| = \sqrt{8^2 + 8^2} = 11.3\text{ m/s}^2 $$
+$$
+|\mathbf{a}_{total}| = \sqrt{8^2 + 8^2} = 11.3\text{ m/s}^2
+$$
 
 ### Problem 3: Force Analysis in Rotating Frame
 
@@ -266,13 +300,19 @@ A mass m = 0.2 kg moves in a circle of radius 0.3 m on a horizontal turntable ro
 
 In the rotating frame:
 1. Centrifugal Force:
-$$ |\mathbf{F}_{cf}| = m\omega^2r = (0.2\text{ kg})(5\text{ rad/s})^2(0.3\text{ m}) = 1.5\text{ N} $$
+$$
+|\mathbf{F}_{cf}| = m\omega^2r = (0.2\text{ kg})(5\text{ rad/s})^2(0.3\text{ m}) = 1.5\text{ N}
+$$
 
 2. Required Tension:
-$$ T = 1.5\text{ N} \text{ (inward)} $$
+$$
+T = 1.5\text{ N} \text{ (inward)}
+$$
 
 In the inertial frame:
-$$ F_{cent} = m\omega^2r = 1.5\text{ N} \text{ (centripetal)} $$
+$$
+F_{cent} = m\omega^2r = 1.5\text{ N} \text{ (centripetal)}
+$$
 
 ### Problem 4: Rotating Fluid Surface
 
@@ -283,13 +323,19 @@ Water in a rotating cylinder (ω = 3 rad/s) forms a parabolic surface. Find the 
 **Solution:**
 
 Surface height equation:
-$$ h(r) = \frac{\omega^2r^2}{2g} $$
+$$
+h(r) = \frac{\omega^2r^2}{2g}
+$$
 
 Substituting values:
-$$ h(r) = \frac{(3\text{ rad/s})^2r^2}{2(9.81\text{ m/s}^2)} = 0.459r^2 $$
+$$
+h(r) = \frac{(3\text{ rad/s})^2r^2}{2(9.81\text{ m/s}^2)} = 0.459r^2
+$$
 
 At r = 0.1 m:
-$$ h(0.1) = 0.459(0.1\text{ m})^2 = 0.00459\text{ m} = 4.59\text{ mm} $$
+$$
+h(0.1) = 0.459(0.1\text{ m})^2 = 0.00459\text{ m} = 4.59\text{ mm}
+$$
 
 These problems demonstrate:
 - Vector analysis in rotating frames

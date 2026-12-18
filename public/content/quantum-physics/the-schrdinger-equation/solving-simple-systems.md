@@ -10,11 +10,15 @@ Solving the Schrödinger equation for various physical systems is fundamental to
 
 The free particle represents the simplest quantum system, where a particle moves in space with no forces acting on it. The potential energy is constant everywhere:
 
-$$V(x) = 0 \quad \text{for all } x$$
+$$
+V(x) = 0 \quad \text{for all } x
+$$
 
 The time-independent Schrödinger equation reduces to:
 
-$$-\frac{\hbar^2}{2m}\frac{d^2\psi(x)}{dx^2} = E\psi(x)$$
+$$
+-\frac{\hbar^2}{2m}\frac{d^2\psi(x)}{dx^2} = E\psi(x)
+$$
 
 This is a second-order differential equation with constant coefficients.
 
@@ -22,11 +26,15 @@ This is a second-order differential equation with constant coefficients.
 
 The general solution is:
 
-$$\psi(x) = Ae^{ikx} + Be^{-ikx}$$
+$$
+\psi(x) = Ae^{ikx} + Be^{-ikx}
+$$
 
 Where $k = \sqrt{2mE}/\hbar$ is the wave number. This can also be written as:
 
-$$\psi(x) = C\cos(kx) + D\sin(kx)$$
+$$
+\psi(x) = C\cos(kx) + D\sin(kx)
+$$
 
 Key features of the free particle solution:
 
@@ -38,7 +46,9 @@ Key features of the free particle solution:
 
 4. **Wave Packets**: Physically meaningful solutions are formed by superposing plane waves to create localized wave packets:
 
-   $$\Psi(x,t) = \frac{1}{\sqrt{2\pi}}\int_{-\infty}^{\infty} \phi(k)e^{i(kx-\omega t)}dk$$
+   $$
+   \Psi(x,t) = \frac{1}{\sqrt{2\pi}}\int_{-\infty}^{\infty} \phi(k)e^{i(kx-\omega t)}dk
+   $$
 
    Where $\phi(k)$ is the momentum space wave function and $\omega = \frac{\hbar k^2}{2m}$.
 
@@ -48,7 +58,9 @@ Key features of the free particle solution:
 
 In three dimensions, the solutions are:
 
-$$\psi(\mathbf{r}) = Ae^{i\mathbf{k}\cdot\mathbf{r}}$$
+$$
+\psi(\mathbf{r}) = Ae^{i\mathbf{k}\cdot\mathbf{r}}
+$$
 
 With energy $E = \frac{\hbar^2k^2}{2m}$ where $k^2 = k_x^2 + k_y^2 + k_z^2$.
 
@@ -58,12 +70,18 @@ With energy $E = \frac{\hbar^2k^2}{2m}$ where $k^2 = k_x^2 + k_y^2 + k_z^2$.
 
 The one-dimensional infinite potential well (or particle in a box) represents one of the simplest quantum systems with an exact solution. The potential is defined as:
 
-$$V(x) = 0 \quad \text{for } 0 < x < L$$
-$$V(x) = \infty \quad \text{for } x \leq 0 \text{ or } x \geq L$$
+$$
+V(x) = 0 \quad \text{for } 0 < x < L
+$$
+$$
+V(x) = \infty \quad \text{for } x \leq 0 \text{ or } x \geq L
+$$
 
 Where $L$ is the width of the well. Inside the well, the time-independent Schrödinger equation becomes:
 
-$$-\frac{\hbar^2}{2m}\frac{d^2\psi(x)}{dx^2} = E\psi(x)$$
+$$
+-\frac{\hbar^2}{2m}\frac{d^2\psi(x)}{dx^2} = E\psi(x)
+$$
 
 The boundary conditions require that $\psi(0) = \psi(L) = 0$ since the wave function must vanish where the potential is infinite.
 
@@ -71,11 +89,15 @@ The boundary conditions require that $\psi(0) = \psi(L) = 0$ since the wave func
 
 The normalized wave functions that satisfy these conditions are:
 
-$$\psi_n(x) = \sqrt{\frac{2}{L}}\sin\left(\frac{n\pi x}{L}\right), \quad n = 1, 2, 3, ...$$
+$$
+\psi_n(x) = \sqrt{\frac{2}{L}}\sin\left(\frac{n\pi x}{L}\right), \quad n = 1, 2, 3, ...
+$$
 
 The corresponding energy eigenvalues are:
 
-$$E_n = \frac{n^2\pi^2\hbar^2}{2mL^2}, \quad n = 1, 2, 3, ...$$
+$$
+E_n = \frac{n^2\pi^2\hbar^2}{2mL^2}, \quad n = 1, 2, 3, ...
+$$
 
 Key observations about this system include:
 
@@ -89,11 +111,15 @@ Key observations about this system include:
 
 The analysis extends to higher dimensions through separation of variables. For a particle in a rectangular box with dimensions $L_x$, $L_y$, and $L_z$, the wave functions are:
 
-$$\psi_{n_x,n_y,n_z}(x,y,z) = \sqrt{\frac{8}{L_xL_yL_z}}\sin\left(\frac{n_x\pi x}{L_x}\right)\sin\left(\frac{n_y\pi y}{L_y}\right)\sin\left(\frac{n_z\pi z}{L_z}\right)$$
+$$
+\psi_{n_x,n_y,n_z}(x,y,z) = \sqrt{\frac{8}{L_xL_yL_z}}\sin\left(\frac{n_x\pi x}{L_x}\right)\sin\left(\frac{n_y\pi y}{L_y}\right)\sin\left(\frac{n_z\pi z}{L_z}\right)
+$$
 
 With energy eigenvalues:
 
-$$E_{n_x,n_y,n_z} = \frac{\pi^2\hbar^2}{2m}\left(\frac{n_x^2}{L_x^2} + \frac{n_y^2}{L_y^2} + \frac{n_z^2}{L_z^2}\right)$$
+$$
+E_{n_x,n_y,n_z} = \frac{\pi^2\hbar^2}{2m}\left(\frac{n_x^2}{L_x^2} + \frac{n_y^2}{L_y^2} + \frac{n_z^2}{L_z^2}\right)
+$$
 
 Where $n_x$, $n_y$, and $n_z$ are positive integers.
 
@@ -103,11 +129,15 @@ Where $n_x$, $n_y$, and $n_z$ are positive integers.
 
 The quantum harmonic oscillator describes a particle in a parabolic potential well:
 
-$$V(x) = \frac{1}{2}m\omega^2x^2$$
+$$
+V(x) = \frac{1}{2}m\omega^2x^2
+$$
 
 Where $m$ is the particle mass and $\omega$ is the angular frequency. The time-independent Schrödinger equation is:
 
-$$-\frac{\hbar^2}{2m}\frac{d^2\psi(x)}{dx^2} + \frac{1}{2}m\omega^2x^2\psi(x) = E\psi(x)$$
+$$
+-\frac{\hbar^2}{2m}\frac{d^2\psi(x)}{dx^2} + \frac{1}{2}m\omega^2x^2\psi(x) = E\psi(x)
+$$
 
 #### Solution Approach
 
@@ -121,11 +151,15 @@ This equation can be solved using several methods, including:
 
 The normalized wave functions are:
 
-$$\psi_n(x) = \left(\frac{m\omega}{\pi\hbar}\right)^{1/4}\frac{1}{\sqrt{2^n n!}}H_n\left(\sqrt{\frac{m\omega}{\hbar}}x\right)e^{-\frac{m\omega x^2}{2\hbar}}$$
+$$
+\psi_n(x) = \left(\frac{m\omega}{\pi\hbar}\right)^{1/4}\frac{1}{\sqrt{2^n n!}}H_n\left(\sqrt{\frac{m\omega}{\hbar}}x\right)e^{-\frac{m\omega x^2}{2\hbar}}
+$$
 
 Where $H_n$ are the Hermite polynomials. The energy eigenvalues are:
 
-$$E_n = \hbar\omega\left(n + \frac{1}{2}\right), \quad n = 0, 1, 2, ...$$
+$$
+E_n = \hbar\omega\left(n + \frac{1}{2}\right), \quad n = 0, 1, 2, ...
+$$
 
 Significant features include:
 
@@ -141,7 +175,9 @@ Significant features include:
 
 The hydrogen atom consists of an electron bound to a proton by the Coulomb force. The potential energy is:
 
-$$V(r) = -\frac{e^2}{4\pi\epsilon_0 r}$$
+$$
+V(r) = -\frac{e^2}{4\pi\epsilon_0 r}
+$$
 
 Where $e$ is the elementary charge, $\epsilon_0$ is the vacuum permittivity, and $r$ is the distance between the electron and proton.
 
@@ -149,7 +185,9 @@ Where $e$ is the elementary charge, $\epsilon_0$ is the vacuum permittivity, and
 
 Due to the spherical symmetry of the problem, the Schrödinger equation is best expressed in spherical coordinates $(r, \theta, \phi)$. Using separation of variables, the wave function can be written as:
 
-$$\psi(r, \theta, \phi) = R(r)Y_{l,m}(\theta, \phi)$$
+$$
+\psi(r, \theta, \phi) = R(r)Y_{l,m}(\theta, \phi)
+$$
 
 Where $R(r)$ is the radial function and $Y_{l,m}(\theta, \phi)$ are the spherical harmonics.
 
@@ -157,7 +195,9 @@ Where $R(r)$ is the radial function and $Y_{l,m}(\theta, \phi)$ are the spherica
 
 The energy eigenvalues are:
 
-$$E_n = -\frac{\mu e^4}{32\pi^2\epsilon_0^2\hbar^2}\frac{1}{n^2} = -\frac{13.6 \text{ eV}}{n^2}, \quad n = 1, 2, 3, ...$$
+$$
+E_n = -\frac{\mu e^4}{32\pi^2\epsilon_0^2\hbar^2}\frac{1}{n^2} = -\frac{13.6 \text{ eV}}{n^2}, \quad n = 1, 2, 3, ...
+$$
 
 Where $\mu$ is the reduced mass of the electron-proton system.
 
@@ -173,8 +213,12 @@ The radial part of the wave function involves associated Laguerre polynomials, w
 
 Unlike the infinite well, the finite potential well has a finite potential barrier:
 
-$$V(x) = 0 \quad \text{for } |x| < a$$
-$$V(x) = V_0 \quad \text{for } |x| \geq a$$
+$$
+V(x) = 0 \quad \text{for } |x| < a
+$$
+$$
+V(x) = V_0 \quad \text{for } |x| \geq a
+$$
 
 Where $V_0$ is the height of the potential barrier and $2a$ is the width of the well.
 
@@ -192,8 +236,12 @@ Where $V_0$ is the height of the potential barrier and $2a$ is the width of the 
 
 A rectangular potential barrier is defined as:
 
-$$V(x) = V_0 \quad \text{for } 0 < x < a$$
-$$V(x) = 0 \quad \text{for } x \leq 0 \text{ or } x \geq a$$
+$$
+V(x) = V_0 \quad \text{for } 0 < x < a
+$$
+$$
+V(x) = 0 \quad \text{for } x \leq 0 \text{ or } x \geq a
+$$
 
 For a particle with energy $E < V_0$ incident from the left, the wave function in each region is:
 
@@ -207,15 +255,21 @@ Where $k = \sqrt{2mE}/\hbar$ and $\kappa = \sqrt{2m(V_0-E)}/\hbar$.
 
 The transmission coefficient, representing the probability of tunneling through the barrier, is:
 
-$$T = \frac{|F|^2}{|A|^2} = \left[1 + \frac{V_0^2\sinh^2(\kappa a)}{4E(V_0-E)}\right]^{-1}$$
+$$
+T = \frac{|F|^2}{|A|^2} = \left[1 + \frac{V_0^2\sinh^2(\kappa a)}{4E(V_0-E)}\right]^{-1}
+$$
 
 For a thin barrier ($\kappa a \ll 1$), this simplifies to:
 
-$$T \approx 1 - \frac{V_0^2 a^2}{4E(V_0-E)}$$
+$$
+T \approx 1 - \frac{V_0^2 a^2}{4E(V_0-E)}
+$$
 
 For a thick barrier ($\kappa a \gg 1$), the transmission coefficient becomes:
 
-$$T \approx \frac{16E(V_0-E)}{V_0^2}e^{-2\kappa a}$$
+$$
+T \approx \frac{16E(V_0-E)}{V_0^2}e^{-2\kappa a}
+$$
 
 This exponential dependence on barrier width is a distinctive quantum mechanical effect with no classical analog.
 
@@ -234,31 +288,45 @@ c) The probability of finding the electron in the middle third of the box when i
 
 a) The ground state energy is given by:
 
-$$E_1 = \frac{\pi^2\hbar^2}{2mL^2}$$
+$$
+E_1 = \frac{\pi^2\hbar^2}{2mL^2}
+$$
 
 Substituting the values ($\hbar = 1.055 \times 10^{-34}$ J·s, $m_e = 9.11 \times 10^{-31}$ kg, $L = 1.0 \times 10^{-9}$ m):
 
-$$E_1 = \frac{\pi^2 \times (1.055 \times 10^{-34})^2}{2 \times 9.11 \times 10^{-31} \times (1.0 \times 10^{-9})^2} \approx 6.03 \times 10^{-20} \text{ J}$$
+$$
+E_1 = \frac{\pi^2 \times (1.055 \times 10^{-34})^2}{2 \times 9.11 \times 10^{-31} \times (1.0 \times 10^{-9})^2} \approx 6.03 \times 10^{-20} \text{ J}
+$$
 
 Converting to eV ($1 \text{ eV} = 1.602 \times 10^{-19} \text{ J}$):
 
-$$E_1 \approx 0.38 \text{ eV}$$
+$$
+E_1 \approx 0.38 \text{ eV}
+$$
 
 b) The energy difference between the first excited state and the ground state is:
 
-$$\Delta E = E_2 - E_1 = \frac{4\pi^2\hbar^2}{2mL^2} - \frac{\pi^2\hbar^2}{2mL^2} = \frac{3\pi^2\hbar^2}{2mL^2} = 3E_1 \approx 1.14 \text{ eV}$$
+$$
+\Delta E = E_2 - E_1 = \frac{4\pi^2\hbar^2}{2mL^2} - \frac{\pi^2\hbar^2}{2mL^2} = \frac{3\pi^2\hbar^2}{2mL^2} = 3E_1 \approx 1.14 \text{ eV}
+$$
 
 c) For the ground state, the probability density is:
 
-$$|\psi_1(x)|^2 = \frac{2}{L}\sin^2\left(\frac{\pi x}{L}\right)$$
+$$
+|\psi_1(x)|^2 = \frac{2}{L}\sin^2\left(\frac{\pi x}{L}\right)
+$$
 
 The probability of finding the electron in the middle third of the box ($\frac{L}{3} < x < \frac{2L}{3}$) is:
 
-$$P = \int_{L/3}^{2L/3} |\psi_1(x)|^2 dx = \frac{2}{L}\int_{L/3}^{2L/3} \sin^2\left(\frac{\pi x}{L}\right) dx$$
+$$
+P = \int_{L/3}^{2L/3} |\psi_1(x)|^2 dx = \frac{2}{L}\int_{L/3}^{2L/3} \sin^2\left(\frac{\pi x}{L}\right) dx
+$$
 
 Evaluating this integral:
 
-$$P = \frac{2}{L}\left[\frac{x}{2} - \frac{L}{4\pi}\sin\left(\frac{2\pi x}{L}\right)\right]_{L/3}^{2L/3} \approx 0.45 \text{ or } 45\%$$
+$$
+P = \frac{2}{L}\left[\frac{x}{2} - \frac{L}{4\pi}\sin\left(\frac{2\pi x}{L}\right)\right]_{L/3}^{2L/3} \approx 0.45 \text{ or } 45\%
+$$
 
 ### Problem 2: Quantum Harmonic Oscillator
 
@@ -272,23 +340,33 @@ c) The probability of finding the particle outside the classical turning points 
 
 a) The ground state energy is:
 
-$$E_0 = \frac{1}{2}\hbar\omega = \frac{1}{2} \times 1.055 \times 10^{-34} \times 1.0 \times 10^{14} \approx 5.28 \times 10^{-21} \text{ J} \approx 0.033 \text{ eV}$$
+$$
+E_0 = \frac{1}{2}\hbar\omega = \frac{1}{2} \times 1.055 \times 10^{-34} \times 1.0 \times 10^{14} \approx 5.28 \times 10^{-21} \text{ J} \approx 0.033 \text{ eV}
+$$
 
 b) For the first excited state ($n = 1$), the energy is:
 
-$$E_1 = \hbar\omega\left(1 + \frac{1}{2}\right) = \frac{3}{2}\hbar\omega \approx 1.58 \times 10^{-20} \text{ J}$$
+$$
+E_1 = \hbar\omega\left(1 + \frac{1}{2}\right) = \frac{3}{2}\hbar\omega \approx 1.58 \times 10^{-20} \text{ J}
+$$
 
 The classical turning points occur where the total energy equals the potential energy:
 
-$$E_1 = \frac{1}{2}m\omega^2x^2$$
+$$
+E_1 = \frac{1}{2}m\omega^2x^2
+$$
 
 Solving for $x$:
 
-$$x = \pm\sqrt{\frac{2E_1}{m\omega^2}} = \pm\sqrt{\frac{3\hbar}{m\omega}} \approx \pm 1.95 \times 10^{-10} \text{ m}$$
+$$
+x = \pm\sqrt{\frac{2E_1}{m\omega^2}} = \pm\sqrt{\frac{3\hbar}{m\omega}} \approx \pm 1.95 \times 10^{-10} \text{ m}
+$$
 
 c) For the ground state, the probability of finding the particle outside the classical turning points (where $x > \sqrt{\frac{\hbar}{m\omega}}$ or $x < -\sqrt{\frac{\hbar}{m\omega}}$) is approximately 16%. This can be calculated using the ground state wave function:
 
-$$\psi_0(x) = \left(\frac{m\omega}{\pi\hbar}\right)^{1/4}e^{-\frac{m\omega x^2}{2\hbar}}$$
+$$
+\psi_0(x) = \left(\frac{m\omega}{\pi\hbar}\right)^{1/4}e^{-\frac{m\omega x^2}{2\hbar}}
+$$
 
 ### Problem 3: Tunneling Through a Barrier
 
@@ -298,19 +376,25 @@ $$\psi_0(x) = \left(\frac{m\omega}{\pi\hbar}\right)^{1/4}e^{-\frac{m\omega x^2}{
 
 For a thick barrier where $\kappa a \gg 1$, the transmission coefficient is approximately:
 
-$$T \approx \frac{16E(V_0-E)}{V_0^2}e^{-2\kappa a}$$
+$$
+T \approx \frac{16E(V_0-E)}{V_0^2}e^{-2\kappa a}
+$$
 
 where $\kappa = \sqrt{\frac{2m(V_0-E)}{\hbar^2}}$
 
 Calculating $\kappa$:
 
-$$\kappa = \sqrt{\frac{2 \times 9.11 \times 10^{-31} \times (10-5) \times 1.602 \times 10^{-19}}{(1.055 \times 10^{-34})^2}} \approx 1.15 \times 10^{10} \text{ m}^{-1}$$
+$$
+\kappa = \sqrt{\frac{2 \times 9.11 \times 10^{-31} \times (10-5) \times 1.602 \times 10^{-19}}{(1.055 \times 10^{-34})^2}} \approx 1.15 \times 10^{10} \text{ m}^{-1}
+$$
 
 Since $\kappa a = 1.15 \times 10^{10} \times 0.5 \times 10^{-9} = 5.75 > 1$, we can use the thick barrier approximation.
 
 Calculating the transmission coefficient:
 
-$$T \approx \frac{16 \times 5 \times (10-5)}{10^2}e^{-2 \times 1.15 \times 10^{10} \times 0.5 \times 10^{-9}} \approx 0.4 \times e^{-11.5} \approx 4 \times 10^{-6}$$
+$$
+T \approx \frac{16 \times 5 \times (10-5)}{10^2}e^{-2 \times 1.15 \times 10^{10} \times 0.5 \times 10^{-9}} \approx 0.4 \times e^{-11.5} \approx 4 \times 10^{-6}
+$$
 
 This means the electron has approximately a 0.0004% chance of tunneling through the barrier.
 
@@ -326,26 +410,38 @@ c) The selection rules for transitions between energy levels.
 
 a) The energy levels of the hydrogen atom are given by:
 
-$$E_n = -\frac{13.6 \text{ eV}}{n^2}$$
+$$
+E_n = -\frac{13.6 \text{ eV}}{n^2}
+$$
 
 For $n = 2$, the energy is:
 
-$$E_2 = -\frac{13.6 \text{ eV}}{2^2} = -3.4 \text{ eV}$$
+$$
+E_2 = -\frac{13.6 \text{ eV}}{2^2} = -3.4 \text{ eV}
+$$
 
 b) The radial probability density for the 1s state is:
 
-$$P(r) = 4\pi r^2|R_{10}(r)|^2 = 4\pi r^2 \left(\frac{1}{\pi a_0^3}\right)e^{-2r/a_0}$$
+$$
+P(r) = 4\pi r^2|R_{10}(r)|^2 = 4\pi r^2 \left(\frac{1}{\pi a_0^3}\right)e^{-2r/a_0}
+$$
 
 where $a_0 = 0.529 \times 10^{-10}$ m is the Bohr radius.
 
 To find the maximum, we differentiate with respect to $r$ and set equal to zero:
 
-$$\frac{dP(r)}{dr} = 4\pi \left(\frac{1}{\pi a_0^3}\right)\left[2re^{-2r/a_0} - \frac{2r^2}{a_0}e^{-2r/a_0}\right] = 0$$
+$$
+\frac{dP(r)}{dr} = 4\pi \left(\frac{1}{\pi a_0^3}\right)\left[2re^{-2r/a_0} - \frac{2r^2}{a_0}e^{-2r/a_0}\right] = 0
+$$
 
 Solving for $r$:
 
-$$2r - \frac{2r^2}{a_0} = 0$$
-$$r(2 - \frac{2r}{a_0}) = 0$$
+$$
+2r - \frac{2r^2}{a_0} = 0
+$$
+$$
+r(2 - \frac{2r}{a_0}) = 0
+$$
 
 Since $r \neq 0$, we have $r = a_0$. The maximum radial probability density occurs at exactly the Bohr radius.
 
@@ -367,25 +463,39 @@ c) Calculate the time it takes for the wave packet to double its initial width.
 
 a) The initial wave function for a Gaussian wave packet centered at $x = 0$ with zero average momentum is:
 
-$$\Psi(x,0) = \left(\frac{1}{2\pi\sigma_0^2}\right)^{1/4}e^{-x^2/4\sigma_0^2}$$
+$$
+\Psi(x,0) = \left(\frac{1}{2\pi\sigma_0^2}\right)^{1/4}e^{-x^2/4\sigma_0^2}
+$$
 
 b) The width of a Gaussian wave packet evolves according to:
 
-$$\sigma(t) = \sigma_0\sqrt{1 + \left(\frac{\hbar t}{2m\sigma_0^2}\right)^2}$$
+$$
+\sigma(t) = \sigma_0\sqrt{1 + \left(\frac{\hbar t}{2m\sigma_0^2}\right)^2}
+$$
 
 Substituting the values ($\hbar = 1.055 \times 10^{-34}$ J·s, $m = 9.11 \times 10^{-31}$ kg, $\sigma_0 = 1.0 \times 10^{-9}$ m):
 
-$$\sigma(t) = 10^{-9}\sqrt{1 + \left(\frac{1.055 \times 10^{-34} \times t}{2 \times 9.11 \times 10^{-31} \times (10^{-9})^2}\right)^2} = 10^{-9}\sqrt{1 + (5.79 \times 10^{13} \times t)^2}$$
+$$
+\sigma(t) = 10^{-9}\sqrt{1 + \left(\frac{1.055 \times 10^{-34} \times t}{2 \times 9.11 \times 10^{-31} \times (10^{-9})^2}\right)^2} = 10^{-9}\sqrt{1 + (5.79 \times 10^{13} \times t)^2}
+$$
 
 c) For the width to double, we need $\sigma(t) = 2\sigma_0$, which means:
 
-$$\sqrt{1 + (5.79 \times 10^{13} \times t)^2} = 2$$
+$$
+\sqrt{1 + (5.79 \times 10^{13} \times t)^2} = 2
+$$
 
 Solving for $t$:
 
-$$1 + (5.79 \times 10^{13} \times t)^2 = 4$$
-$$(5.79 \times 10^{13} \times t)^2 = 3$$
-$$t = \frac{\sqrt{3}}{5.79 \times 10^{13}} \approx 3.0 \times 10^{-14} \text{ s}$$
+$$
+1 + (5.79 \times 10^{13} \times t)^2 = 4
+$$
+$$
+(5.79 \times 10^{13} \times t)^2 = 3
+$$
+$$
+t = \frac{\sqrt{3}}{5.79 \times 10^{13}} \approx 3.0 \times 10^{-14} \text{ s}
+$$
 
 The wave packet doubles its width in approximately 30 femtoseconds.
 
@@ -401,27 +511,37 @@ c) How many distinct energy levels are there below 10 eV?
 
 a) The energy eigenvalues for a two-dimensional square well are:
 
-$$E_{n_x,n_y} = \frac{\pi^2\hbar^2}{2mL^2}(n_x^2 + n_y^2)$$
+$$
+E_{n_x,n_y} = \frac{\pi^2\hbar^2}{2mL^2}(n_x^2 + n_y^2)
+$$
 
 where $n_x$ and $n_y$ are positive integers.
 
 b) The ground state corresponds to $n_x = n_y = 1$, so:
 
-$$E_{1,1} = \frac{\pi^2\hbar^2}{2mL^2}(1^2 + 1^2) = \frac{2\pi^2\hbar^2}{2mL^2} = \frac{\pi^2\hbar^2}{mL^2}$$
+$$
+E_{1,1} = \frac{\pi^2\hbar^2}{2mL^2}(1^2 + 1^2) = \frac{2\pi^2\hbar^2}{2mL^2} = \frac{\pi^2\hbar^2}{mL^2}
+$$
 
 Substituting the values:
 
-$$E_{1,1} = \frac{\pi^2 \times (1.055 \times 10^{-34})^2}{9.11 \times 10^{-31} \times (2.0 \times 10^{-9})^2} \approx 9.47 \times 10^{-21} \text{ J} \approx 0.059 \text{ eV}$$
+$$
+E_{1,1} = \frac{\pi^2 \times (1.055 \times 10^{-34})^2}{9.11 \times 10^{-31} \times (2.0 \times 10^{-9})^2} \approx 9.47 \times 10^{-21} \text{ J} \approx 0.059 \text{ eV}
+$$
 
 c) The energy levels are determined by the sum $n_x^2 + n_y^2$. We need to find how many distinct values of this sum correspond to energies below 10 eV.
 
 The condition is:
 
-$$\frac{\pi^2\hbar^2}{2mL^2}(n_x^2 + n_y^2) < 10 \text{ eV}$$
+$$
+\frac{\pi^2\hbar^2}{2mL^2}(n_x^2 + n_y^2) < 10 \text{ eV}
+$$
 
 Rearranging:
 
-$$n_x^2 + n_y^2 < \frac{2mL^2 \times 10 \times 1.602 \times 10^{-19}}{\pi^2\hbar^2} \approx 169$$
+$$
+n_x^2 + n_y^2 < \frac{2mL^2 \times 10 \times 1.602 \times 10^{-19}}{\pi^2\hbar^2} \approx 169
+$$
 
 Counting the distinct values of $n_x^2 + n_y^2$ less than 169 (considering that states with $n_x = a, n_y = b$ have the same energy as states with $n_x = b, n_y = a$ when $a \neq b$), we find approximately 28 distinct energy levels below 10 eV.
 
@@ -437,21 +557,29 @@ c) How does the probability of finding the particle outside the well in the grou
 
 a) The number of bound states in a finite potential well can be estimated using:
 
-$$N \approx \frac{1}{\pi}\sqrt{\frac{2mV_0a^2}{\hbar^2}} + \frac{1}{2}$$
+$$
+N \approx \frac{1}{\pi}\sqrt{\frac{2mV_0a^2}{\hbar^2}} + \frac{1}{2}
+$$
 
 Substituting the values:
 
-$$N \approx \frac{1}{\pi}\sqrt{\frac{2 \times 9.11 \times 10^{-31} \times 10 \times 1.602 \times 10^{-19} \times (0.5 \times 10^{-9})^2}{(1.055 \times 10^{-34})^2}} + \frac{1}{2} \approx 3.4$$
+$$
+N \approx \frac{1}{\pi}\sqrt{\frac{2 \times 9.11 \times 10^{-31} \times 10 \times 1.602 \times 10^{-19} \times (0.5 \times 10^{-9})^2}{(1.055 \times 10^{-34})^2}} + \frac{1}{2} \approx 3.4
+$$
 
 Rounding down, there are approximately 3 bound states.
 
 b) For a finite potential well, the ground state energy is approximately:
 
-$$E_1 \approx \frac{\pi^2\hbar^2}{8ma^2}\left(1 - \frac{2}{\pi^2}\frac{\hbar^2\pi^2}{2mV_0a^2}\right)$$
+$$
+E_1 \approx \frac{\pi^2\hbar^2}{8ma^2}\left(1 - \frac{2}{\pi^2}\frac{\hbar^2\pi^2}{2mV_0a^2}\right)
+$$
 
 This simplifies to:
 
-$$E_1 \approx \frac{\pi^2\hbar^2}{8ma^2} - \frac{\hbar^2}{4mV_0a^4}$$
+$$
+E_1 \approx \frac{\pi^2\hbar^2}{8ma^2} - \frac{\hbar^2}{4mV_0a^4}
+$$
 
 Substituting the values, we get $E_1 \approx 1.5$ eV.
 
@@ -469,21 +597,29 @@ c) Explain why STM can achieve atomic resolution.
 
 a) The tunneling current in an STM can be approximated by:
 
-$$I \approx I_0e^{-2\kappa d}$$
+$$
+I \approx I_0e^{-2\kappa d}
+$$
 
 where $\kappa = \sqrt{\frac{2m\phi}{\hbar^2}}$, $\phi$ is the effective barrier height (work function minus half the applied voltage), $d$ is the gap width, and $I_0$ depends on the applied voltage and effective area.
 
 With $\phi = 5.0 - 0.5/2 = 4.75$ eV:
 
-$$\kappa = \sqrt{\frac{2 \times 9.11 \times 10^{-31} \times 4.75 \times 1.602 \times 10^{-19}}{(1.055 \times 10^{-34})^2}} \approx 1.12 \times 10^{10} \text{ m}^{-1}$$
+$$
+\kappa = \sqrt{\frac{2 \times 9.11 \times 10^{-31} \times 4.75 \times 1.602 \times 10^{-19}}{(1.055 \times 10^{-34})^2}} \approx 1.12 \times 10^{10} \text{ m}^{-1}
+$$
 
 Assuming $I_0 = 10^{-6}$ A for the given parameters:
 
-$$I \approx 10^{-6} \times e^{-2 \times 1.12 \times 10^{10} \times 0.7 \times 10^{-9}} \approx 10^{-6} \times e^{-15.68} \approx 1.55 \times 10^{-13} \text{ A}$$
+$$
+I \approx 10^{-6} \times e^{-2 \times 1.12 \times 10^{10} \times 0.7 \times 10^{-9}} \approx 10^{-6} \times e^{-15.68} \approx 1.55 \times 10^{-13} \text{ A}
+$$
 
 b) For a gap width of 0.5 nm:
 
-$$I \approx 10^{-6} \times e^{-2 \times 1.12 \times 10^{10} \times 0.5 \times 10^{-9}} \approx 10^{-6} \times e^{-11.2} \approx 1.37 \times 10^{-11} \text{ A}$$
+$$
+I \approx 10^{-6} \times e^{-2 \times 1.12 \times 10^{10} \times 0.5 \times 10^{-9}} \approx 10^{-6} \times e^{-11.2} \approx 1.37 \times 10^{-11} \text{ A}
+$$
 
 The current increases by a factor of about 88 when the gap width is reduced by 0.2 nm.
 
@@ -501,21 +637,29 @@ c) Calculate the probability of measuring the system in the ground state if an e
 
 a) The time-dependent wave function is:
 
-$$\Psi(x,t) = \frac{1}{\sqrt{2}}(\psi_0(x)e^{-iE_0t/\hbar} + \psi_1(x)e^{-iE_1t/\hbar})$$
+$$
+\Psi(x,t) = \frac{1}{\sqrt{2}}(\psi_0(x)e^{-iE_0t/\hbar} + \psi_1(x)e^{-iE_1t/\hbar})
+$$
 
 Substituting $E_0 = \frac{1}{2}\hbar\omega$ and $E_1 = \frac{3}{2}\hbar\omega$:
 
-$$\Psi(x,t) = \frac{1}{\sqrt{2}}(\psi_0(x)e^{-i\omega t/2} + \psi_1(x)e^{-3i\omega t/2})$$
+$$
+\Psi(x,t) = \frac{1}{\sqrt{2}}(\psi_0(x)e^{-i\omega t/2} + \psi_1(x)e^{-3i\omega t/2})
+$$
 
 b) The expectation value of position is:
 
-$$\langle x \rangle = \int_{-\infty}^{\infty} \Psi^*(x,t) x \Psi(x,t) dx$$
+$$
+\langle x \rangle = \int_{-\infty}^{\infty} \Psi^*(x,t) x \Psi(x,t) dx
+$$
 
 For the harmonic oscillator, $\langle \psi_0 | x | \psi_0 \rangle = 0$ and $\langle \psi_1 | x | \psi_1 \rangle = 0$, but $\langle \psi_0 | x | \psi_1 \rangle = \sqrt{\frac{\hbar}{2m\omega}}$.
 
 Therefore:
 
-$$\langle x \rangle = \frac{1}{2}(\langle \psi_0 | x | \psi_1 \rangle e^{i\omega t} + \langle \psi_1 | x | \psi_0 \rangle e^{-i\omega t}) = \sqrt{\frac{\hbar}{2m\omega}}\cos(\omega t)$$
+$$
+\langle x \rangle = \frac{1}{2}(\langle \psi_0 | x | \psi_1 \rangle e^{i\omega t} + \langle \psi_1 | x | \psi_0 \rangle e^{-i\omega t}) = \sqrt{\frac{\hbar}{2m\omega}}\cos(\omega t)
+$$
 
 The expectation value oscillates with the classical frequency $\omega$.
 
@@ -533,21 +677,29 @@ c) Calculate the energy difference between the ground state and the first excite
 
 a) The energy eigenvalues for a particle in a three-dimensional box are:
 
-$$E_{n_x,n_y,n_z} = \frac{\pi^2\hbar^2}{2m}\left(\frac{n_x^2}{L_x^2} + \frac{n_y^2}{L_y^2} + \frac{n_z^2}{L_z^2}\right)$$
+$$
+E_{n_x,n_y,n_z} = \frac{\pi^2\hbar^2}{2m}\left(\frac{n_x^2}{L_x^2} + \frac{n_y^2}{L_y^2} + \frac{n_z^2}{L_z^2}\right)
+$$
 
 The ground state corresponds to $n_x = n_y = n_z = 1$:
 
-$$E_{1,1,1} = \frac{\pi^2\hbar^2}{2m}\left(\frac{1}{(1.0 \times 10^{-9})^2} + \frac{1}{(2.0 \times 10^{-9})^2} + \frac{1}{(3.0 \times 10^{-9})^2}\right)$$
+$$
+E_{1,1,1} = \frac{\pi^2\hbar^2}{2m}\left(\frac{1}{(1.0 \times 10^{-9})^2} + \frac{1}{(2.0 \times 10^{-9})^2} + \frac{1}{(3.0 \times 10^{-9})^2}\right)
+$$
 
 For an electron ($m = 9.11 \times 10^{-31}$ kg):
 
-$$E_{1,1,1} = \frac{\pi^2 \times (1.055 \times 10^{-34})^2}{2 \times 9.11 \times 10^{-31}}\left(10^{18} + 0.25 \times 10^{18} + 0.11 \times 10^{18}\right) \approx 0.15 \text{ eV}$$
+$$
+E_{1,1,1} = \frac{\pi^2 \times (1.055 \times 10^{-34})^2}{2 \times 9.11 \times 10^{-31}}\left(10^{18} + 0.25 \times 10^{18} + 0.11 \times 10^{18}\right) \approx 0.15 \text{ eV}
+$$
 
 b) The first excited state will have the next lowest energy after the ground state. Given the dimensions, the state with $n_x = 2, n_y = n_z = 1$ will have the lowest energy among the excited states. The degeneracy is 1 because there are no other states with the same energy (since the box dimensions are different).
 
 c) The energy of the first excited state is:
 
-$$E_{2,1,1} = \frac{\pi^2\hbar^2}{2m}\left(\frac{4}{(1.0 \times 10^{-9})^2} + \frac{1}{(2.0 \times 10^{-9})^2} + \frac{1}{(3.0 \times 10^{-9})^2}\right) \approx 0.45 \text{ eV}$$
+$$
+E_{2,1,1} = \frac{\pi^2\hbar^2}{2m}\left(\frac{4}{(1.0 \times 10^{-9})^2} + \frac{1}{(2.0 \times 10^{-9})^2} + \frac{1}{(3.0 \times 10^{-9})^2}\right) \approx 0.45 \text{ eV}
+$$
 
 The energy difference is $E_{2,1,1} - E_{1,1,1} \approx 0.30 \text{ eV}$.
 

@@ -20,11 +20,15 @@ The two main types of angular momentum in quantum systems are:
 
 When combining two angular momenta $\vec{J}_1$ and $\vec{J}_2$ (which could be orbital, spin, or total angular momenta), the total angular momentum $\vec{J}$ is given by:
 
-$$\vec{J} = \vec{J}_1 + \vec{J}_2$$
+$$
+\vec{J} = \vec{J}_1 + \vec{J}_2
+$$
 
 However, in quantum mechanics, we must consider the quantum numbers rather than the vectors themselves. If $j_1$ and $j_2$ are the angular momentum quantum numbers for the two systems, then the possible values of the total angular momentum quantum number $j$ are:
 
-$$j = |j_1 - j_2|, |j_1 - j_2| + 1, \ldots, j_1 + j_2 - 1, j_1 + j_2$$
+$$
+j = |j_1 - j_2|, |j_1 - j_2| + 1, \ldots, j_1 + j_2 - 1, j_1 + j_2
+$$
 
 This is known as the **triangle rule** because it's equivalent to saying that $j_1$, $j_2$, and $j$ must be able to form a triangle.
 
@@ -32,7 +36,9 @@ This is known as the **triangle rule** because it's equivalent to saying that $j
 
 The transformation between the uncoupled basis $|j_1, m_1; j_2, m_2\rangle$ and the coupled basis $|j, m\rangle$ is given by Clebsch-Gordan coefficients:
 
-$$|j, m\rangle = \sum_{m_1, m_2} C^{j, m}_{j_1, m_1; j_2, m_2} |j_1, m_1; j_2, m_2\rangle$$
+$$
+|j, m\rangle = \sum_{m_1, m_2} C^{j, m}_{j_1, m_1; j_2, m_2} |j_1, m_1; j_2, m_2\rangle
+$$
 
 where $C^{j, m}_{j_1, m_1; j_2, m_2}$ are the Clebsch-Gordan coefficients, which are non-zero only when:
 
@@ -49,17 +55,27 @@ These coefficients can be calculated using various formulas or looked up in tabl
 
 When combining two spin-1/2 particles, each with $s = 1/2$, the possible values for the total spin $S$ are:
 
-$$S = |s_1 - s_2|, \ldots, s_1 + s_2 = |1/2 - 1/2|, \ldots, 1/2 + 1/2 = 0, 1$$
+$$
+S = |s_1 - s_2|, \ldots, s_1 + s_2 = |1/2 - 1/2|, \ldots, 1/2 + 1/2 = 0, 1
+$$
 
 This gives us a singlet state ($S = 0$) and a triplet state ($S = 1$):
 
 **Singlet state** ($S = 0, M_S = 0$):
-$$|0,0\rangle = \frac{1}{\sqrt{2}}(|\uparrow\downarrow\rangle - |\downarrow\uparrow\rangle)$$
+$$
+|0,0\rangle = \frac{1}{\sqrt{2}}(|\uparrow\downarrow\rangle - |\downarrow\uparrow\rangle)
+$$
 
 **Triplet states** ($S = 1$):
-$$|1,1\rangle = |\uparrow\uparrow\rangle$$
-$$|1,0\rangle = \frac{1}{\sqrt{2}}(|\uparrow\downarrow\rangle + |\downarrow\uparrow\rangle)$$
-$$|1,-1\rangle = |\downarrow\downarrow\rangle$$
+$$
+|1,1\rangle = |\uparrow\uparrow\rangle
+$$
+$$
+|1,0\rangle = \frac{1}{\sqrt{2}}(|\uparrow\downarrow\rangle + |\downarrow\uparrow\rangle)
+$$
+$$
+|1,-1\rangle = |\downarrow\downarrow\rangle
+$$
 
 The singlet state is antisymmetric under particle exchange, while the triplet states are symmetric.
 
@@ -69,7 +85,9 @@ In atoms, the interaction between an electron's orbital angular momentum $\vec{L
 
 For a given $l$ and $s = 1/2$ (for an electron), the possible values of $j$ are:
 
-$$j = |l - s|, \ldots, l + s = l - 1/2, l + 1/2$$
+$$
+j = |l - s|, \ldots, l + s = l - 1/2, l + 1/2
+$$
 
 This splitting of energy levels due to spin-orbit coupling is responsible for the fine structure in atomic spectra.
 
@@ -117,7 +135,9 @@ In quantum computing, multiple qubits (which can be implemented using spin-1/2 p
 **Question:** What are the possible values of the total spin quantum number $S$ when combining two particles each with spin $s = 1$?
 
 **Answer:** Using the rule $S = |s_1 - s_2|, |s_1 - s_2| + 1, \ldots, s_1 + s_2$:
-$$S = |1 - 1|, |1 - 1| + 1, \ldots, 1 + 1 = 0, 1, 2$$
+$$
+S = |1 - 1|, |1 - 1| + 1, \ldots, 1 + 1 = 0, 1, 2
+$$
 
 So the possible values are $S = 0, 1, 2$, giving a singlet state, a triplet state, and a quintet state.
 
@@ -128,7 +148,9 @@ So the possible values are $S = 0, 1, 2$, giving a singlet state, a triplet stat
 **Answer:** This coefficient represents the contribution of the state $|1/2,1/2;1/2,-1/2\rangle$ to the coupled state $|1,0\rangle$.
 
 Using the formula for this specific case:
-$$C^{1,0}_{1/2,1/2;1/2,-1/2} = \frac{1}{\sqrt{2}}$$
+$$
+C^{1,0}_{1/2,1/2;1/2,-1/2} = \frac{1}{\sqrt{2}}
+$$
 
 This means that the state $|1,0\rangle = \frac{1}{\sqrt{2}}(|\uparrow\downarrow\rangle + |\downarrow\uparrow\rangle)$ has equal contributions from $|\uparrow\downarrow\rangle$ and $|\downarrow\uparrow\rangle$.
 
@@ -137,7 +159,9 @@ This means that the state $|1,0\rangle = \frac{1}{\sqrt{2}}(|\uparrow\downarrow\
 **Question:** An electron in the $p$ orbital ($l = 1$) of an atom has spin $s = 1/2$. What are the possible values of the total angular momentum quantum number $j$?
 
 **Answer:** Using the rule $j = |l - s|, \ldots, l + s$:
-$$j = |1 - 1/2|, \ldots, 1 + 1/2 = 1/2, 3/2$$
+$$
+j = |1 - 1/2|, \ldots, 1 + 1/2 = 1/2, 3/2
+$$
 
 So the possible values are $j = 1/2, 3/2$, corresponding to the $p_{1/2}$ and $p_{3/2}$ states in spectroscopic notation.
 
@@ -146,7 +170,9 @@ So the possible values are $j = 1/2, 3/2$, corresponding to the $p_{1/2}$ and $p
 **Question:** When combining a system with $j_1 = 2$ and a system with $j_2 = 3/2$, what is the total number of states in the combined system?
 
 **Answer:** For $j_1 = 2$, there are $2j_1 + 1 = 5$ states. For $j_2 = 3/2$, there are $2j_2 + 1 = 4$ states. The total number of states in the combined system is the product:
-$$(2j_1 + 1) \times (2j_2 + 1) = 5 \times 4 = 20 \text{ states}$$
+$$
+(2j_1 + 1) \times (2j_2 + 1) = 5 \times 4 = 20 \text{ states}
+$$
 
 These 20 states can be regrouped according to the total angular momentum values $j = |j_1 - j_2|, |j_1 - j_2| + 1, \ldots, j_1 + j_2 = 1/2, 3/2, 5/2, 7/2$. The sum of the degeneracies $(2j + 1)$ for each of these $j$ values equals 20.
 
@@ -192,10 +218,14 @@ Where the superscript 2 indicates the multiplicity $(2S+1)$ with $S=1/2$.
 **Question:** Express the direct product of two irreducible representations of $SU(2)$ with $j_1 = 1$ and $j_2 = 1$ as a sum of irreducible representations.
 
 **Answer:** The direct product $j_1 \otimes j_2$ decomposes into a sum of irreducible representations with $j$ ranging from $|j_1 - j_2|$ to $j_1 + j_2$. For $j_1 = j_2 = 1$:
-$$j = |1-1|, |1-1|+1, \ldots, 1+1 = 0, 1, 2$$
+$$
+j = |1-1|, |1-1|+1, \ldots, 1+1 = 0, 1, 2
+$$
 
 So the decomposition is:
-$$1 \otimes 1 = 0 \oplus 1 \oplus 2$$
+$$
+1 \otimes 1 = 0 \oplus 1 \oplus 2
+$$
 
 In terms of dimensions, this is $(2j_1+1)(2j_2+1) = (2\times 1+1)(2\times 1+1) = 3 \times 3 = 9$, which equals $(2\times 0+1) + (2\times 1+1) + (2\times 2+1) = 1 + 3 + 5 = 9$.
 
@@ -215,7 +245,9 @@ Since the electric dipole operator has odd parity, and parity multiplication fol
 **Question:** In the nuclear shell model, a nucleus has a single proton in the $1d_{5/2}$ orbital and a single neutron in the $1f_{7/2}$ orbital. What are the possible values of the total angular momentum $J$ for this nucleus?
 
 **Answer:** The proton has angular momentum $j_p = 5/2$ and the neutron has angular momentum $j_n = 7/2$. The possible values of the total angular momentum $J$ are given by:
-$$J = |j_p - j_n|, |j_p - j_n| + 1, \ldots, j_p + j_n = |5/2 - 7/2|, \ldots, 5/2 + 7/2 = 1, 2, 3, 4, 5, 6$$
+$$
+J = |j_p - j_n|, |j_p - j_n| + 1, \ldots, j_p + j_n = |5/2 - 7/2|, \ldots, 5/2 + 7/2 = 1, 2, 3, 4, 5, 6
+$$
 
 So the nucleus can have total angular momentum $J = 1, 2, 3, 4, 5,$ or $6$, with corresponding degeneracies $2J + 1 = 3, 5, 7, 9, 11,$ and $13$.
 

@@ -33,10 +33,14 @@ The exchange symmetry properties directly determine the statistical distribution
 The average occupation number $f(E)$ of a single-particle state with energy $E$ at temperature $T$ takes different forms for the two particle types:
 
 For fermions (Fermi-Dirac statistics):
-$$f(E) = \frac{1}{e^{(E-\mu)/k_BT} + 1}$$
+$$
+f(E) = \frac{1}{e^{(E-\mu)/k_BT} + 1}
+$$
 
 For bosons (Bose-Einstein statistics):
-$$f(E) = \frac{1}{e^{(E-\mu)/k_BT} - 1}$$
+$$
+f(E) = \frac{1}{e^{(E-\mu)/k_BT} - 1}
+$$
 
 Here $\mu$ represents the chemical potential and $k_B$ is the Boltzmann constant. The critical difference appears in the denominator: the plus sign for fermions versus the minus sign for bosons. This seemingly small mathematical distinction creates substantial physical differences.
 
@@ -49,7 +53,9 @@ Fermi-Dirac statistics restricts occupation to at most one particle per quantum 
 Bose-Einstein statistics permits unlimited occupation of a single quantum state. At sufficiently low temperatures, this allows bosons to macroscopically occupy the lowest energy state, producing Bose-Einstein condensation.
 
 At high temperatures ($T \gg T_F$ or $T \gg T_c$), both statistics converge to the classical Maxwell-Boltzmann distribution:
-$$f(E) \approx e^{-(E-\mu)/k_BT}$$
+$$
+f(E) \approx e^{-(E-\mu)/k_BT}
+$$
 
 This convergence explains why quantum statistical effects become significant only at low temperatures where thermal energy no longer dominates over quantum effects.
 
@@ -69,7 +75,9 @@ Composite fermionic systems emerge when particles combine to produce a net half-
 
 The Pauli exclusion principle represents a direct mathematical consequence of fermionic wavefunction antisymmetry. This principle states that no two identical fermions can simultaneously occupy the same quantum state. Mathematically, this arises because placing two fermions in identical states would require:
 
-$$\Psi(r_1, r_2, ...) = -\Psi(r_1, r_2, ...)$$
+$$
+\Psi(r_1, r_2, ...) = -\Psi(r_1, r_2, ...)
+$$
 
 This equation can only be satisfied when $\Psi = 0$, indicating that such states cannot physically exist. The principle applies not only to elementary fermions but extends to composite fermionic systems as well.
 
@@ -87,7 +95,9 @@ Bose-Einstein condensation (BEC) represents a quantum phase transition occurring
 
 The critical temperature for condensation in a three-dimensional ideal gas is given by:
 
-$$T_c = \frac{2\pi\hbar^2}{mk_B}\left(\frac{n}{\zeta(3/2)}\right)^{2/3}$$
+$$
+T_c = \frac{2\pi\hbar^2}{mk_B}\left(\frac{n}{\zeta(3/2)}\right)^{2/3}
+$$
 
 Where $n$ represents particle density, $m$ is particle mass, and $\zeta(3/2) \approx 2.612$ is the Riemann zeta function. This equation reveals that lighter particles and higher densities favor condensation at higher temperatures.
 
@@ -103,7 +113,9 @@ These condensates serve as platforms for precision interferometry, quantum simul
 
 In fermionic systems, particles distribute themselves according to the Pauli principle, filling available quantum states from lowest to highest energy. At absolute zero, this creates a sharp boundary in momentum space called the Fermi surface, separating occupied from unoccupied states. The energy corresponding to this boundary is the Fermi energy $E_F$, given for a three-dimensional free electron gas by:
 
-$$E_F = \frac{\hbar^2}{2m}\left(\frac{3\pi^2n}{V}\right)^{2/3}$$
+$$
+E_F = \frac{\hbar^2}{2m}\left(\frac{3\pi^2n}{V}\right)^{2/3}
+$$
 
 Where $n$ represents the number of fermions and $V$ is the system volume. At finite temperatures, the occupation probability transitions from unity to zero over an energy range of approximately $k_BT$ centered at $E_F$.
 
@@ -120,10 +132,14 @@ In semiconductors, the Fermi level position relative to band edges determines ca
 Quantum field theory formalizes the distinction between fermions and bosons through the algebra of creation and annihilation operators. For a given quantum state $i$, these operators exhibit different commutation relations:
 
 For bosons, the operators obey commutation relations:
-$$[a_i, a_j^\dagger] = \delta_{ij}, \quad [a_i, a_j] = [a_i^\dagger, a_j^\dagger] = 0$$
+$$
+[a_i, a_j^\dagger] = \delta_{ij}, \quad [a_i, a_j] = [a_i^\dagger, a_j^\dagger] = 0
+$$
 
 For fermions, they satisfy anticommutation relations:
-$$\{a_i, a_j^\dagger\} = \delta_{ij}, \quad \{a_i, a_j\} = \{a_i^\dagger, a_j^\dagger\} = 0$$
+$$
+\{a_i, a_j^\dagger\} = \delta_{ij}, \quad \{a_i, a_j\} = \{a_i^\dagger, a_j^\dagger\} = 0
+$$
 
 Where $[A,B] = AB - BA$ denotes a commutator and $\{A,B\} = AB + BA$ an anticommutator. These algebraic differences directly generate the statistical properties that distinguish the two particle types.
 
@@ -147,7 +163,9 @@ In astrophysics, quantum statistics determine stellar evolution pathways. Electr
 
 Two-dimensional systems can host quasiparticles called anyons that exhibit statistics intermediate between fermions and bosons. When two anyons exchange positions, their wavefunction acquires a phase factor:
 
-$$\Psi \rightarrow e^{i\theta}\Psi$$
+$$
+\Psi \rightarrow e^{i\theta}\Psi
+$$
 
 Where $\theta$ can take any value between 0 (bosonic case) and $\pi$ (fermionic case). This fractional statistics emerges from topological constraints unique to two dimensions.
 
@@ -164,7 +182,9 @@ Anyons appear in fractional quantum Hall systems, where electron quasiparticles 
 
 The Fermi energy for a three-dimensional free electron gas is given by:
 
-$$E_F = \frac{\hbar^2}{2m_e}\left(\frac{3\pi^2n}{V}\right)^{2/3}$$
+$$
+E_F = \frac{\hbar^2}{2m_e}\left(\frac{3\pi^2n}{V}\right)^{2/3}
+$$
 
 Where the parameters are:
 $\hbar = 1.055 \times 10^{-34}$ J·s (reduced Planck constant)
@@ -177,13 +197,19 @@ $n/V = 6 \times 10^{28}$ m⁻³
 
 Substituting these values into the Fermi energy equation:
 
-$$E_F = \frac{(1.055 \times 10^{-34})^2}{2 \times 9.11 \times 10^{-31}} \left( \frac{3\pi^2 \times 6 \times 10^{28}}{1} \right)^{2/3}$$
+$$
+E_F = \frac{(1.055 \times 10^{-34})^2}{2 \times 9.11 \times 10^{-31}} \left( \frac{3\pi^2 \times 6 \times 10^{28}}{1} \right)^{2/3}
+$$
 
-$$E_F \approx 11.7 \times 10^{-19} \text{ J} \approx 7.3 \text{ eV}$$
+$$
+E_F \approx 11.7 \times 10^{-19} \text{ J} \approx 7.3 \text{ eV}
+$$
 
 The Fermi temperature is related to the Fermi energy by $E_F = k_B T_F$, giving:
 
-$$T_F = \frac{E_F}{k_B} = \frac{11.7 \times 10^{-19}}{1.38 \times 10^{-23}} \approx 8.5 \times 10^4 \text{ K}$$
+$$
+T_F = \frac{E_F}{k_B} = \frac{11.7 \times 10^{-19}}{1.38 \times 10^{-23}} \approx 8.5 \times 10^4 \text{ K}
+$$
 
 This high temperature indicates that the electron gas in aluminum remains highly degenerate even at room temperature, explaining many of aluminum's metallic properties.
 
@@ -195,7 +221,9 @@ This high temperature indicates that the electron gas in aluminum remains highly
 
 The critical temperature for Bose-Einstein condensation in a three-dimensional homogeneous gas is given by:
 
-$$T_c = \frac{2\pi\hbar^2}{mk_B}\left(\frac{n}{\zeta(3/2)}\right)^{2/3}$$
+$$
+T_c = \frac{2\pi\hbar^2}{mk_B}\left(\frac{n}{\zeta(3/2)}\right)^{2/3}
+$$
 
 Where the parameters are:
 $\hbar = 1.055 \times 10^{-34}$ J·s (reduced Planck constant)
@@ -206,9 +234,13 @@ $k_B = 1.38 \times 10^{-23}$ J/K (Boltzmann constant)
 
 Substituting these values into the equation:
 
-$$T_c = \frac{2\pi(1.055 \times 10^{-34})^2}{(1.45 \times 10^{-25})(1.38 \times 10^{-23})}\left(\frac{10^{20}}{2.612}\right)^{2/3}$$
+$$
+T_c = \frac{2\pi(1.055 \times 10^{-34})^2}{(1.45 \times 10^{-25})(1.38 \times 10^{-23})}\left(\frac{10^{20}}{2.612}\right)^{2/3}
+$$
 
-$$T_c \approx 59 \text{ nK}$$
+$$
+T_c \approx 59 \text{ nK}
+$$
 
 This extremely low temperature is characteristic of BEC formation in dilute atomic gases. Such temperatures have been achieved experimentally using laser cooling followed by evaporative cooling techniques, leading to the first observations of BEC in alkali gases in 1995.
 
@@ -224,29 +256,41 @@ We denote the average occupation numbers as $n_1$ and $n_2$ for the two energy l
 
 The occupation numbers are given by:
 
-$$n_1 = \frac{1}{e^{-\mu/k_BT} + 1}, \quad n_2 = \frac{1}{e^{(\varepsilon-\mu)/k_BT} + 1}$$
+$$
+n_1 = \frac{1}{e^{-\mu/k_BT} + 1}, \quad n_2 = \frac{1}{e^{(\varepsilon-\mu)/k_BT} + 1}
+$$
 
 The constraint that the total particle number equals 1 requires:
 
-$$n_1 + n_2 = \frac{1}{e^{-\mu/k_BT} + 1} + \frac{1}{e^{(\varepsilon-\mu)/k_BT} + 1} = 1$$
+$$
+n_1 + n_2 = \frac{1}{e^{-\mu/k_BT} + 1} + \frac{1}{e^{(\varepsilon-\mu)/k_BT} + 1} = 1
+$$
 
 Solving this equation for the chemical potential $\mu$ and substituting back into the occupation formulas yields:
 
-$$n_1 = \frac{e^{\varepsilon/k_BT}}{1 + e^{\varepsilon/k_BT}}, \quad n_2 = \frac{1}{1 + e^{\varepsilon/k_BT}}$$
+$$
+n_1 = \frac{e^{\varepsilon/k_BT}}{1 + e^{\varepsilon/k_BT}}, \quad n_2 = \frac{1}{1 + e^{\varepsilon/k_BT}}
+$$
 
 (b) For bosons following Bose-Einstein statistics:
 
 The occupation numbers are given by:
 
-$$n_1 = \frac{1}{e^{-\mu/k_BT} - 1}, \quad n_2 = \frac{1}{e^{(\varepsilon-\mu)/k_BT} - 1}$$
+$$
+n_1 = \frac{1}{e^{-\mu/k_BT} - 1}, \quad n_2 = \frac{1}{e^{(\varepsilon-\mu)/k_BT} - 1}
+$$
 
 With the constraint $n_1 + n_2 = 1$ and the physical requirement that $\mu < 0$ for bosons (to prevent negative or infinite occupation numbers):
 
-$$\frac{1}{e^{-\mu/k_BT} - 1} + \frac{1}{e^{(\varepsilon-\mu)/k_BT} - 1} = 1$$
+$$
+\frac{1}{e^{-\mu/k_BT} - 1} + \frac{1}{e^{(\varepsilon-\mu)/k_BT} - 1} = 1
+$$
 
 Solving for $\mu$ and substituting back gives:
 
-$$n_1 = \frac{1}{e^{\varepsilon/k_BT} - 1}, \quad n_2 = \frac{e^{-\varepsilon/k_BT}}{e^{\varepsilon/k_BT} - 1}$$
+$$
+n_1 = \frac{1}{e^{\varepsilon/k_BT} - 1}, \quad n_2 = \frac{e^{-\varepsilon/k_BT}}{e^{\varepsilon/k_BT} - 1}
+$$
 
 Temperature limits analysis:
 
@@ -270,7 +314,9 @@ At high temperatures, thermal energy dominates quantum effects, and both statist
 
 The specific heat at constant volume is defined as the temperature derivative of the internal energy:
 
-$$C_V = \left(\frac{\partial U}{\partial T}\right)_V$$
+$$
+C_V = \left(\frac{\partial U}{\partial T}\right)_V
+$$
 
 Where $U$ is the internal energy of the system.
 
@@ -278,13 +324,17 @@ Where $U$ is the internal energy of the system.
 
 The internal energy can be expressed as an integral over energy states:
 
-$$U = \int_0^{\infty} E \cdot g(E) \cdot f(E) \cdot dE$$
+$$
+U = \int_0^{\infty} E \cdot g(E) \cdot f(E) \cdot dE
+$$
 
 Where $g(E) \propto E^{1/2}$ is the density of states in three dimensions and $f(E)$ is the Fermi-Dirac distribution function.
 
 At low temperatures, only electrons within approximately $k_BT$ of the Fermi energy $E_F$ contribute to the temperature dependence of the energy. A detailed calculation shows that:
 
-$$C_V \approx \frac{\pi^2}{2}k_B^2 T g(E_F) \propto T$$
+$$
+C_V \approx \frac{\pi^2}{2}k_B^2 T g(E_F) \propto T
+$$
 
 This linear temperature dependence is a distinctive signature of fermionic systems and is experimentally observed in the electronic contribution to the specific heat of metals.
 
@@ -292,7 +342,9 @@ This linear temperature dependence is a distinctive signature of fermionic syste
 
 At temperatures below $T_c$, a macroscopic fraction of particles occupies the ground state, forming a Bose-Einstein condensate. The excited states contribute to the specific heat according to:
 
-$$C_V \propto T^{3/2}$$
+$$
+C_V \propto T^{3/2}
+$$
 
 This $T^{3/2}$ power law arises from the density of states and the Bose-Einstein distribution function. It characterizes the thermal excitations of the non-condensed fraction of the gas.
 
@@ -306,23 +358,33 @@ The different temperature dependencies—linear ($T$) for fermions versus $T^{3/
 
 For a one-dimensional harmonic oscillator, the single-particle energy levels are given by:
 
-$$E_n = \hbar\omega\left(n + \frac{1}{2}\right)$$
+$$
+E_n = \hbar\omega\left(n + \frac{1}{2}\right)
+$$
 
 The normalized wavefunctions for the ground state ($n=0$) and first excited state ($n=1$) are:
 
-$$\phi_0(x) = \left(\frac{m\omega}{\pi\hbar}\right)^{1/4} e^{-m\omega x^2/2\hbar}$$
+$$
+\phi_0(x) = \left(\frac{m\omega}{\pi\hbar}\right)^{1/4} e^{-m\omega x^2/2\hbar}
+$$
 
-$$\phi_1(x) = \left(\frac{m\omega}{\pi\hbar}\right)^{1/4} \sqrt{\frac{2m\omega}{\hbar}} x \cdot e^{-m\omega x^2/2\hbar}$$
+$$
+\phi_1(x) = \left(\frac{m\omega}{\pi\hbar}\right)^{1/4} \sqrt{\frac{2m\omega}{\hbar}} x \cdot e^{-m\omega x^2/2\hbar}
+$$
 
 For a two-particle system where one particle occupies the ground state and the other occupies the first excited state, we must consider the symmetry requirements of the wavefunction.
 
 The symmetric spatial wavefunction (appropriate for bosons or for fermions with antisymmetric spin states) is:
 
-$$\psi_S(x_1, x_2) = \frac{1}{\sqrt{2}}[\phi_0(x_1)\phi_1(x_2) + \phi_1(x_1)\phi_0(x_2)]$$
+$$
+\psi_S(x_1, x_2) = \frac{1}{\sqrt{2}}[\phi_0(x_1)\phi_1(x_2) + \phi_1(x_1)\phi_0(x_2)]
+$$
 
 The antisymmetric spatial wavefunction (appropriate for fermions with symmetric spin states or for bosons with antisymmetric spin states) is:
 
-$$\psi_A(x_1, x_2) = \frac{1}{\sqrt{2}}[\phi_0(x_1)\phi_1(x_2) - \phi_1(x_1)\phi_0(x_2)]$$
+$$
+\psi_A(x_1, x_2) = \frac{1}{\sqrt{2}}[\phi_0(x_1)\phi_1(x_2) - \phi_1(x_1)\phi_0(x_2)]
+$$
 
 The energy expectation value for both states has two components:
 
@@ -334,7 +396,9 @@ For non-interacting particles, both symmetric and antisymmetric states have the 
 
 If the particles interact via a potential $V(|x_1-x_2|)$, the energy difference between symmetric and antisymmetric states (exchange energy) is:
 
-$$\Delta E = E_S - E_A = 2\int\int \phi_0(x_1)\phi_1(x_2)V(|x_1-x_2|)\phi_1(x_1)\phi_0(x_2)\,dx_1\,dx_2$$
+$$
+\Delta E = E_S - E_A = 2\int\int \phi_0(x_1)\phi_1(x_2)V(|x_1-x_2|)\phi_1(x_1)\phi_0(x_2)\,dx_1\,dx_2
+$$
 
 This exchange energy arises purely from the quantum statistics and interaction between the particles. Its sign and magnitude depend on the specific form of the interaction potential.
 
@@ -350,29 +414,41 @@ For two particles emitted from sources A and B, the wavefunctions take different
 
 (a) For bosons, the wavefunction must be symmetric under particle exchange:
 
-$$\psi_B(r_1, r_2) = \frac{1}{\sqrt{2}}[\psi_A(r_1)\psi_B(r_2) + \psi_B(r_1)\psi_A(r_2)]$$
+$$
+\psi_B(r_1, r_2) = \frac{1}{\sqrt{2}}[\psi_A(r_1)\psi_B(r_2) + \psi_B(r_1)\psi_A(r_2)]
+$$
 
 (b) For fermions, the wavefunction must be antisymmetric under particle exchange:
 
-$$\psi_F(r_1, r_2) = \frac{1}{\sqrt{2}}[\psi_A(r_1)\psi_B(r_2) - \psi_B(r_1)\psi_A(r_2)]$$
+$$
+\psi_F(r_1, r_2) = \frac{1}{\sqrt{2}}[\psi_A(r_1)\psi_B(r_2) - \psi_B(r_1)\psi_A(r_2)]
+$$
 
 The joint probability of detecting one particle at position $r_C$ (detector C) and another at position $r_D$ (detector D) is calculated from the squared modulus of the respective wavefunctions.
 
 For bosons, this probability is:
 
-$$P_B(C,D) \propto |\psi_B(r_C, r_D)|^2 = \frac{1}{2}|\psi_A(r_C)\psi_B(r_D) + \psi_B(r_C)\psi_A(r_D)|^2$$
+$$
+P_B(C,D) \propto |\psi_B(r_C, r_D)|^2 = \frac{1}{2}|\psi_A(r_C)\psi_B(r_D) + \psi_B(r_C)\psi_A(r_D)|^2
+$$
 
 Expanding this expression:
 
-$$P_B(C,D) \propto |\psi_A(r_C)|^2|\psi_B(r_D)|^2 + |\psi_B(r_C)|^2|\psi_A(r_D)|^2 + 2\text{Re}[\psi_A(r_C)\psi_B(r_D)\psi_A^*(r_D)\psi_B^*(r_C)]$$
+$$
+P_B(C,D) \propto |\psi_A(r_C)|^2|\psi_B(r_D)|^2 + |\psi_B(r_C)|^2|\psi_A(r_D)|^2 + 2\text{Re}[\psi_A(r_C)\psi_B(r_D)\psi_A^*(r_D)\psi_B^*(r_C)]
+$$
 
 For fermions, the corresponding probability is:
 
-$$P_F(C,D) \propto |\psi_F(r_C, r_D)|^2 = \frac{1}{2}|\psi_A(r_C)\psi_B(r_D) - \psi_B(r_C)\psi_A(r_D)|^2$$
+$$
+P_F(C,D) \propto |\psi_F(r_C, r_D)|^2 = \frac{1}{2}|\psi_A(r_C)\psi_B(r_D) - \psi_B(r_C)\psi_A(r_D)|^2
+$$
 
 Expanding this expression:
 
-$$P_F(C,D) \propto |\psi_A(r_C)|^2|\psi_B(r_D)|^2 + |\psi_B(r_C)|^2|\psi_A(r_D)|^2 - 2\text{Re}[\psi_A(r_C)\psi_B(r_D)\psi_A^*(r_D)\psi_B^*(r_C)]$$
+$$
+P_F(C,D) \propto |\psi_A(r_C)|^2|\psi_B(r_D)|^2 + |\psi_B(r_C)|^2|\psi_A(r_D)|^2 - 2\text{Re}[\psi_A(r_C)\psi_B(r_D)\psi_A^*(r_D)\psi_B^*(r_C)]
+$$
 
 The crucial difference appears in the interference term (the third term in each expression):
 

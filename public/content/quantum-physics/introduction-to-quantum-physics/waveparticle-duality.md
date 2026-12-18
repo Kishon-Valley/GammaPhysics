@@ -363,6 +363,8 @@ In 1923, Arthur Compton observed that when X-rays are scattered by electrons, th
 
 The Compton effect is described by the equation:
 
-$$\Delta \lambda = \frac{h}{m_e c}(1-\cos\theta)$$
+$$
+\Delta \lambda = \frac{h}{m_e c}(1-\cos\theta)
+$$
 
 where $\Delta \lambda$ is the change in wavelength, $h$ is Planck's constant, $m_e$ is the mass of an electron, $c$ is the speed of light, and $\theta$ is the scattering angle.

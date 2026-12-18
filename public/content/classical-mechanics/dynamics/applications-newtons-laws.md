@@ -43,30 +43,48 @@ An inclined plane is a flat surface tilted at an angle to the horizontal. Object
 
 #### Key Equations:
 - **Component of Weight Parallel to the Plane**:
-  $$F_{\parallel} = m g \sin(\theta)$$
+  $$
+  F_{\parallel} = m g \sin(\theta)
+  $$
 - **Component of Weight Perpendicular to the Plane**:
-  $$F_{\perp} = m g \cos(\theta)$$
+  $$
+  F_{\perp} = m g \cos(\theta)
+  $$
 - **Normal Force**:
-  $$F_N = m g \cos(\theta)$$
+  $$
+  F_N = m g \cos(\theta)
+  $$
 - **Frictional Force**:
-  $$F_f = \mu F_N$$
+  $$
+  F_f = \mu F_N
+  $$
 
 #### Example:
 A 10 kg block is placed on a 30° inclined plane with a coefficient of friction of 0.2. What is the acceleration of the block?
 
 **Solution**:
 1. Calculate the parallel and perpendicular components of the weight:
-   $$F_{\parallel} = 10 \text{ kg} \times 9.81 \text{ m/s}^2 \times \sin(30^\circ) = 49.05 \text{ N}$$
-   $$F_{\perp} = 10 \text{ kg} \times 9.81 \text{ m/s}^2 \times \cos(30^\circ) = 84.87 \text{ N}$$
+   $$
+   F_{\parallel} = 10 \text{ kg} \times 9.81 \text{ m/s}^2 \times \sin(30^\circ) = 49.05 \text{ N}
+   $$
+   $$
+   F_{\perp} = 10 \text{ kg} \times 9.81 \text{ m/s}^2 \times \cos(30^\circ) = 84.87 \text{ N}
+   $$
 
 2. Calculate the frictional force:
-   $$F_f = \mu F_N = 0.2 \times 84.87 \text{ N} = 16.97 \text{ N}$$
+   $$
+   F_f = \mu F_N = 0.2 \times 84.87 \text{ N} = 16.97 \text{ N}
+   $$
 
 3. Calculate the net force:
-   $$F_{\text{net}} = F_{\parallel} - F_f = 49.05 \text{ N} - 16.97 \text{ N} = 32.08 \text{ N}$$
+   $$
+   F_{\text{net}} = F_{\parallel} - F_f = 49.05 \text{ N} - 16.97 \text{ N} = 32.08 \text{ N}
+   $$
 
 4. Calculate the acceleration:
-   $$a = \frac{F_{\text{net}}}{m} = \frac{32.08 \text{ N}}{10 \text{ kg}} = 3.208 \text{ m/s}^2$$
+   $$
+   a = \frac{F_{\text{net}}}{m} = \frac{32.08 \text{ N}}{10 \text{ kg}} = 3.208 \text{ m/s}^2
+   $$
 
 ---
 
@@ -89,15 +107,25 @@ Two masses, $m_1 = 5 \text{ kg}$ and $m_2 = 10 \text{ kg}$, are connected by a r
    - For $m_2$: $m_2 g - T = m_2 a$
 
 2. Solve the system of equations:
-   $$T - 5 \text{ kg} \times 9.81 \text{ m/s}^2 = 5 \text{ kg} \times a$$
-   $$10 \text{ kg} \times 9.81 \text{ m/s}^2 - T = 10 \text{ kg} \times a$$
+   $$
+   T - 5 \text{ kg} \times 9.81 \text{ m/s}^2 = 5 \text{ kg} \times a
+   $$
+   $$
+   10 \text{ kg} \times 9.81 \text{ m/s}^2 - T = 10 \text{ kg} \times a
+   $$
 
 3. Add the two equations to eliminate $T$:
-   $$(10 \text{ kg} \times 9.81 \text{ m/s}^2) - (5 \text{ kg} \times 9.81 \text{ m/s}^2) = (5 \text{ kg} + 10 \text{ kg}) \times a$$
-   $$49.05 \text{ N} = 15 \text{ kg} \times a$$
+   $$
+   (10 \text{ kg} \times 9.81 \text{ m/s}^2) - (5 \text{ kg} \times 9.81 \text{ m/s}^2) = (5 \text{ kg} + 10 \text{ kg}) \times a
+   $$
+   $$
+   49.05 \text{ N} = 15 \text{ kg} \times a
+   $$
 
 4. Solve for $a$:
-   $$a = \frac{49.05 \text{ N}}{15 \text{ kg}} = 3.27 \text{ m/s}^2$$
+   $$
+   a = \frac{49.05 \text{ N}}{15 \text{ kg}} = 3.27 \text{ m/s}^2
+   $$
 
 ---
 
@@ -112,11 +140,17 @@ Two blocks, \( m_1 = 2 \text{ kg} \) and \( m_2 = 3 \text{ kg} \), are connected
 
 **Solution**:
 1. Apply Newton's Second Law to the entire system:
-   $$F_{\text{net}} = (m_1 + m_2) a$$
-   $$20 \text{ N} = (2 \text{ kg} + 3 \text{ kg}) \times a$$
+   $$
+   F_{\text{net}} = (m_1 + m_2) a
+   $$
+   $$
+   20 \text{ N} = (2 \text{ kg} + 3 \text{ kg}) \times a
+   $$
 
 2. Solve for \( a \):
-   $$a = \frac{20 \text{ N}}{5 \text{ kg}} = 4 \text{ m/s}^2$$
+   $$
+   a = \frac{20 \text{ N}}{5 \text{ kg}} = 4 \text{ m/s}^2
+   $$
 
 ---
 
@@ -128,19 +162,27 @@ Circular motion involves objects moving along a circular path. The centripetal f
 
 #### Key Equations:
 - **Centripetal Force**:
-  $$F_c = \frac{m v^2}{r}$$
+  $$
+  F_c = \frac{m v^2}{r}
+  $$
 - **Period of Motion**:
-  $$T = \frac{2 \pi r}{v}$$
+  $$
+  T = \frac{2 \pi r}{v}
+  $$
 
 #### Example:
 A 1 kg object is tied to a string and swung in a horizontal circle of radius 2 meters at a speed of 5 m/s. What is the tension in the string?
 
 **Solution**:
 1. Calculate the centripetal force:
-   $$F_c = \frac{m v^2}{r} = \frac{1 \text{ kg} \times (5 \text{ m/s})^2}{2 \text{ m}} = 12.5 \text{ N}$$
+   $$
+   F_c = \frac{m v^2}{r} = \frac{1 \text{ kg} \times (5 \text{ m/s})^2}{2 \text{ m}} = 12.5 \text{ N}
+   $$
 
 2. The tension in the string provides the centripetal force:
-   $$T = F_c = 12.5 \text{ N}$$
+   $$
+   T = F_c = 12.5 \text{ N}
+   $$
 
 ---
 
@@ -148,7 +190,9 @@ A 1 kg object is tied to a string and swung in a horizontal circle of radius 2 m
 
 ### Q1: What is the normal force on an object resting on an inclined plane?
 **A1**: The normal force on an object resting on an inclined plane is:
-$$F_N = m g \cos(\theta)$$
+$$
+F_N = m g \cos(\theta)
+$$
 where \( \theta \) is the angle of the incline.
 
 ### Q2: Two masses, $m_1 = 4 \text{ kg}$ and $m_2 = 6 \text{ kg}$, are connected by a rope over a frictionless pulley. What is the acceleration of the system?
@@ -159,19 +203,31 @@ where \( \theta \) is the angle of the incline.
    - For $m_2$: $m_2 g - T = m_2 a$
 
 2. Solve the system of equations:
-   $$T - 4 \text{ kg} \times 9.81 \text{ m/s}^2 = 4 \text{ kg} \times a$$
-   $$6 \text{ kg} \times 9.81 \text{ m/s}^2 - T = 6 \text{ kg} \times a$$
+   $$
+   T - 4 \text{ kg} \times 9.81 \text{ m/s}^2 = 4 \text{ kg} \times a
+   $$
+   $$
+   6 \text{ kg} \times 9.81 \text{ m/s}^2 - T = 6 \text{ kg} \times a
+   $$
 
 3. Add the two equations to eliminate $T$:
-   $$(6 \text{ kg} \times 9.81 \text{ m/s}^2) - (4 \text{ kg} \times 9.81 \text{ m/s}^2) = (4 \text{ kg} + 6 \text{ kg}) \times a$$
-   $$19.62 \text{ N} = 10 \text{ kg} \times a$$
+   $$
+   (6 \text{ kg} \times 9.81 \text{ m/s}^2) - (4 \text{ kg} \times 9.81 \text{ m/s}^2) = (4 \text{ kg} + 6 \text{ kg}) \times a
+   $$
+   $$
+   19.62 \text{ N} = 10 \text{ kg} \times a
+   $$
 
 4. Solve for $a$:
-   $$a = \frac{19.62 \text{ N}}{10 \text{ kg}} = 1.962 \text{ m/s}^2$$
+   $$
+   a = \frac{19.62 \text{ N}}{10 \text{ kg}} = 1.962 \text{ m/s}^2
+   $$
 
 ### Q3: What is the centripetal force required for circular motion?
 **A3**: The centripetal force required for circular motion is:
-$$F_c = \frac{m v^2}{r}$$
+$$
+F_c = \frac{m v^2}{r}
+$$
 where \( m \) is the mass, \( v \) is the speed, and \( r \) is the radius of the circular path.
 
 ### Q4: Two masses, $m_1 = 3 \text{ kg}$ and $m_2 = 7 \text{ kg}$, are connected by a rope over a frictionless pulley. What is the acceleration of the system?
@@ -182,15 +238,25 @@ where \( m \) is the mass, \( v \) is the speed, and \( r \) is the radius of th
    - For $m_2$: $m_2 g - T = m_2 a$
 
 2. Solve the system of equations:
-   $$T - 3 \text{ kg} \times 9.81 \text{ m/s}^2 = 3 \text{ kg} \times a$$
-   $$7 \text{ kg} \times 9.81 \text{ m/s}^2 - T = 7 \text{ kg} \times a$$
+   $$
+   T - 3 \text{ kg} \times 9.81 \text{ m/s}^2 = 3 \text{ kg} \times a
+   $$
+   $$
+   7 \text{ kg} \times 9.81 \text{ m/s}^2 - T = 7 \text{ kg} \times a
+   $$
 
 3. Add the two equations to eliminate $T$:
-   $$(7 \text{ kg} \times 9.81 \text{ m/s}^2) - (3 \text{ kg} \times 9.81 \text{ m/s}^2) = (3 \text{ kg} + 7 \text{ kg}) \times a$$
-   $$39.24 \text{ N} = 10 \text{ kg} \times a$$
+   $$
+   (7 \text{ kg} \times 9.81 \text{ m/s}^2) - (3 \text{ kg} \times 9.81 \text{ m/s}^2) = (3 \text{ kg} + 7 \text{ kg}) \times a
+   $$
+   $$
+   39.24 \text{ N} = 10 \text{ kg} \times a
+   $$
 
 4. Solve for $a$:
-   $$a = \frac{39.24 \text{ N}}{10 \text{ kg}} = 3.924 \text{ m/s}^2$$
+   $$
+   a = \frac{39.24 \text{ N}}{10 \text{ kg}} = 3.924 \text{ m/s}^2
+   $$
 
 ---
 
@@ -200,17 +266,27 @@ where \( m \) is the mass, \( v \) is the speed, and \( r \) is the radius of th
 
 **A1**: 
 1. Calculate the parallel and perpendicular components of the weight:
-   $$F_{\parallel} = 5 \text{ kg} \times 9.81 \text{ m/s}^2 \times \sin(45^\circ) = 34.65 \text{ N}$$
-   $$F_{\perp} = 5 \text{ kg} \times 9.81 \text{ m/s}^2 \times \cos(45^\circ) = 34.65 \text{ N}$$
+   $$
+   F_{\parallel} = 5 \text{ kg} \times 9.81 \text{ m/s}^2 \times \sin(45^\circ) = 34.65 \text{ N}
+   $$
+   $$
+   F_{\perp} = 5 \text{ kg} \times 9.81 \text{ m/s}^2 \times \cos(45^\circ) = 34.65 \text{ N}
+   $$
 
 2. Calculate the frictional force:
-   $$F_f = \mu F_N = 0.3 \times 34.65 \text{ N} = 10.395 \text{ N}$$
+   $$
+   F_f = \mu F_N = 0.3 \times 34.65 \text{ N} = 10.395 \text{ N}
+   $$
 
 3. Calculate the net force:
-   $$F_{\text{net}} = F_{\parallel} - F_f = 34.65 \text{ N} - 10.395 \text{ N} = 24.255 \text{ N}$$
+   $$
+   F_{\text{net}} = F_{\parallel} - F_f = 34.65 \text{ N} - 10.395 \text{ N} = 24.255 \text{ N}
+   $$
 
 4. Calculate the acceleration:
-   $$a = \frac{F_{\text{net}}}{m} = \frac{24.255 \text{ N}}{5 \text{ kg}} = 4.851 \text{ m/s}^2$$
+   $$
+   a = \frac{F_{\text{net}}}{m} = \frac{24.255 \text{ N}}{5 \text{ kg}} = 4.851 \text{ m/s}^2
+   $$
 
 ### Q2: Two masses, $m_1 = 4 \text{ kg}$ and $m_2 = 6 \text{ kg}$, are connected by a rope over a frictionless pulley. What is the acceleration of the system?
 
@@ -220,83 +296,137 @@ where \( m \) is the mass, \( v \) is the speed, and \( r \) is the radius of th
    - For $m_2$: $m_2 g - T = m_2 a$
 
 2. Solve the system of equations:
-   $$T - 4 \text{ kg} \times 9.81 \text{ m/s}^2 = 4 \text{ kg} \times a$$
-   $$6 \text{ kg} \times 9.81 \text{ m/s}^2 - T = 6 \text{ kg} \times a$$
+   $$
+   T - 4 \text{ kg} \times 9.81 \text{ m/s}^2 = 4 \text{ kg} \times a
+   $$
+   $$
+   6 \text{ kg} \times 9.81 \text{ m/s}^2 - T = 6 \text{ kg} \times a
+   $$
 
 3. Add the two equations to eliminate $T$:
-   $$(6 \text{ kg} \times 9.81 \text{ m/s}^2) - (4 \text{ kg} \times 9.81 \text{ m/s}^2) = (4 \text{ kg} + 6 \text{ kg}) \times a$$
-   $$19.62 \text{ N} = 10 \text{ kg} \times a$$
+   $$
+   (6 \text{ kg} \times 9.81 \text{ m/s}^2) - (4 \text{ kg} \times 9.81 \text{ m/s}^2) = (4 \text{ kg} + 6 \text{ kg}) \times a
+   $$
+   $$
+   19.62 \text{ N} = 10 \text{ kg} \times a
+   $$
 
 4. Solve for $a$:
-   $$a = \frac{19.62 \text{ N}}{10 \text{ kg}} = 1.962 \text{ m/s}^2$$
+   $$
+   a = \frac{19.62 \text{ N}}{10 \text{ kg}} = 1.962 \text{ m/s}^2
+   $$
 
 ### Q3: A 2 kg block is placed on a 30° inclined plane with a coefficient of friction of 0.25. What is the acceleration of the block?
 **A3**:
 1. Calculate the parallel and perpendicular components of the weight:
-   $$F_{\parallel} = 2 \text{ kg} \times 9.81 \text{ m/s}^2 \times \sin(30^\circ) = 9.81 \text{ N}$$
-   $$F_{\perp} = 2 \text{ kg} \times 9.81 \text{ m/s}^2 \times \cos(30^\circ) = 16.99 \text{ N}$$
+   $$
+   F_{\parallel} = 2 \text{ kg} \times 9.81 \text{ m/s}^2 \times \sin(30^\circ) = 9.81 \text{ N}
+   $$
+   $$
+   F_{\perp} = 2 \text{ kg} \times 9.81 \text{ m/s}^2 \times \cos(30^\circ) = 16.99 \text{ N}
+   $$
 
 2. Calculate the frictional force:
-   $$F_f = \mu F_N = 0.25 \times 16.99 \text{ N} = 4.25 \text{ N}$$
+   $$
+   F_f = \mu F_N = 0.25 \times 16.99 \text{ N} = 4.25 \text{ N}
+   $$
 
 3. Calculate the net force:
-   $$F_{\text{net}} = F_{\parallel} - F_f = 9.81 \text{ N} - 4.25 \text{ N} = 5.56 \text{ N}$$
+   $$
+   F_{\text{net}} = F_{\parallel} - F_f = 9.81 \text{ N} - 4.25 \text{ N} = 5.56 \text{ N}
+   $$
 
 4. Calculate the acceleration:
-   $$a = \frac{F_{\text{net}}}{m} = \frac{5.56 \text{ N}}{2 \text{ kg}} = 2.78 \text{ m/s}^2$$
+   $$
+   a = \frac{F_{\text{net}}}{m} = \frac{5.56 \text{ N}}{2 \text{ kg}} = 2.78 \text{ m/s}^2
+   $$
 
 ### Q5: A 5 kg object is tied to a string and swung in a vertical circle of radius 2 meters at a speed of 6 m/s. What is the tension in the string at the bottom of the circle?
 **A5**:
 1. At the bottom of the circle, the tension and the weight of the object both act upward, providing the centripetal force:
-   $$T - m g = \frac{m v^2}{r}$$
+   $$
+   T - m g = \frac{m v^2}{r}
+   $$
 
 2. Solve for $T$:
-   $$T = m g + \frac{m v^2}{r} = 5 \text{ kg} \times 9.81 \text{ m/s}^2 + \frac{5 \text{ kg} \times (6 \text{ m/s})^2}{2 \text{ m}}$$
-   $$T = 49.05 \text{ N} + 90 \text{ N} = 139.05 \text{ N}$$
+   $$
+   T = m g + \frac{m v^2}{r} = 5 \text{ kg} \times 9.81 \text{ m/s}^2 + \frac{5 \text{ kg} \times (6 \text{ m/s})^2}{2 \text{ m}}
+   $$
+   $$
+   T = 49.05 \text{ N} + 90 \text{ N} = 139.05 \text{ N}
+   $$
 
 ### Q6: A 10 kg block is placed on a horizontal surface with a coefficient of friction of 0.3. If a horizontal force of 50 N is applied, what is the acceleration of the block?
 **A6**:
 1. Calculate the frictional force:
-   $$F_f = \mu F_N = 0.3 \times 10 \text{ kg} \times 9.81 \text{ m/s}^2 = 29.43 \text{ N}$$
+   $$
+   F_f = \mu F_N = 0.3 \times 10 \text{ kg} \times 9.81 \text{ m/s}^2 = 29.43 \text{ N}
+   $$
 
 2. Calculate the net force:
-   $$F_{\text{net}} = F_{\text{applied}} - F_f = 50 \text{ N} - 29.43 \text{ N} = 20.57 \text{ N}$$
+   $$
+   F_{\text{net}} = F_{\text{applied}} - F_f = 50 \text{ N} - 29.43 \text{ N} = 20.57 \text{ N}
+   $$
 
 3. Calculate the acceleration:
-   $$a = \frac{F_{\text{net}}}{m} = \frac{20.57 \text{ N}}{10 \text{ kg}} = 2.057 \text{ m/s}^2$$
+   $$
+   a = \frac{F_{\text{net}}}{m} = \frac{20.57 \text{ N}}{10 \text{ kg}} = 2.057 \text{ m/s}^2
+   $$
 
 ### Q7: A 2 kg object is tied to a string and swung in a horizontal circle of radius 1.5 meters at a speed of 4 m/s. What is the tension in the string?
 **A7**:
 1. Calculate the centripetal force:
-   $$F_c = \frac{m v^2}{r} = \frac{2 \text{ kg} \times (4 \text{ m/s})^2}{1.5 \text{ m}} = 21.33 \text{ N}$$
+   $$
+   F_c = \frac{m v^2}{r} = \frac{2 \text{ kg} \times (4 \text{ m/s})^2}{1.5 \text{ m}} = 21.33 \text{ N}
+   $$
 
 2. The tension in the string provides the centripetal force:
-   $$T = F_c = 21.33 \text{ N}$$
+   $$
+   T = F_c = 21.33 \text{ N}
+   $$
 
 ### Q8: A 15 kg object is hanging from a rope. If the rope can withstand a maximum tension of 200 N, what is the maximum acceleration the object can have without breaking the rope?
 **A8**:
 1. The maximum tension occurs when the object is accelerating upward:
-   $$T_{\text{max}} = m g + m a$$
+   $$
+   T_{\text{max}} = m g + m a
+   $$
 
 2. Solve for $a$:
-   $$200 \text{ N} = 15 \text{ kg} \times 9.81 \text{ m/s}^2 + 15 \text{ kg} \times a$$
-   $$200 \text{ N} = 147.15 \text{ N} + 15 \text{ kg} \times a$$
-   $$a = \frac{200 \text{ N} - 147.15 \text{ N}}{15 \text{ kg}} = 3.523 \text{ m/s}^2$$
+   $$
+   200 \text{ N} = 15 \text{ kg} \times 9.81 \text{ m/s}^2 + 15 \text{ kg} \times a
+   $$
+   $$
+   200 \text{ N} = 147.15 \text{ N} + 15 \text{ kg} \times a
+   $$
+   $$
+   a = \frac{200 \text{ N} - 147.15 \text{ N}}{15 \text{ kg}} = 3.523 \text{ m/s}^2
+   $$
 
 ### Q9: A 3 kg block is placed on a 20° inclined plane with a coefficient of friction of 0.15. What is the acceleration of the block?
 **A9**:
 1. Calculate the parallel and perpendicular components of the weight:
-   $$F_{\parallel} = 3 \text{ kg} \times 9.81 \text{ m/s}^2 \times \sin(20^\circ) = 10.05 \text{ N}$$
-   $$F_{\perp} = 3 \text{ kg} \times 9.81 \text{ m/s}^2 \times \cos(20^\circ) = 27.65 \text{ N}$$
+   $$
+   F_{\parallel} = 3 \text{ kg} \times 9.81 \text{ m/s}^2 \times \sin(20^\circ) = 10.05 \text{ N}
+   $$
+   $$
+   F_{\perp} = 3 \text{ kg} \times 9.81 \text{ m/s}^2 \times \cos(20^\circ) = 27.65 \text{ N}
+   $$
 
 2. Calculate the frictional force:
-   $$F_f = \mu F_N = 0.15 \times 27.65 \text{ N} = 4.15 \text{ N}$$
+   $$
+   F_f = \mu F_N = 0.15 \times 27.65 \text{ N} = 4.15 \text{ N}
+   $$
 
 3. Calculate the net force:
-   $$F_{\text{net}} = F_{\parallel} - F_f = 10.05 \text{ N} - 4.15 \text{ N} = 5.90 \text{ N}$$
+   $$
+   F_{\text{net}} = F_{\parallel} - F_f = 10.05 \text{ N} - 4.15 \text{ N} = 5.90 \text{ N}
+   $$
 
 4. Calculate the acceleration:
-   $$a = \frac{F_{\text{net}}}{m} = \frac{5.90 \text{ N}}{3 \text{ kg}} = 1.967 \text{ m/s}^2$$
+   $$
+   a = \frac{F_{\text{net}}}{m} = \frac{5.90 \text{ N}}{3 \text{ kg}} = 1.967 \text{ m/s}^2
+   $$
 
 ### Q10: Two masses, \( m_1 = 4 \text{ kg} \) and \( m_2 = 8 \text{ kg} \), are connected by a rope over a frictionless pulley. What is the acceleration of the system?
 **A10**:
@@ -305,15 +435,25 @@ where \( m \) is the mass, \( v \) is the speed, and \( r \) is the radius of th
    - For \( m_2 \): \( m_2 g - T = m_2 a \)
 
 2. Solve the system of equations:
-   $$T - 4 \text{ kg} \times 9.81 \text{ m/s}^2 = 4 \text{ kg} \times a$$
-   $$8 \text{ kg} \times 9.81 \text{ m/s}^2 - T = 8 \text{ kg} \times a$$
+   $$
+   T - 4 \text{ kg} \times 9.81 \text{ m/s}^2 = 4 \text{ kg} \times a
+   $$
+   $$
+   8 \text{ kg} \times 9.81 \text{ m/s}^2 - T = 8 \text{ kg} \times a
+   $$
 
 3. Add the two equations to eliminate \( T \):
-   $$(8 \text{ kg} \times 9.81 \text{ m/s}^2) - (4 \text{ kg} \times 9.81 \text{ m/s}^2) = (4 \text{ kg} + 8 \text{ kg}) \times a$$
-   $$39.24 \text{ N} = 12 \text{ kg} \times a$$
+   $$
+   (8 \text{ kg} \times 9.81 \text{ m/s}^2) - (4 \text{ kg} \times 9.81 \text{ m/s}^2) = (4 \text{ kg} + 8 \text{ kg}) \times a
+   $$
+   $$
+   39.24 \text{ N} = 12 \text{ kg} \times a
+   $$
 
 4. Solve for \( a \):
-   $$a = \frac{39.24 \text{ N}}{12 \text{ kg}} = 3.27 \text{ m/s}^2$$
+   $$
+   a = \frac{39.24 \text{ N}}{12 \text{ kg}} = 3.27 \text{ m/s}^2
+   $$
 
 ---
 

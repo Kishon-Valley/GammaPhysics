@@ -428,11 +428,15 @@ $$
 Two fundamental properties characterize gravitational fields:
 
 1. The field is conservative, meaning its curl vanishes:
-   $$\nabla \times \vec{g} = 0$$
+   $$
+   \nabla \times \vec{g} = 0
+   $$
    This property ensures that gravitational work is path-independent.
 
 2. The field's divergence connects to mass distribution through Gauss's law:
-   $$\nabla\cdot\vec{g} = -4\pi G\rho$$
+   $$
+   \nabla\cdot\vec{g} = -4\pi G\rho
+   $$
    This equation relates the field's spreading to the local mass density.
 
 #### Potential Theory and Applications
@@ -494,7 +498,9 @@ Calculate the gravitational force between Earth (M = 5.97 × 10²⁴ kg) and Mar
 Using $F = G\frac{m_1m_2}{r^2}$:
 1. Convert distance to meters: r = 5.4 × 10¹⁰ m
 2. Substitute values:
-   $$F = (6.67 × 10^{-11})\frac{(5.97 × 10^{24})(6.42 × 10^{23})}{(5.4 × 10^{10})^2}$$
+   $$
+   F = (6.67 × 10^{-11})\frac{(5.97 × 10^{24})(6.42 × 10^{23})}{(5.4 × 10^{10})^2}
+   $$
 3. Result: F ≈ 8.2 × 10¹⁷ N
 
 **Problem 2: Field Strength Variation**
@@ -515,7 +521,9 @@ Three masses of 1 kg each are placed at the vertices of an equilateral triangle 
 *Solution:*
 1. Due to symmetry, horizontal components cancel
 2. Only vertical component remains:
-   $$g_y = -3G\frac{m}{h^2}\cos\theta$$
+   $$
+   g_y = -3G\frac{m}{h^2}\cos\theta
+   $$
    where h is height to vertex and θ = 30°
 3. Result: $g_y ≈ -1.73 × 10^{-11}$ N/kg
 
@@ -525,7 +533,9 @@ A satellite of mass 200 kg moves from an orbit of radius 8000 km to 9000 km abov
 *Solution:*
 1. $\Delta U = GMm(\frac{1}{r_1} - \frac{1}{r_2})$
 2. Substitute values:
-   $$\Delta U = (6.67 × 10^{-11})(5.97 × 10^{24})(200)(\frac{1}{8 × 10^6} - \frac{1}{9 × 10^6})$$
+   $$
+   \Delta U = (6.67 × 10^{-11})(5.97 × 10^{24})(200)(\frac{1}{8 × 10^6} - \frac{1}{9 × 10^6})
+   $$
 3. Result: ΔU ≈ 1.11 × 10⁹ J
 
 #### Orbital Mechanics
@@ -536,7 +546,9 @@ Calculate the altitude of a geosynchronous orbit above Earth's surface.
 *Solution:*
 1. Use $T = 2\pi\sqrt{\frac{r^3}{GM}}$ with T = 24 hours
 2. Solve for r:
-   $$r = \sqrt[3]{\frac{GMT^2}{4\pi^2}}$$
+   $$
+   r = \sqrt[3]{\frac{GMT^2}{4\pi^2}}
+   $$
 3. Substitute values and subtract Earth's radius
 4. Result: h ≈ 35,786 km
 
@@ -547,7 +559,9 @@ Calculate the escape velocity from a neutron star of mass 2.8 solar masses and r
 1. Use $v_{escape} = \sqrt{\frac{2GM}{r}}$
 2. Convert solar mass to kg: M = 2.8 × (1.989 × 10³⁰) kg
 3. Substitute values:
-   $$v_{escape} = \sqrt{\frac{2(6.67 × 10^{-11})(2.8 × 1.989 × 10^{30})}{20,000}}$$
+   $$
+   v_{escape} = \sqrt{\frac{2(6.67 × 10^{-11})(2.8 × 1.989 × 10^{30})}{20,000}}
+   $$
 4. Result: v ≈ 1.82 × 10⁸ m/s (about 0.61c)
 
 #### Advanced Problems
@@ -559,9 +573,13 @@ A spherical shell of mass M and radius R has a small hole drilled through its ce
 1. Inside shell: no gravitational force
 2. Outside shell: force as if mass at center
 3. Use conservation of energy:
-   $$\frac{1}{2}mv^2 = \frac{GMm}{R}$$
+   $$
+   \frac{1}{2}mv^2 = \frac{GMm}{R}
+   $$
 4. Solve for v:
-   $$v = \sqrt{\frac{2GM}{R}}$$
+   $$
+   v = \sqrt{\frac{2GM}{R}}
+   $$
    (Same as escape velocity!)
 
 **Problem 8: Tidal Forces**
@@ -569,9 +587,13 @@ Calculate the difference in gravitational acceleration between Earth's center an
 
 *Solution:*
 1. Use tidal force equation:
-   $$\Delta g = \frac{2GMR}{r^3}$$
+   $$
+   \Delta g = \frac{2GMR}{r^3}
+   $$
 2. Substitute values:
-   $$\Delta g = \frac{2(6.67 × 10^{-11})(7.34 × 10^{22})(6.37 × 10^6)}{(3.84 × 10^8)^3}$$
+   $$
+   \Delta g = \frac{2(6.67 × 10^{-11})(7.34 × 10^{22})(6.37 × 10^6)}{(3.84 × 10^8)^3}
+   $$
 3. Result: Δg ≈ 1.1 × 10⁻⁶ m/s²
 
 **Problem 9: Gravitational Binding Energy**
@@ -579,9 +601,13 @@ Calculate the gravitational binding energy of Earth assuming uniform density. Co
 
 *Solution:*
 1. Binding energy:
-   $$U_{bind} = \frac{3GM^2}{5R}$$
+   $$
+   U_{bind} = \frac{3GM^2}{5R}
+   $$
 2. Substitute Earth's values:
-   $$U_{bind} = \frac{3(6.67 × 10^{-11})(5.97 × 10^{24})^2}{5(6.37 × 10^6)}$$
+   $$
+   U_{bind} = \frac{3(6.67 × 10^{-11})(5.97 × 10^{24})^2}{5(6.37 × 10^6)}
+   $$
 3. Result: U ≈ 2.24 × 10³² J
 4. Compare to rotational KE: $\frac{1}{2}I\omega^2 ≈ 2.58 × 10²⁹ J$
 
@@ -590,8 +616,12 @@ Three equal masses of 1 kg each are placed at the vertices of an equilateral tri
 
 *Solution:*
 1. Total potential energy is sum of three pair interactions:
-   $$U_{total} = -G\frac{m^2}{a}(3)$$
+   $$
+   U_{total} = -G\frac{m^2}{a}(3)
+   $$
    where a is the side length
 2. Substitute values:
-   $$U_{total} = -(6.67 × 10^{-11})(3)\frac{1}{1}$$
+   $$
+   U_{total} = -(6.67 × 10^{-11})(3)\frac{1}{1}
+   $$
 3. Result: U ≈ -2.00 × 10⁻¹⁰ J

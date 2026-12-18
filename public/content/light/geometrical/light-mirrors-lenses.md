@@ -274,16 +274,26 @@ c) The percentage of focal length represented by a 0.1mm spherical aberration bl
 
 **Solution**:
 a) Using the mirror equation:
-   $$\frac{1}{f} = \frac{1}{d_o} + \frac{1}{d_i}$$
-   $$\frac{1}{2.0} = \frac{1}{d_o} + \frac{1}{2.4}$$
-   $$d_o = 12.0 \text{ meters}$$
+   $$
+   \frac{1}{f} = \frac{1}{d_o} + \frac{1}{d_i}
+   $$
+   $$
+   \frac{1}{2.0} = \frac{1}{d_o} + \frac{1}{2.4}
+   $$
+   $$
+   d_o = 12.0 \text{ meters}
+   $$
 
 b) Magnification:
-   $$m = -\frac{d_i}{d_o} = -\frac{2.4}{12.0} = -0.2$$
+   $$
+   m = -\frac{d_i}{d_o} = -\frac{2.4}{12.0} = -0.2
+   $$
    The negative sign indicates an inverted image with 1/5 the linear dimensions of the object.
 
 c) Blur percentage:
-   $$\text{Percentage} = \frac{0.1 \text{ mm}}{2000 \text{ mm}} \times 100\% = 0.005\%$$
+   $$
+   \text{Percentage} = \frac{0.1 \text{ mm}}{2000 \text{ mm}} \times 100\% = 0.005\%
+   $$
 
 #### Problem 2: Chromatic Aberration Analysis
 A lens designer is working on a high-end camera lens that needs to minimize both spherical and chromatic aberration.
@@ -294,21 +304,31 @@ b) Design a two-element achromatic doublet using crown glass ($n_1 = 1.52$, $V_1
 
 **Solution**:
 a) Entrance pupil diameter:
-   $$\text{Diameter} = \frac{\text{focal length}}{f\text{-number}} = \frac{100 \text{ mm}}{2.0} = 50 \text{ mm}$$
+   $$
+   \text{Diameter} = \frac{\text{focal length}}{f\text{-number}} = \frac{100 \text{ mm}}{2.0} = 50 \text{ mm}
+   $$
 
 b) For an achromatic doublet, two conditions must be satisfied:
    1. The net optical power equals the design value
    2. The chromatic aberration is minimized
    
    These conditions yield the equations:
-   $$\phi_1 + \phi_2 = \frac{1}{100}$$
-   $$\frac{\phi_1}{V_1} + \frac{\phi_2}{V_2} = 0$$
+   $$
+   \phi_1 + \phi_2 = \frac{1}{100}
+   $$
+   $$
+   \frac{\phi_1}{V_1} + \frac{\phi_2}{V_2} = 0
+   $$
    
    where $\phi$ represents optical power (reciprocal of focal length).
    
    Solving these equations:
-   $$\phi_1 = \frac{V_1}{V_1 - V_2} \cdot \frac{1}{100} = \frac{59.5}{59.5 - 36.3} \cdot \frac{1}{100} = 0.0162 \text{ mm}^{-1}$$
-   $$\phi_2 = -\frac{V_2}{V_1 - V_2} \cdot \frac{1}{100} = -\frac{36.3}{59.5 - 36.3} \cdot \frac{1}{100} = -0.0062 \text{ mm}^{-1}$$
+   $$
+   \phi_1 = \frac{V_1}{V_1 - V_2} \cdot \frac{1}{100} = \frac{59.5}{59.5 - 36.3} \cdot \frac{1}{100} = 0.0162 \text{ mm}^{-1}
+   $$
+   $$
+   \phi_2 = -\frac{V_2}{V_1 - V_2} \cdot \frac{1}{100} = -\frac{36.3}{59.5 - 36.3} \cdot \frac{1}{100} = -0.0062 \text{ mm}^{-1}
+   $$
 
    This combination minimizes chromatic aberration because:
    - The crown glass element (positive power) has low dispersion (high V-number)
@@ -325,17 +345,27 @@ c) The magnification of the image
 
 **Solution**:
 a) For a convex mirror:
-   $$f = -\frac{R}{2} = -\frac{2.0 \text{ m}}{2} = -1.0 \text{ m}$$
+   $$
+   f = -\frac{R}{2} = -\frac{2.0 \text{ m}}{2} = -1.0 \text{ m}
+   $$
 
 b) Using the mirror equation:
-   $$\frac{1}{f} = \frac{1}{d_o} + \frac{1}{d_i}$$
-   $$\frac{1}{-1.0} = \frac{1}{3.0} + \frac{1}{d_i}$$
-   $$d_i = -0.75 \text{ m}$$
+   $$
+   \frac{1}{f} = \frac{1}{d_o} + \frac{1}{d_i}
+   $$
+   $$
+   \frac{1}{-1.0} = \frac{1}{3.0} + \frac{1}{d_i}
+   $$
+   $$
+   d_i = -0.75 \text{ m}
+   $$
    
    The negative image distance indicates a virtual image located 0.75 meters behind the mirror.
 
 c) Magnification:
-   $$m = -\frac{d_i}{d_o} = -\frac{-0.75 \text{ m}}{3.0 \text{ m}} = 0.25$$
+   $$
+   m = -\frac{d_i}{d_o} = -\frac{-0.75 \text{ m}}{3.0 \text{ m}} = 0.25
+   $$
    
    The positive magnification indicates an upright image with 1/4 the linear dimensions of the object.
 

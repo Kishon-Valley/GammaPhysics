@@ -26,15 +26,21 @@ For a particle with energy E < V₀ incident from the left, we need to solve the
 
 **Region I (x < 0):**
 
-$$\frac{d^2\psi_I}{dx^2} + k^2\psi_I = 0$$
+$$
+\frac{d^2\psi_I}{dx^2} + k^2\psi_I = 0
+$$
 
 **Region II (0 ≤ x ≤ a):**
 
-$$\frac{d^2\psi_{II}}{dx^2} - \kappa^2\psi_{II} = 0$$
+$$
+\frac{d^2\psi_{II}}{dx^2} - \kappa^2\psi_{II} = 0
+$$
 
 **Region III (x > a):**
 
-$$\frac{d^2\psi_{III}}{dx^2} + k^2\psi_{III} = 0$$
+$$
+\frac{d^2\psi_{III}}{dx^2} + k^2\psi_{III} = 0
+$$
 
 Where we've defined $k = \sqrt{\frac{2mE}{\hbar^2}}$ as the wave number in regions I and III, and $\kappa = \sqrt{\frac{2m(V_0-E)}{\hbar^2}}$ as the decay constant in region II.
 
@@ -43,17 +49,23 @@ Where we've defined $k = \sqrt{\frac{2mE}{\hbar^2}}$ as the wave number in regio
 The general solutions to these differential equations are:
 
 **Region I:**
-$$\psi_I(x) = Ae^{ikx} + Be^{-ikx}$$
+$$
+\psi_I(x) = Ae^{ikx} + Be^{-ikx}
+$$
 
 This represents a superposition of an incident wave traveling to the right (amplitude A) and a reflected wave traveling to the left (amplitude B).
 
 **Region II:**
-$$\psi_{II}(x) = Ce^{\kappa x} + De^{-\kappa x}$$
+$$
+\psi_{II}(x) = Ce^{\kappa x} + De^{-\kappa x}
+$$
 
 Inside the barrier, the wave function is a combination of exponentially growing and decaying terms. For thick barriers, the growing term (C) must be very small to maintain physical reasonableness.
 
 **Region III:**
-$$\psi_{III}(x) = Fe^{ikx}$$
+$$
+\psi_{III}(x) = Fe^{ikx}
+$$
 
 Beyond the barrier, we have only a transmitted wave moving to the right (amplitude F), as there is no source of waves from the right side.
 
@@ -63,15 +75,21 @@ The coefficients A, B, C, D, and F are determined by applying the boundary condi
 
 The transmission coefficient T represents the probability that an incident particle will tunnel through the barrier. It is defined as the ratio of the transmitted probability current to the incident probability current:
 
-$$T = \frac{|F|^2}{|A|^2}$$
+$$
+T = \frac{|F|^2}{|A|^2}
+$$
 
 By solving the system of equations from the boundary conditions, we obtain:
 
-$$T = \frac{1}{1 + \frac{V_0^2\sinh^2(\kappa a)}{4E(V_0-E)}}$$
+$$
+T = \frac{1}{1 + \frac{V_0^2\sinh^2(\kappa a)}{4E(V_0-E)}}
+$$
 
 For a thick or high barrier where $\kappa a \gg 1$, this expression simplifies to:
 
-$$T \approx 16\frac{E}{V_0}\left(1-\frac{E}{V_0}\right)e^{-2\kappa a}$$
+$$
+T \approx 16\frac{E}{V_0}\left(1-\frac{E}{V_0}\right)e^{-2\kappa a}
+$$
 
 This result reveals several important features of quantum tunneling:
 
@@ -103,13 +121,17 @@ Alpha decay in radioactive nuclei is a classic example of quantum tunneling. The
 
 The decay rate $\lambda$ is given by:
 
-$$\lambda = f \cdot P$$
+$$
+\lambda = f \cdot P
+$$
 
 Where $f$ is the frequency at which the alpha particle strikes the barrier, and $P$ is the tunneling probability.
 
 The Geiger-Nuttall law, which relates the decay constant to the energy of emitted alpha particles, is a direct consequence of tunneling:
 
-$$\ln(\lambda) = A + B\frac{Z}{\sqrt{E_\alpha}}$$
+$$
+\ln(\lambda) = A + B\frac{Z}{\sqrt{E_\alpha}}
+$$
 
 Where Z is the atomic number of the daughter nucleus and E_α is the energy of the alpha particle. This relationship was empirically discovered before quantum mechanics but is perfectly explained by tunneling theory.
 
@@ -119,7 +141,9 @@ STM uses quantum tunneling to image surfaces at the atomic level. A sharp conduc
 
 The tunneling current $I$ is proportional to:
 
-$$I \propto e^{-2\kappa d}$$
+$$
+I \propto e^{-2\kappa d}
+$$
 
 Where $d$ is the distance between the tip and surface and $\kappa = \sqrt{\frac{2m\phi}{\hbar^2}}$, with $\phi$ being the effective barrier height (related to the work function of the materials).
 
@@ -171,7 +195,9 @@ For barriers with arbitrary shapes, the Wentzel-Kramers-Brillouin (WKB) approxim
 
 The transmission coefficient is approximately:
 
-$$T \approx \exp\left(-\frac{2}{\hbar}\int_{x_1}^{x_2} \sqrt{2m(V(x)-E)} \, dx\right)$$
+$$
+T \approx \exp\left(-\frac{2}{\hbar}\int_{x_1}^{x_2} \sqrt{2m(V(x)-E)} \, dx\right)
+$$
 
 Where $x_1$ and $x_2$ are the classical turning points where $V(x) = E$.
 
@@ -190,7 +216,9 @@ When a particle encounters a double barrier structure with a well in between, re
 
 The transmission coefficient for a symmetric double barrier structure can be approximated as:
 
-$$T(E) = \frac{T_0^2}{(1-R_0)^2 + 4R_0\sin^2(kL + \phi)}$$
+$$
+T(E) = \frac{T_0^2}{(1-R_0)^2 + 4R_0\sin^2(kL + \phi)}
+$$
 
 Where $T_0$ is the transmission coefficient for a single barrier, $R_0 = 1-T_0$ is the reflection coefficient, $k = \sqrt{2mE}/\hbar$ is the wave number in the well, $L$ is the well width, and $\phi$ is a phase factor.
 
@@ -204,7 +232,9 @@ In three dimensions, tunneling becomes more complex. The transmission probabilit
 
 For a particle incident at angle $\theta$ to the normal of a planar barrier, the transmission coefficient becomes:
 
-$$T(\theta) \approx T(0) \exp\left(-2\kappa a \left(\frac{1}{\cos\theta} - 1\right)\right)$$
+$$
+T(\theta) \approx T(0) \exp\left(-2\kappa a \left(\frac{1}{\cos\theta} - 1\right)\right)
+$$
 
 Where $T(0)$ is the transmission coefficient at normal incidence. This angular dependence creates directional filtering effects in tunneling.
 

@@ -18,19 +18,25 @@ The transition from classical to quantum electromagnetism requires a fundamental
 
 The canonical quantization procedure begins with the classical Hamiltonian for the electromagnetic field, expressed in terms of normal modes. Each mode, characterized by its wavevector $\mathbf{k}$ and polarization $\lambda$, behaves as an independent harmonic oscillator. Quantization proceeds by promoting the classical field amplitudes and their conjugate momenta to operators that satisfy commutation relations:
 
-$$[\hat{A}_i(\mathbf{x}), \hat{\Pi}_j(\mathbf{x}')] = i\hbar\delta_{ij}\delta^{(3)}(\mathbf{x}-\mathbf{x}')$$
+$$
+[\hat{A}_i(\mathbf{x}), \hat{\Pi}_j(\mathbf{x}')] = i\hbar\delta_{ij}\delta^{(3)}(\mathbf{x}-\mathbf{x}')
+$$
 
 where $\hat{A}_i$ represents the vector potential operator and $\hat{\Pi}_j$ its conjugate momentum. These operators can be expressed in terms of creation and annihilation operators, which add or remove photons from specific field modes.
 
 The mathematical framework for quantizing the electromagnetic field involves expressing it in terms of these creation and annihilation operators. The quantized electromagnetic four-potential can be written as:
 
-$$\hat{A}_{\mu}(x) = \sum_{\lambda=1,2} \int \frac{d^3p}{(2\pi)^3} \frac{1}{\sqrt{2E_p}} \left[ \hat{a}_{\mathbf{p},\lambda} \epsilon_{\mu}(\mathbf{p},\lambda) e^{-ip \cdot x} + \hat{a}^\dagger_{\mathbf{p},\lambda} \epsilon^*_{\mu}(\mathbf{p},\lambda) e^{ip \cdot x} \right]$$
+$$
+\hat{A}_{\mu}(x) = \sum_{\lambda=1,2} \int \frac{d^3p}{(2\pi)^3} \frac{1}{\sqrt{2E_p}} \left[ \hat{a}_{\mathbf{p},\lambda} \epsilon_{\mu}(\mathbf{p},\lambda) e^{-ip \cdot x} + \hat{a}^\dagger_{\mathbf{p},\lambda} \epsilon^*_{\mu}(\mathbf{p},\lambda) e^{ip \cdot x} \right]
+$$
 
 where $\hat{a}_{\mathbf{p},\lambda}$ and $\hat{a}^\dagger_{\mathbf{p},\lambda}$ are the annihilation and creation operators, respectively, and $\epsilon_{\mu}(\mathbf{p},\lambda)$ represents the polarization vectors. This formulation allows us to describe the electromagnetic field as a collection of quantum harmonic oscillators, each corresponding to a particular mode of the field.
 
 The energy of the quantized electromagnetic field takes the form:
 
-$$\hat{H} = \sum_{\mathbf{k},\lambda} \hbar\omega_{\mathbf{k}} \left(\hat{a}^\dagger_{\mathbf{k},\lambda}\hat{a}_{\mathbf{k},\lambda} + \frac{1}{2}\right)$$
+$$
+\hat{H} = \sum_{\mathbf{k},\lambda} \hbar\omega_{\mathbf{k}} \left(\hat{a}^\dagger_{\mathbf{k},\lambda}\hat{a}_{\mathbf{k},\lambda} + \frac{1}{2}\right)
+$$
 
 This expression reveals two key features: first, the energy comes in discrete units of $\hbar\omega_{\mathbf{k}}$, corresponding to the addition or removal of photons; second, even the vacuum state (with no photons) possesses a non-zero energy, the zero-point energy $\frac{1}{2}\hbar\omega_{\mathbf{k}}$ per mode.
 
@@ -44,7 +50,9 @@ The concept of vacuum energy fundamentally challenges our classical notion of em
 
 The vacuum energy density can be formally expressed as an integral over all possible modes:
 
-$$\rho_{vac} = \int_0^{\Lambda} \frac{d^3k}{(2\pi)^3} \frac{1}{2}\hbar\omega_k$$
+$$
+\rho_{vac} = \int_0^{\Lambda} \frac{d^3k}{(2\pi)^3} \frac{1}{2}\hbar\omega_k
+$$
 
 where $\Lambda$ represents a momentum cutoff. This formulation leads to theoretical challenges, as a naive calculation yields an infinite energy density. Proper renormalization techniques must be applied to extract physically meaningful results.
 
@@ -62,7 +70,9 @@ The concept of vacuum energy has profound implications for cosmology. In the con
 
 The Aharonov-Bohm effect reveals a profound aspect of quantum mechanics: electromagnetic potentials, not just fields, have physical significance. When electrons travel around a solenoid containing a magnetic field, they experience a phase shift even though they never encounter the magnetic field directly. This phase shift is given by:
 
-$$\Delta\phi = \frac{e}{\hbar} \oint \mathbf{A} \cdot d\mathbf{l} = \frac{e}{\hbar} \Phi_B$$
+$$
+\Delta\phi = \frac{e}{\hbar} \oint \mathbf{A} \cdot d\mathbf{l} = \frac{e}{\hbar} \Phi_B
+$$
 
 where $\Phi_B$ is the magnetic flux through the solenoid. This effect demonstrates that the electromagnetic potential $\mathbf{A}$ is not merely a mathematical convenience but has observable consequences in quantum mechanics. The Aharonov-Bohm effect has been experimentally verified and has implications for our understanding of gauge theories.
 
@@ -70,7 +80,9 @@ where $\Phi_B$ is the magnetic flux through the solenoid. This effect demonstrat
 
 The quantum Hall effect occurs in two-dimensional electron systems subjected to strong magnetic fields at low temperatures. Under these conditions, the Hall conductivity becomes quantized in either integer or fractional multiples of $\frac{e^2}{h}$:
 
-$$\sigma_{xy} = \nu \frac{e^2}{h}$$
+$$
+\sigma_{xy} = \nu \frac{e^2}{h}
+$$
 
 When $\nu$ is an integer, we observe the integer quantum Hall effect, while fractional values of $\nu$ correspond to the fractional quantum Hall effect. The latter requires electron-electron interactions and leads to the formation of composite particles. The quantum Hall effect has applications in metrology, providing a precise standard for electrical resistance, and has deepened our understanding of topological phases of matter.
 
@@ -80,7 +92,9 @@ When $\nu$ is an integer, we observe the integer quantum Hall effect, while frac
 
 Quantum electrodynamics calculations employ Feynman diagrams as a powerful visual and computational tool to represent particle interactions. These diagrams encode the mathematical expressions for calculating scattering amplitudes. The fundamental theory is based on the QED Lagrangian density:
 
-$$\mathcal{L} = -\frac{1}{4}F_{\mu\nu}F^{\mu\nu} + \bar{\psi}(i\gamma^\mu D_\mu - m)\psi$$
+$$
+\mathcal{L} = -\frac{1}{4}F_{\mu\nu}F^{\mu\nu} + \bar{\psi}(i\gamma^\mu D_\mu - m)\psi
+$$
 
 Here, $F_{\mu\nu} = \partial_\mu A_\nu - \partial_\nu A_\mu$ is the electromagnetic field tensor, $\psi$ represents the electron field, and $D_\mu = \partial_\mu + ieA_\mu$ is the covariant derivative. This Lagrangian incorporates both the free electromagnetic field and its interaction with charged particles.
 
@@ -100,7 +114,9 @@ Quantum optics examines the statistical properties of photons in various light s
 
 The statistical properties of light can be characterized by correlation functions. The second-order correlation function, which describes intensity correlations, is given by:
 
-$$g^{(2)}(\tau) = \frac{\langle \hat{a}^\dagger(t)\hat{a}^\dagger(t+\tau)\hat{a}(t+\tau)\hat{a}(t) \rangle}{\langle \hat{a}^\dagger(t)\hat{a}(t) \rangle^2}$$
+$$
+g^{(2)}(\tau) = \frac{\langle \hat{a}^\dagger(t)\hat{a}^\dagger(t+\tau)\hat{a}(t+\tau)\hat{a}(t) \rangle}{\langle \hat{a}^\dagger(t)\hat{a}(t) \rangle^2}
+$$
 
 This function distinguishes between classical and non-classical light. For classical light, $g^{(2)}(0) \geq 1$, while non-classical light can exhibit $g^{(2)}(0) < 1$, a property known as photon antibunching.
 
@@ -108,7 +124,9 @@ This function distinguishes between classical and non-classical light. For class
 
 Entanglement, a uniquely quantum phenomenon, manifests in electromagnetic fields through correlated photon pairs. A polarization-entangled photon pair can be described by the state:
 
-$$|\Psi\rangle = \frac{1}{\sqrt{2}}(|H\rangle_1|V\rangle_2 - |V\rangle_1|H\rangle_2)$$
+$$
+|\Psi\rangle = \frac{1}{\sqrt{2}}(|H\rangle_1|V\rangle_2 - |V\rangle_1|H\rangle_2)
+$$
 
 where $H$ and $V$ represent horizontal and vertical polarizations. Such entangled states exhibit correlations that cannot be explained by classical physics, as demonstrated by violations of Bell's inequalities. Entangled photons serve as resources for quantum information protocols, including quantum cryptography and teleportation.
 
@@ -118,11 +136,15 @@ The Casimir effect represents a macroscopic manifestation of quantum vacuum fluc
 
 The energy per unit area between the plates is given by:
 
-$$E/A = -\frac{\pi^2\hbar c}{720 d^3}$$
+$$
+E/A = -\frac{\pi^2\hbar c}{720 d^3}
+$$
 
 where $d$ is the distance between the plates. The corresponding force per unit area is:
 
-$$F/A = -\frac{\pi^2\hbar c}{240 d^4}$$
+$$
+F/A = -\frac{\pi^2\hbar c}{240 d^4}
+$$
 
 The Casimir effect has been experimentally verified with high precision and provides direct evidence for the reality of quantum vacuum fluctuations. Beyond its fundamental significance, the effect has implications for nanotechnology, where it can influence the behavior of microelectromechanical systems.
 
@@ -156,7 +178,9 @@ Quantum plasmonics also enables the confinement of electromagnetic energy to vol
 
 The quantization of plasmonic fields follows similar principles to the quantization of the free electromagnetic field, but with the added complexity of the material response. The Hamiltonian for a quantized plasmonic system can be written as:
 
-$$H = \sum_n \hbar\omega_n \left(a_n^\dagger a_n + \frac{1}{2}\right) + H_{int}$$
+$$
+H = \sum_n \hbar\omega_n \left(a_n^\dagger a_n + \frac{1}{2}\right) + H_{int}
+$$
 
 where $a_n^\dagger$ and $a_n$ are creation and annihilation operators for the plasmonic mode $n$, and $H_{int}$ describes the interaction with quantum emitters or other quantum systems.
 
@@ -174,8 +198,12 @@ The understanding and control of quantum effects in electromagnetism have led to
 
 Superconducting circuits can exhibit quantum behavior when cooled to millikelvin temperatures. These circuits incorporate Josephson junctions—thin insulating barriers between two superconductors—which obey the relations:
 
-$$I = I_c \sin(\phi)$$
-$$\frac{d\phi}{dt} = \frac{2e}{\hbar}V$$
+$$
+I = I_c \sin(\phi)
+$$
+$$
+\frac{d\phi}{dt} = \frac{2e}{\hbar}V
+$$
 
 where $I_c$ is the critical current, $\phi$ is the phase difference across the junction, and $V$ is the voltage. By combining Josephson junctions with capacitors and inductors, researchers can create artificial atoms with discrete energy levels. These superconducting qubits form the basis of one approach to quantum computing, offering scalability and strong coupling to electromagnetic fields.
 
@@ -189,7 +217,9 @@ Recent advances in superconducting quantum circuits include the development of e
 
 Cavity quantum electrodynamics studies the interaction between atoms and quantized electromagnetic fields confined in optical cavities. This system is described by the Jaynes-Cummings Hamiltonian:
 
-$$H = \hbar\omega_c a^\dagger a + \frac{1}{2}\hbar\omega_a\sigma_z + \hbar g(a^\dagger\sigma_- + a\sigma_+)$$
+$$
+H = \hbar\omega_c a^\dagger a + \frac{1}{2}\hbar\omega_a\sigma_z + \hbar g(a^\dagger\sigma_- + a\sigma_+)
+$$
 
 where $\omega_c$ is the cavity frequency, $\omega_a$ is the atomic transition frequency, and $g$ is the coupling strength. The terms $a^\dagger$ and $a$ are the creation and annihilation operators for the cavity field, while $\sigma_+$ and $\sigma_-$ are the raising and lowering operators for the atomic state.
 

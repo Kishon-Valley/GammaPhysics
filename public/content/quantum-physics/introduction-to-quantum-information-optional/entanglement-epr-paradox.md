@@ -12,17 +12,23 @@ The mathematical description of entanglement stems from the tensor product struc
 
 For a two-qubit system, the computational basis consists of four states: $|00\rangle$, $|01\rangle$, $|10\rangle$, and $|11\rangle$. A general two-qubit state can be written as:
 
-$$|\psi\rangle = \alpha|00\rangle + \beta|01\rangle + \gamma|10\rangle + \delta|11\rangle$$
+$$
+|\psi\rangle = \alpha|00\rangle + \beta|01\rangle + \gamma|10\rangle + \delta|11\rangle
+$$
 
 where $|\alpha|^2 + |\beta|^2 + |\gamma|^2 + |\delta|^2 = 1$ for normalization.
 
 A state is separable if it can be expressed as a tensor product of individual qubit states:
 
-$$|\psi\rangle = |\phi_A\rangle \otimes |\phi_B\rangle = (a_0|0\rangle + a_1|1\rangle) \otimes (b_0|0\rangle + b_1|1\rangle)$$
+$$
+|\psi\rangle = |\phi_A\rangle \otimes |\phi_B\rangle = (a_0|0\rangle + a_1|1\rangle) \otimes (b_0|0\rangle + b_1|1\rangle)
+$$
 
 Expanding this product yields:
 
-$$|\psi\rangle = a_0b_0|00\rangle + a_0b_1|01\rangle + a_1b_0|10\rangle + a_1b_1|11\rangle$$
+$$
+|\psi\rangle = a_0b_0|00\rangle + a_0b_1|01\rangle + a_1b_0|10\rangle + a_1b_1|11\rangle
+$$
 
 For this state to be separable, the coefficients must satisfy $\alpha\delta = \beta\gamma$. If this condition is not met, the state is entangled.
 
@@ -30,10 +36,18 @@ For this state to be separable, the coefficients must satisfy $\alpha\delta = \b
 
 The maximally entangled two-qubit states, known as Bell states, form a basis for the two-qubit Hilbert space:
 
-$$|\Phi^+\rangle = \frac{1}{\sqrt{2}}(|00\rangle + |11\rangle)$$
-$$|\Phi^-\rangle = \frac{1}{\sqrt{2}}(|00\rangle - |11\rangle)$$
-$$|\Psi^+\rangle = \frac{1}{\sqrt{2}}(|01\rangle + |10\rangle)$$
-$$|\Psi^-\rangle = \frac{1}{\sqrt{2}}(|01\rangle - |10\rangle)$$
+$$
+|\Phi^+\rangle = \frac{1}{\sqrt{2}}(|00\rangle + |11\rangle)
+$$
+$$
+|\Phi^-\rangle = \frac{1}{\sqrt{2}}(|00\rangle - |11\rangle)
+$$
+$$
+|\Psi^+\rangle = \frac{1}{\sqrt{2}}(|01\rangle + |10\rangle)
+$$
+$$
+|\Psi^-\rangle = \frac{1}{\sqrt{2}}(|01\rangle - |10\rangle)
+$$
 
 These states exhibit perfect correlations (or anti-correlations) between measurement outcomes on the two qubits.
 
@@ -51,7 +65,9 @@ The EPR paper focused on position and momentum observables, which are continuous
 
 Consider two spin-1/2 particles prepared in the singlet state:
 
-$$|\Psi^-\rangle = \frac{1}{\sqrt{2}}(|01\rangle - |10\rangle)$$
+$$
+|\Psi^-\rangle = \frac{1}{\sqrt{2}}(|01\rangle - |10\rangle)
+$$
 
 where $|0\rangle$ and $|1\rangle$ represent spin-up and spin-down states along a chosen axis.
 
@@ -74,7 +90,9 @@ The Clauser-Horne-Shimony-Holt (CHSH) inequality provides a testable formulation
 
 The CHSH inequality states that for any local hidden variable theory:
 
-$$|\langle A_1B_1 \rangle + \langle A_1B_2 \rangle + \langle A_2B_1 \rangle - \langle A_2B_2 \rangle| \leq 2$$
+$$
+|\langle A_1B_1 \rangle + \langle A_1B_2 \rangle + \langle A_2B_1 \rangle - \langle A_2B_2 \rangle| \leq 2
+$$
 
 where $\langle A_iB_j \rangle$ represents the expectation value of the product of outcomes.
 

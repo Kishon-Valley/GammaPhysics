@@ -60,7 +60,9 @@ The speed of light in vacuum, denoted by $c$, is precisely 299,792,458 meters pe
 
 Light speed represents more than just the velocity of electromagnetic radiation. It serves as a universal speed limit woven into the fabric of spacetime itself. This cosmic speed limit emerges from the mathematical structure of special relativity, where $c$ appears as a conversion factor between space and time coordinates in the spacetime interval:
 
-$$ ds^2 = c^2dt^2 - (dx^2 + dy^2 + dz^2) $$
+$$
+ds^2 = c^2dt^2 - (dx^2 + dy^2 + dz^2)
+$$
 
 The invariance of this interval under Lorentz transformations leads to several profound consequences:
 
@@ -68,7 +70,9 @@ The invariance of this interval under Lorentz transformations leads to several p
 
 As objects approach the speed of light, they experience several relativistic phenomena. The Lorentz factor $\gamma$, given by:
 
-$$ \gamma = \frac{1}{\sqrt{1-\frac{v^2}{c^2}}} $$
+$$
+\gamma = \frac{1}{\sqrt{1-\frac{v^2}{c^2}}}
+$$
 
 determines the magnitude of these effects. For a massive object moving at velocity $v$:
 
@@ -82,7 +86,9 @@ These equations demonstrate why reaching light speed is impossible for massive o
 
 While $c$ represents light speed in vacuum, electromagnetic waves travel slower in material media. The refractive index $n$ of a medium defines this relationship:
 
-$$ v = \frac{c}{n} $$
+$$
+v = \frac{c}{n}
+$$
 
 The phase velocity may exceed $c$ in certain materials (like in anomalous dispersion regions), but the group velocity - which carries information - always remains less than $c$, preserving causality.
 
@@ -90,7 +96,9 @@ The phase velocity may exceed $c$ in certain materials (like in anomalous disper
 
 Light speed's role as a cosmic speed limit ensures causality in our universe. If information could travel faster than light, it would be possible to send signals to the past, creating causality paradoxes. The light cone, defined by:
 
-$$ r = ct $$
+$$
+r = ct
+$$
 
 separates spacetime into causally connected and disconnected regions. Events outside an observer's light cone cannot influence their present, preserving cause-and-effect relationships.
 
@@ -113,7 +121,9 @@ General Relativity describes gravity as spacetime curvature, where light follows
 
 The Standard Model incorporates $c$ as a fundamental constant in particle interactions, determining the strength of electromagnetic and weak nuclear forces through the fine structure constant:
 
-$$ \alpha = \frac{e^2}{\hbar c} \approx \frac{1}{137} $$
+$$
+\alpha = \frac{e^2}{\hbar c} \approx \frac{1}{137}
+$$
 
 #### Practical Applications
 
@@ -153,7 +163,9 @@ This speed limit also affects our ability to observe and interact with the cosmo
 
 The finite speed of light necessitates modifications to classical mechanics when dealing with high-speed motion. The relativistic momentum of a particle becomes:
 
-$$ p = \frac{mv}{\sqrt{1-\frac{v^2}{c^2}}} $$
+$$
+p = \frac{mv}{\sqrt{1-\frac{v^2}{c^2}}}
+$$
 
 This expression shows how momentum increases non-linearly with velocity, approaching infinity as velocity approaches $c$. This relationship explains why massive objects cannot reach light speed - it would require infinite energy.
 
@@ -221,10 +233,14 @@ b) The total time for a command to reach Voyager 1 and its response to return to
 
 **Solution:**
 a) Time for one-way communication:
-   $$ t = \frac{d}{c} = \frac{23.3 \times 10^9\text{ m}}{3 \times 10^8\text{ m/s}} = 77.7\text{ seconds} \approx 21.6\text{ hours} $$
+   $$
+   t = \frac{d}{c} = \frac{23.3 \times 10^9\text{ m}}{3 \times 10^8\text{ m/s}} = 77.7\text{ seconds} \approx 21.6\text{ hours}
+   $$
 
 b) Round-trip communication time:
-   $$ t_{total} = 2t = 155.4\text{ seconds} \approx 43.2\text{ hours} $$
+   $$
+   t_{total} = 2t = 155.4\text{ seconds} \approx 43.2\text{ hours}
+   $$
 
 #### Problem 2: Relativistic Time Dilation
 ![Simultaneity](/content/images/relativity/simultaneity.svg)
@@ -237,13 +253,19 @@ d) Whether the muon is likely to reach Earth's surface before decaying
 
 **Solution:**
 a) Lorentz factor:
-   $$ γ = \frac{1}{\sqrt{1-\frac{v^2}{c^2}}} = \frac{1}{\sqrt{1-(0.995)^2}} = 10 $$
+   $$
+   γ = \frac{1}{\sqrt{1-\frac{v^2}{c^2}}} = \frac{1}{\sqrt{1-(0.995)^2}} = 10
+   $$
 
 b) Proper time for 60 km travel:
-   $$ t_0 = \frac{d}{v} = \frac{60,000\text{ m}}{0.995 \times 3 \times 10^8\text{ m/s}} = 0.20\text{ μs} $$
+   $$
+   t_0 = \frac{d}{v} = \frac{60,000\text{ m}}{0.995 \times 3 \times 10^8\text{ m/s}} = 0.20\text{ μs}
+   $$
 
 c) Time in Earth's frame:
-   $$ t = γt_0 = 10 \times 0.20\text{ μs} = 2.0\text{ μs} $$
+   $$
+   t = γt_0 = 10 \times 0.20\text{ μs} = 2.0\text{ μs}
+   $$
 
 d) Since the proper time (0.20 μs) is less than the mean lifetime (2.2 μs), most muons will reach the surface before decaying.
 
@@ -257,13 +279,19 @@ c) The time it takes for the entire spacecraft to pass a point on Earth
 
 **Solution:**
 a) Lorentz factor:
-   $$ γ = \frac{1}{\sqrt{1-\frac{v^2}{c^2}}} = \frac{1}{\sqrt{1-0.64}} = \frac{1}{\sqrt{0.36}} \approx 1.67 $$
+   $$
+   γ = \frac{1}{\sqrt{1-\frac{v^2}{c^2}}} = \frac{1}{\sqrt{1-0.64}} = \frac{1}{\sqrt{0.36}} \approx 1.67
+   $$
 
 b) Contracted length:
-   $$ L = \frac{L_0}{γ} = \frac{100\text{ m}}{1.67} \approx 60\text{ m} $$
+   $$
+   L = \frac{L_0}{γ} = \frac{100\text{ m}}{1.67} \approx 60\text{ m}
+   $$
 
 c) Time to pass a point:
-   $$ t = \frac{L}{v} = \frac{60\text{ m}}{0.8 \times 3 \times 10^8\text{ m/s}} = 0.25\text{ μs} $$
+   $$
+   t = \frac{L}{v} = \frac{60\text{ m}}{0.8 \times 3 \times 10^8\text{ m/s}} = 0.25\text{ μs}
+   $$
 
 #### Problem 4: Mass-Energy Equivalence
 
@@ -274,13 +302,19 @@ c) The number of such reactions needed to power a 100W light bulb for one second
 
 **Solution:**
 a) Mass difference:
-   $$ \Delta m = 4(1.6735 \times 10^{-27}) - 6.6465 \times 10^{-27} = 0.0475 \times 10^{-27}\text{ kg} $$
+   $$
+   \Delta m = 4(1.6735 \times 10^{-27}) - 6.6465 \times 10^{-27} = 0.0475 \times 10^{-27}\text{ kg}
+   $$
 
 b) Energy released:
-   $$ E = mc^2 = (0.0475 \times 10^{-27})(3 \times 10^8)^2 = 4.275 \times 10^{-12}\text{ J} $$
+   $$
+   E = mc^2 = (0.0475 \times 10^{-27})(3 \times 10^8)^2 = 4.275 \times 10^{-12}\text{ J}
+   $$
 
 c) Number of reactions needed:
-   $$ N = \frac{100\text{ J}}{4.275 \times 10^{-12}\text{ J}} \approx 2.34 \times 10^{13}\text{ reactions} $$
+   $$
+   N = \frac{100\text{ J}}{4.275 \times 10^{-12}\text{ J}} \approx 2.34 \times 10^{13}\text{ reactions}
+   $$
 
 #### Problem 5: Relativistic Doppler Effect
 
@@ -291,14 +325,22 @@ c) The change in wavelength
 
 **Solution:**
 a) Relativistic Doppler factor:
-   $$ f' = f\sqrt{\frac{1-\beta}{1+\beta}} \text{ where } \beta = \frac{v}{c} = 0.15 $$
-   $$ \sqrt{\frac{1-0.15}{1+0.15}} = 0.92 $$
+   $$
+   f' = f\sqrt{\frac{1-\beta}{1+\beta}} \text{ where } \beta = \frac{v}{c} = 0.15
+   $$
+   $$
+   \sqrt{\frac{1-0.15}{1+0.15}} = 0.92
+   $$
 
 b) Detected frequency:
-   $$ f' = (2.45 \times 10^9\text{ Hz})(0.92) = 2.25\text{ GHz} $$
+   $$
+   f' = (2.45 \times 10^9\text{ Hz})(0.92) = 2.25\text{ GHz}
+   $$
 
 c) Change in wavelength:
-   $$ \Delta\lambda = \lambda' - \lambda = \frac{c}{f'} - \frac{c}{f} = 0.013\text{ m} $$
+   $$
+   \Delta\lambda = \lambda' - \lambda = \frac{c}{f'} - \frac{c}{f} = 0.013\text{ m}
+   $$
 
 #### Problem 6: Relativistic Velocity Addition
 ![Velocity Addition](/content/images/relativity/velocity-addition.svg)
@@ -310,10 +352,14 @@ c) Explain why the classical result is impossible
 
 **Solution:**
 a) Classical (incorrect) velocity addition:
-   $$ w = u' + v = 0.5c + 0.6c = 1.1c $$
+   $$
+   w = u' + v = 0.5c + 0.6c = 1.1c
+   $$
 
 b) Relativistic velocity addition:
-   $$ w = \frac{u' + v}{1 + \frac{u'v}{c^2}} = \frac{0.5c + 0.6c}{1 + \frac{0.5c \times 0.6c}{c^2}} = \frac{1.1c}{1 + 0.3} = \frac{1.1c}{1.3} \approx 0.85c $$
+   $$
+   w = \frac{u' + v}{1 + \frac{u'v}{c^2}} = \frac{0.5c + 0.6c}{1 + \frac{0.5c \times 0.6c}{c^2}} = \frac{1.1c}{1 + 0.3} = \frac{1.1c}{1.3} \approx 0.85c
+   $$
 
 c) The classical result suggests a velocity greater than c, which is impossible according to special relativity. The relativistic formula ensures that the combined velocity remains less than c, preserving causality and the universal speed limit.
 

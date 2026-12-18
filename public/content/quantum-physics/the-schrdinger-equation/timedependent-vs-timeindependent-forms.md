@@ -12,13 +12,17 @@ This document examines the mathematical structure, physical interpretation, and 
 
 The time-dependent Schrödinger equation (TDSE) describes the evolution of a quantum state as a function of time and position. In its most general form, it is written as:
 
-$$i\hbar\frac{\partial}{\partial t}\Psi(\mathbf{r},t) = \hat{H}\Psi(\mathbf{r},t)$$
+$$
+i\hbar\frac{\partial}{\partial t}\Psi(\mathbf{r},t) = \hat{H}\Psi(\mathbf{r},t)
+$$
 
 Here, $\Psi(\mathbf{r},t)$ represents the wave function containing all information about the quantum system. The imaginary unit $i$ appears explicitly, showing the inherently complex nature of quantum mechanics. The reduced Planck constant $\hbar$ scales the time derivative, while $\hat{H}$ is the Hamiltonian operator representing the total energy of the system. The probability density for finding the particle at position $\mathbf{r}$ at time $t$ is given by $|\Psi(\mathbf{r},t)|^2$, connecting the abstract wave function to measurable physical quantities.
 
 For a single non-relativistic particle moving in a potential field $V(\mathbf{r},t)$, the Hamiltonian takes the form:
 
-$$\hat{H} = -\frac{\hbar^2}{2m}\nabla^2 + V(\mathbf{r},t)$$
+$$
+\hat{H} = -\frac{\hbar^2}{2m}\nabla^2 + V(\mathbf{r},t)
+$$
 
 The first term represents the kinetic energy operator, where $m$ is the mass of the particle and $\nabla^2$ is the Laplacian operator. The second term represents the potential energy, which may depend on both position and time. This formulation encapsulates the fundamental physical principle that total energy equals kinetic plus potential energy, carried over from classical mechanics but now expressed in operator form.
 
@@ -44,7 +48,9 @@ The linearity of the Schrödinger equation has far-reaching consequences for qua
 
 Unlike classical equations of motion, the Schrödinger equation is first-order in the time derivative, making it an initial value problem. Given the wave function at an initial time $t_0$, the equation determines its evolution for all future times. For time-independent Hamiltonians, the formal solution can be expressed as:
 
-$$\Psi(\mathbf{r},t) = e^{-i\hat{H}(t-t_0)/\hbar}\Psi(\mathbf{r},t_0)$$
+$$
+\Psi(\mathbf{r},t) = e^{-i\hat{H}(t-t_0)/\hbar}\Psi(\mathbf{r},t_0)
+$$
 
 This expression encapsulates the unitary time evolution of quantum states, with the exponential operator acting on the initial state to produce the state at time $t$. The complex exponential introduces oscillatory behavior in the wave function, with frequencies proportional to the energy eigenvalues of the system.
 
@@ -54,17 +60,23 @@ This expression encapsulates the unitary time evolution of quantum states, with 
 
 When dealing with systems where the Hamiltonian does not explicitly depend on time, a powerful approach emerges through the separation of variables. For such time-independent Hamiltonians, we can express the wave function as a product of spatial and temporal components:
 
-$$\Psi(\mathbf{r},t) = \psi(\mathbf{r})e^{-iEt/\hbar}$$
+$$
+\Psi(\mathbf{r},t) = \psi(\mathbf{r})e^{-iEt/\hbar}
+$$
 
 This ansatz represents a special class of solutions where the spatial distribution remains constant while the phase rotates uniformly with time. Substituting this form into the time-dependent Schrödinger equation and dividing by the exponential factor yields the time-independent Schrödinger equation (TISE):
 
-$$\hat{H}\psi(\mathbf{r}) = E\psi(\mathbf{r})$$
+$$
+\hat{H}\psi(\mathbf{r}) = E\psi(\mathbf{r})
+$$
 
 This equation takes the form of an eigenvalue equation, where $\psi(\mathbf{r})$ is the spatial wave function (eigenfunction) and $E$ is the energy (eigenvalue). The equation states that when the Hamiltonian operator acts on certain special functions, it simply multiplies them by a constant—the energy. These special functions represent the stationary states of the quantum system.
 
 For a particle in a time-independent potential $V(\mathbf{r})$, the equation expands to:
 
-$$-\frac{\hbar^2}{2m}\nabla^2\psi(\mathbf{r}) + V(\mathbf{r})\psi(\mathbf{r}) = E\psi(\mathbf{r})$$
+$$
+-\frac{\hbar^2}{2m}\nabla^2\psi(\mathbf{r}) + V(\mathbf{r})\psi(\mathbf{r}) = E\psi(\mathbf{r})
+$$
 
 This second-order differential equation, subject to appropriate boundary conditions, determines the allowed energy states and corresponding wave functions of the quantum system. The solutions to this equation provide the foundation for understanding atomic structure, molecular bonding, and solid-state physics.
 
@@ -92,7 +104,9 @@ The time-dependent and time-independent forms of the Schrödinger equation are n
 
 This relationship centers on the expansion of arbitrary quantum states in terms of energy eigenstates. The general solution to the time-dependent Schrödinger equation can be expressed as a superposition of energy eigenstates, each evolving with its characteristic frequency:
 
-$$\Psi(\mathbf{r},t) = \sum_n c_n \psi_n(\mathbf{r})e^{-iE_nt/\hbar}$$
+$$
+\Psi(\mathbf{r},t) = \sum_n c_n \psi_n(\mathbf{r})e^{-iE_nt/\hbar}
+$$
 
 The expansion coefficients $c_n = \langle\psi_n|\Psi(t=0)\rangle$ are determined by projecting the initial state onto the energy eigenbasis. This expansion illustrates how the stationary states, obtained from the time-independent Schrödinger equation, serve as the fundamental building blocks for constructing time-dependent solutions. The time evolution of the system is encoded in the complex exponential factors, with frequencies proportional to the energy eigenvalues.
 
@@ -102,7 +116,9 @@ The time-independent Schrödinger equation thus provides the spectral decomposit
 
 For physical observables, this relationship has important implications. The expectation value of a time-independent operator $\hat{A}$ for a state $\Psi(\mathbf{r},t)$ is given by:
 
-$$\langle \hat{A} \rangle = \int \Psi^*(\mathbf{r},t)\hat{A}\Psi(\mathbf{r},t) d^3\mathbf{r}$$
+$$
+\langle \hat{A} \rangle = \int \Psi^*(\mathbf{r},t)\hat{A}\Psi(\mathbf{r},t) d^3\mathbf{r}
+$$
 
 For a stationary state, this expectation value remains constant over time, reflecting the static nature of these states. For superposition states, expectation values generally exhibit time dependence, with oscillation frequencies determined by energy differences between the constituent eigenstates. This behavior underlies phenomena such as Rabi oscillations in two-level systems and quantum revivals in more complex systems.
 
@@ -132,13 +148,17 @@ The expansion in energy eigenstates, as discussed earlier, provides a general ap
 
 Propagator methods utilize Green's functions to evolve initial states forward in time. The propagator $K(\mathbf{r},t;\mathbf{r}',t')$ gives the amplitude for a particle to move from position $\mathbf{r}'$ at time $t'$ to position $\mathbf{r}$ at time $t$. The wave function at time $t$ can be obtained by integrating over all possible initial positions:
 
-$$\Psi(\mathbf{r},t) = \int K(\mathbf{r},t;\mathbf{r}',t_0)\Psi(\mathbf{r}',t_0)d^3\mathbf{r}'$$
+$$
+\Psi(\mathbf{r},t) = \int K(\mathbf{r},t;\mathbf{r}',t_0)\Psi(\mathbf{r}',t_0)d^3\mathbf{r}'
+$$
 
 This formulation is particularly useful for understanding the spreading of wave packets and the quantum mechanical propagation of information.
 
 For numerical solutions of the time-dependent Schrödinger equation, split-operator methods have proven highly effective. These methods exploit the structure of the Hamiltonian by separating the kinetic and potential energy terms in the time evolution operator. The formal solution for a small time step can be approximated as:
 
-$$\Psi(t+\Delta t) \approx e^{-iV\Delta t/2\hbar}e^{-iT\Delta t/\hbar}e^{-iV\Delta t/2\hbar}\Psi(t)$$
+$$
+\Psi(t+\Delta t) \approx e^{-iV\Delta t/2\hbar}e^{-iT\Delta t/\hbar}e^{-iV\Delta t/2\hbar}\Psi(t)
+$$
 
 where $T$ is the kinetic energy operator and $V$ is the potential energy operator. This splitting introduces an error of order $(\Delta t)^3$, making it a second-order accurate method. When combined with Fast Fourier Transform techniques, which allow efficient switching between position and momentum representations, this approach enables the simulation of complex quantum dynamics with high accuracy.
 
@@ -182,15 +202,21 @@ To illustrate the application of the Schrödinger equation to concrete physical 
 
 The particle in a box represents one of the simplest yet most instructive quantum mechanical systems. Consider a particle confined to a one-dimensional box of length $L$, where the potential energy is zero inside the box ($0 < x < L$) and infinite outside. The time-independent Schrödinger equation within the box reduces to:
 
-$$-\frac{\hbar^2}{2m}\frac{d^2\psi}{dx^2} = E\psi$$
+$$
+-\frac{\hbar^2}{2m}\frac{d^2\psi}{dx^2} = E\psi
+$$
 
 The infinite potential walls impose boundary conditions requiring the wave function to vanish at the boundaries: $\psi(0) = \psi(L) = 0$. These boundary conditions, combined with the differential equation, lead to the quantized solutions:
 
-$$\psi_n(x) = \sqrt{\frac{2}{L}}\sin\left(\frac{n\pi x}{L}\right)$$
+$$
+\psi_n(x) = \sqrt{\frac{2}{L}}\sin\left(\frac{n\pi x}{L}\right)
+$$
 
 with corresponding energy eigenvalues:
 
-$$E_n = \frac{n^2\pi^2\hbar^2}{2mL^2}$$
+$$
+E_n = \frac{n^2\pi^2\hbar^2}{2mL^2}
+$$
 
 where $n = 1, 2, 3, ...$
 
@@ -200,15 +226,21 @@ This simple model illustrates several fundamental quantum mechanical concepts. F
 
 The time-dependent Schrödinger equation reveals how quantum states evolve over time, particularly for superposition states. Consider a particle in a box initially prepared in a superposition of the first two energy eigenstates:
 
-$$\Psi(x,0) = \frac{1}{\sqrt{2}}(\psi_1(x) + \psi_2(x))$$
+$$
+\Psi(x,0) = \frac{1}{\sqrt{2}}(\psi_1(x) + \psi_2(x))
+$$
 
 According to the time-dependent Schrödinger equation, each energy eigenstate evolves with a phase factor determined by its energy:
 
-$$\Psi(x,t) = \frac{1}{\sqrt{2}}\left(\psi_1(x)e^{-iE_1t/\hbar} + \psi_2(x)e^{-iE_2t/\hbar}\right)$$
+$$
+\Psi(x,t) = \frac{1}{\sqrt{2}}\left(\psi_1(x)e^{-iE_1t/\hbar} + \psi_2(x)e^{-iE_2t/\hbar}\right)
+$$
 
 The probability density, given by $|\Psi(x,t)|^2$, contains interference terms that lead to time-dependent behavior:
 
-$$|\Psi(x,t)|^2 = \frac{1}{2}|\psi_1(x)|^2 + \frac{1}{2}|\psi_2(x)|^2 + \text{Re}\left[\psi_1^*(x)\psi_2(x)e^{-i(E_2-E_1)t/\hbar}\right]$$
+$$
+|\Psi(x,t)|^2 = \frac{1}{2}|\psi_1(x)|^2 + \frac{1}{2}|\psi_2(x)|^2 + \text{Re}\left[\psi_1^*(x)\psi_2(x)e^{-i(E_2-E_1)t/\hbar}\right]
+$$
 
 The last term causes the probability density to oscillate with frequency $\omega = (E_2 - E_1)/\hbar$, a phenomenon known as quantum beats. The probability density shifts back and forth within the box, with the particle more likely to be found near one end at certain times and near the other end at other times. This oscillatory behavior exemplifies the dynamic nature of quantum superpositions and has been observed in various quantum systems, from atoms in superpositions of energy levels to superconducting qubits in quantum computers.
 
@@ -216,15 +248,21 @@ The last term causes the probability density to oscillate with frequency $\omega
 
 The quantum harmonic oscillator describes a particle in a parabolic potential $V(x) = \frac{1}{2}m\omega^2x^2$, where $\omega$ is the classical oscillation frequency. The time-independent Schrödinger equation for this system is:
 
-$$-\frac{\hbar^2}{2m}\frac{d^2\psi}{dx^2} + \frac{1}{2}m\omega^2x^2\psi = E\psi$$
+$$
+-\frac{\hbar^2}{2m}\frac{d^2\psi}{dx^2} + \frac{1}{2}m\omega^2x^2\psi = E\psi
+$$
 
 This equation can be solved using various techniques, including series methods and operator methods involving creation and annihilation operators. The energy eigenvalues are:
 
-$$E_n = \hbar\omega\left(n + \frac{1}{2}\right)$$
+$$
+E_n = \hbar\omega\left(n + \frac{1}{2}\right)
+$$
 
 with corresponding eigenfunctions:
 
-$$\psi_n(x) = \frac{1}{\sqrt{2^n n!}}\left(\frac{m\omega}{\pi\hbar}\right)^{1/4}e^{-m\omega x^2/2\hbar}H_n\left(\sqrt{\frac{m\omega}{\hbar}}x\right)$$
+$$
+\psi_n(x) = \frac{1}{\sqrt{2^n n!}}\left(\frac{m\omega}{\pi\hbar}\right)^{1/4}e^{-m\omega x^2/2\hbar}H_n\left(\sqrt{\frac{m\omega}{\hbar}}x\right)
+$$
 
 where $H_n$ are the Hermite polynomials.
 

@@ -1014,13 +1014,19 @@ A double pendulum consists of two masses $m_1$ and $m_2$ connected by rigid, mas
    ```
 
 2. Kinetic Energy:
-   $$T = \frac{1}{2}m_1(\dot{x}_1^2 + \dot{y}_1^2) + \frac{1}{2}m_2(\dot{x}_2^2 + \dot{y}_2^2)$$
+   $$
+   T = \frac{1}{2}m_1(\dot{x}_1^2 + \dot{y}_1^2) + \frac{1}{2}m_2(\dot{x}_2^2 + \dot{y}_2^2)
+   $$
 
 3. Potential Energy:
-   $$V = m_1gy_1 + m_2gy_2$$
+   $$
+   V = m_1gy_1 + m_2gy_2
+   $$
 
 4. Lagrangian:
-   $$L = T - V$$
+   $$
+   L = T - V
+   $$
 
 **Problem L2: Particle in Central Force**
 A particle of mass $m$ moves under a central force $F(r) = -k/r^2$.
@@ -1029,13 +1035,19 @@ A particle of mass $m$ moves under a central force $F(r) = -k/r^2$.
 
 *Solution:*
 1. Write Lagrangian in polar coordinates:
-   $$L = \frac{1}{2}m(\dot{r}^2 + r^2\dot{\theta}^2) + \frac{k}{r}$$
+   $$
+   L = \frac{1}{2}m(\dot{r}^2 + r^2\dot{\theta}^2) + \frac{k}{r}
+   $$
 
 2. Apply Euler-Lagrange equation for $\theta$:
-   $$\frac{d}{dt}(mr^2\dot{\theta}) = 0$$
+   $$
+   \frac{d}{dt}(mr^2\dot{\theta}) = 0
+   $$
 
 3. Therefore:
-   $$mr^2\dot{\theta} = L = \text{constant}$$
+   $$
+   mr^2\dot{\theta} = L = \text{constant}
+   $$
 
 **Problem L3: Coupled Oscillators**
 Two masses $m$ connected by three springs of equal spring constant $k$ are constrained to move horizontally.
@@ -1044,7 +1056,9 @@ Two masses $m$ connected by three springs of equal spring constant $k$ are const
 
 *Solution:*
 1. Lagrangian:
-   $$L = \frac{1}{2}m(\dot{x}_1^2 + \dot{x}_2^2) - \frac{1}{2}k(x_1^2 + (x_2-x_1)^2 + x_2^2)$$
+   $$
+   L = \frac{1}{2}m(\dot{x}_1^2 + \dot{x}_2^2) - \frac{1}{2}k(x_1^2 + (x_2-x_1)^2 + x_2^2)
+   $$
 
 2. Normal modes:
    - Symmetric: $x_1 = x_2$, $\omega_1 = \sqrt{\frac{2k}{m}}$
@@ -1057,7 +1071,9 @@ A bead of mass $m$ slides without friction on a vertical hoop of radius $R$ that
 
 *Solution:*
 1. Lagrangian:
-   $$L = \frac{1}{2}mR^2(\dot{\theta}^2 + \omega^2\sin^2\theta) - mgR\cos\theta$$
+   $$
+   L = \frac{1}{2}mR^2(\dot{\theta}^2 + \omega^2\sin^2\theta) - mgR\cos\theta
+   $$
 
 2. Equilibrium positions:
    $$\theta = 0, \pi, \pm\arccos(\frac{g}{R\omega^2})$$ for $\omega^2 > \frac{g}{R}$
@@ -1076,7 +1092,9 @@ Consider a simple harmonic oscillator with mass $m$ and spring constant $k$.
 
 *Solution:*
 1. Hamiltonian:
-   $$H = \frac{p^2}{2m} + \frac{1}{2}kx^2$$
+   $$
+   H = \frac{p^2}{2m} + \frac{1}{2}kx^2
+   $$
 
 2. Hamilton's equations:
    ```
@@ -1091,13 +1109,19 @@ Consider a charged particle moving in the field of a magnetic monopole.
 
 *Solution:*
 1. Vector potential:
-   $$\vec{A} = \frac{g(1-\cos\theta)}{r\sin\theta}\hat{\phi}$$
+   $$
+   \vec{A} = \frac{g(1-\cos\theta)}{r\sin\theta}\hat{\phi}
+   $$
 
 2. Canonical momentum:
-   $$\vec{p} = m\vec{v} + q\vec{A}$$
+   $$
+   \vec{p} = m\vec{v} + q\vec{A}
+   $$
 
 3. Conserved angular momentum:
-   $$\vec{J} = \vec{r}\times\vec{p} - qg\hat{r}$$
+   $$
+   \vec{J} = \vec{r}\times\vec{p} - qg\hat{r}
+   $$
 
 **Problem H3: Adiabatic Invariants**
 Consider a pendulum whose length $l(t)$ varies slowly with time.
@@ -1106,13 +1130,19 @@ Consider a pendulum whose length $l(t)$ varies slowly with time.
 
 *Solution:*
 1. Action variable:
-   $$J = \oint p\,dq = \oint \sqrt{2ml(E-mgl\cos\theta)}\,d\theta$$
+   $$
+   J = \oint p\,dq = \oint \sqrt{2ml(E-mgl\cos\theta)}\,d\theta
+   $$
 
 2. Under slow variation:
-   $$\frac{dJ}{dt} \approx 0$$
+   $$
+   \frac{dJ}{dt} \approx 0
+   $$
 
 3. Therefore:
-   $$E \propto \sqrt{\frac{g}{l}}$$
+   $$
+   E \propto \sqrt{\frac{g}{l}}
+   $$
 
 ### **3. Rigid Body Dynamics**
 
@@ -1123,16 +1153,24 @@ A solid cylinder (mass $M$, radius $R$) rolls without slipping down an inclined 
 
 *Solution:*
 1. Moment of inertia:
-   $$I = \frac{1}{2}MR^2$$
+   $$
+   I = \frac{1}{2}MR^2
+   $$
 
 2. Energy conservation:
-   $$\frac{1}{2}Mv^2 + \frac{1}{2}I\omega^2 = Mgh$$
+   $$
+   \frac{1}{2}Mv^2 + \frac{1}{2}I\omega^2 = Mgh
+   $$
 
 3. Rolling condition:
-   $$v = R\omega$$
+   $$
+   v = R\omega
+   $$
 
 4. Acceleration:
-   $$a = \frac{2}{3}g\sin\alpha$$
+   $$
+   a = \frac{2}{3}g\sin\alpha
+   $$
 
 **Problem R2: Euler's Equations**
 A rigid body with principal moments of inertia $(I_1, I_2, I_3)$ rotates freely.
@@ -1158,10 +1196,14 @@ A symmetric top precesses under gravity.
 
 *Solution:*
 1. Angular momentum:
-   $$L_z = I_3\omega\cos\theta + I_1\dot{\phi}\sin^2\theta$$
+   $$
+   L_z = I_3\omega\cos\theta + I_1\dot{\phi}\sin^2\theta
+   $$
 
 2. Precession frequency:
-   $$\Omega = \frac{mgl}{L_z}\sin\theta$$
+   $$
+   \Omega = \frac{mgl}{L_z}\sin\theta
+   $$
 
 ### **4. Nonlinear Dynamics**
 
@@ -1172,7 +1214,9 @@ Consider the logistic map $x_{n+1} = rx_n(1-x_n)$.
 
 *Solution:*
 1. Fixed points satisfy:
-   $$x* = rx*(1-x*)$$
+   $$
+   x* = rx*(1-x*)
+   $$
 
 2. Solutions:
    - $x* = 0$
@@ -1203,7 +1247,9 @@ Study the Hénon map: $x_{n+1} = 1 - ax_n^2 + y_n$, $y_{n+1} = bx_n$
 
 *Solution:*
 1. Fixed points:
-   $$x* = \frac{(1+b)\pm\sqrt{(1+b)^2+4a}}{2a}$$
+   $$
+   x* = \frac{(1+b)\pm\sqrt{(1+b)^2+4a}}{2a}
+   $$
 
 2. Stability analysis:
    - Jacobian eigenvalues determine stability
@@ -1218,10 +1264,14 @@ A spacecraft travels at $v = 0.8c$ relative to Earth.
 
 *Solution:*
 1. Lorentz factor:
-   $$\gamma = \frac{1}{\sqrt{1-v^2/c^2}} = \frac{1}{\sqrt{1-0.64}} = 1.67$$
+   $$
+   \gamma = \frac{1}{\sqrt{1-v^2/c^2}} = \frac{1}{\sqrt{1-0.64}} = 1.67
+   $$
 
 2. Proper time:
-   $$\Delta\tau = \frac{\Delta t}{\gamma} = \frac{10}{1.67} = 6\text{ years}$$
+   $$
+   \Delta\tau = \frac{\Delta t}{\gamma} = \frac{10}{1.67} = 6\text{ years}
+   $$
 
 **Problem S2: Twin Paradox with Acceleration**
 One twin stays on Earth while the other accelerates at constant proper acceleration $a$ for proper time $\tau$, then returns.
@@ -1230,10 +1280,14 @@ One twin stays on Earth while the other accelerates at constant proper accelerat
 
 *Solution:*
 1. Proper acceleration:
-   $$\frac{d^2x^\mu}{d\tau^2} + \Gamma^\mu_{\alpha\beta}\frac{dx^\alpha}{d\tau}\frac{dx^\beta}{d\tau} = a^\mu$$
+   $$
+   \frac{d^2x^\mu}{d\tau^2} + \Gamma^\mu_{\alpha\beta}\frac{dx^\alpha}{d\tau}\frac{dx^\beta}{d\tau} = a^\mu
+   $$
 
 2. Time dilation:
-   $$\Delta\tau_{\text{Earth}} = \frac{2c}{a}\sinh(\frac{a\tau}{c})$$
+   $$
+   \Delta\tau_{\text{Earth}} = \frac{2c}{a}\sinh(\frac{a\tau}{c})
+   $$
 
 **Problem S3: Relativistic Collision**
 Two particles of rest mass $m$ collide head-on with equal speeds $v$.
@@ -1242,10 +1296,14 @@ Two particles of rest mass $m$ collide head-on with equal speeds $v$.
 
 *Solution:*
 1. Total energy:
-   $$E_{\text{cm}} = 2mc^2\gamma = \frac{2mc^2}{\sqrt{1-v^2/c^2}}$$
+   $$
+   E_{\text{cm}} = 2mc^2\gamma = \frac{2mc^2}{\sqrt{1-v^2/c^2}}
+   $$
 
 2. Invariant mass:
-   $$M = \sqrt{\frac{E^2}{c^4} - \frac{p^2}{c^2}} = 2m\gamma$$
+   $$
+   M = \sqrt{\frac{E^2}{c^4} - \frac{p^2}{c^2}} = 2m\gamma
+   $$
 
 ### **6. Quantum Foundations**
 
@@ -1256,10 +1314,14 @@ Consider a particle in an infinite potential well of width $L$.
 
 *Solution:*
 1. Energy levels:
-   $$E_n = \frac{n^2\pi^2\hbar^2}{2mL^2}, \quad n = 1,2,3,...$$
+   $$
+   E_n = \frac{n^2\pi^2\hbar^2}{2mL^2}, \quad n = 1,2,3,...
+   $$
 
 2. Wavefunctions:
-   $$\psi_n(x) = \sqrt{\frac{2}{L}}\sin(\frac{n\pi x}{L})$$
+   $$
+   \psi_n(x) = \sqrt{\frac{2}{L}}\sin(\frac{n\pi x}{L})
+   $$
 
 **Problem Q2: WKB Approximation**
 Apply the WKB approximation to a particle in a potential $V(x)$.
@@ -1268,7 +1330,9 @@ Apply the WKB approximation to a particle in a potential $V(x)$.
 
 *Solution:*
 1. WKB wavefunction:
-   $$\psi(x) = \frac{A}{\sqrt{p(x)}}\exp(\pm\frac{i}{\hbar}\int p(x)dx)$$
+   $$
+   \psi(x) = \frac{A}{\sqrt{p(x)}}\exp(\pm\frac{i}{\hbar}\int p(x)dx)
+   $$
 
 2. Connection formulas:
    - At turning point: phase shift of $\pi/4$
@@ -1281,13 +1345,19 @@ Consider coherent states of a quantum harmonic oscillator.
 
 *Solution:*
 1. Coherent state:
-   $$|\alpha\rangle = e^{-|\alpha|^2/2}\sum_{n=0}^{\infty}\frac{\alpha^n}{\sqrt{n!}}|n\rangle$$
+   $$
+   |\alpha\rangle = e^{-|\alpha|^2/2}\sum_{n=0}^{\infty}\frac{\alpha^n}{\sqrt{n!}}|n\rangle
+   $$
 
 2. Uncertainty relation:
-   $$\Delta x\Delta p = \frac{\hbar}{2}$$
+   $$
+   \Delta x\Delta p = \frac{\hbar}{2}
+   $$
 
 3. Time evolution:
-   $$|\alpha(t)\rangle = |\alpha e^{-i\omega t}\rangle$$
+   $$
+   |\alpha(t)\rangle = |\alpha e^{-i\omega t}\rangle
+   $$
 
 ---
 

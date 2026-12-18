@@ -14,17 +14,25 @@ In quantum mechanics, the orbital angular momentum is represented by an operator
 
 The components of the angular momentum operator in Cartesian coordinates are:
 
-$$\hat{L}_x = \hat{y}\hat{p}_z - \hat{z}\hat{p}_y = -i\hbar \left( y\frac{\partial}{\partial z} - z\frac{\partial}{\partial y} \right)$$
+$$
+\hat{L}_x = \hat{y}\hat{p}_z - \hat{z}\hat{p}_y = -i\hbar \left( y\frac{\partial}{\partial z} - z\frac{\partial}{\partial y} \right)
+$$
 
-$$\hat{L}_y = \hat{z}\hat{p}_x - \hat{x}\hat{p}_z = -i\hbar \left( z\frac{\partial}{\partial x} - x\frac{\partial}{\partial z} \right)$$
+$$
+\hat{L}_y = \hat{z}\hat{p}_x - \hat{x}\hat{p}_z = -i\hbar \left( z\frac{\partial}{\partial x} - x\frac{\partial}{\partial z} \right)
+$$
 
-$$\hat{L}_z = \hat{x}\hat{p}_y - \hat{y}\hat{p}_x = -i\hbar \left( x\frac{\partial}{\partial y} - y\frac{\partial}{\partial x} \right)$$
+$$
+\hat{L}_z = \hat{x}\hat{p}_y - \hat{y}\hat{p}_x = -i\hbar \left( x\frac{\partial}{\partial y} - y\frac{\partial}{\partial x} \right)
+$$
 
 These expressions are derived by applying the position and momentum operators to the classical definition $\vec{L} = \vec{r} \times \vec{p}$.
 
 The square of the total angular momentum operator is defined as:
 
-$$\hat{L}^2 = \hat{L}_x^2 + \hat{L}_y^2 + \hat{L}_z^2$$
+$$
+\hat{L}^2 = \hat{L}_x^2 + \hat{L}_y^2 + \hat{L}_z^2
+$$
 
 This operator represents the square of the magnitude of the angular momentum vector.
 
@@ -32,13 +40,21 @@ This operator represents the square of the magnitude of the angular momentum vec
 
 In spherical coordinates $(r, \theta, \phi)$, the angular momentum operators take a more convenient form:
 
-$$\hat{L}_z = -i\hbar \frac{\partial}{\partial \phi}$$
+$$
+\hat{L}_z = -i\hbar \frac{\partial}{\partial \phi}
+$$
 
-$$\hat{L}_x = i\hbar\left(\sin\phi\frac{\partial}{\partial\theta} + \cot\theta\cos\phi\frac{\partial}{\partial\phi}\right)$$
+$$
+\hat{L}_x = i\hbar\left(\sin\phi\frac{\partial}{\partial\theta} + \cot\theta\cos\phi\frac{\partial}{\partial\phi}\right)
+$$
 
-$$\hat{L}_y = i\hbar\left(-\cos\phi\frac{\partial}{\partial\theta} + \cot\theta\sin\phi\frac{\partial}{\partial\phi}\right)$$
+$$
+\hat{L}_y = i\hbar\left(-\cos\phi\frac{\partial}{\partial\theta} + \cot\theta\sin\phi\frac{\partial}{\partial\phi}\right)
+$$
 
-$$\hat{L}^2 = -\hbar^2 \left[ \frac{1}{\sin\theta}\frac{\partial}{\partial\theta}\left(\sin\theta\frac{\partial}{\partial\theta}\right) + \frac{1}{\sin^2\theta}\frac{\partial^2}{\partial\phi^2} \right]$$
+$$
+\hat{L}^2 = -\hbar^2 \left[ \frac{1}{\sin\theta}\frac{\partial}{\partial\theta}\left(\sin\theta\frac{\partial}{\partial\theta}\right) + \frac{1}{\sin^2\theta}\frac{\partial^2}{\partial\phi^2} \right]
+$$
 
 This representation is particularly useful when working with central potentials because the Schrödinger equation becomes separable in spherical coordinates, allowing us to solve for the radial and angular parts independently.
 
@@ -46,17 +62,27 @@ This representation is particularly useful when working with central potentials 
 
 The angular momentum operators satisfy the following commutation relations:
 
-$$[\hat{L}_x, \hat{L}_y] = i\hbar\hat{L}_z$$
-$$[\hat{L}_y, \hat{L}_z] = i\hbar\hat{L}_x$$
-$$[\hat{L}_z, \hat{L}_x] = i\hbar\hat{L}_y$$
+$$
+[\hat{L}_x, \hat{L}_y] = i\hbar\hat{L}_z
+$$
+$$
+[\hat{L}_y, \hat{L}_z] = i\hbar\hat{L}_x
+$$
+$$
+[\hat{L}_z, \hat{L}_x] = i\hbar\hat{L}_y
+$$
 
 These relations can be written more compactly using the Levi-Civita symbol:
 
-$$[\hat{L}_i, \hat{L}_j] = i\hbar\sum_k \epsilon_{ijk}\hat{L}_k$$
+$$
+[\hat{L}_i, \hat{L}_j] = i\hbar\sum_k \epsilon_{ijk}\hat{L}_k
+$$
 
 Additionally, the total angular momentum operator commutes with each component:
 
-$$[\hat{L}^2, \hat{L}_x] = [\hat{L}^2, \hat{L}_y] = [\hat{L}^2, \hat{L}_z] = 0$$
+$$
+[\hat{L}^2, \hat{L}_x] = [\hat{L}^2, \hat{L}_y] = [\hat{L}^2, \hat{L}_z] = 0
+$$
 
 These commutation relations have several important consequences:
 
@@ -74,8 +100,12 @@ These commutation relations have several important consequences:
 
 The eigenvalue equations for the angular momentum operators are:
 
-$$\hat{L}^2 |l,m\rangle = l(l+1)\hbar^2 |l,m\rangle$$
-$$\hat{L}_z |l,m\rangle = m\hbar |l,m\rangle$$
+$$
+\hat{L}^2 |l,m\rangle = l(l+1)\hbar^2 |l,m\rangle
+$$
+$$
+\hat{L}_z |l,m\rangle = m\hbar |l,m\rangle
+$$
 
 Where $|l,m\rangle$ represents a state with definite values of $\hat{L}^2$ and $\hat{L}_z$.
 
@@ -94,16 +124,24 @@ The quantization of angular momentum is a direct consequence of the commutation 
 
 The eigenfunctions of $\hat{L}^2$ and $\hat{L}_z$ in position representation are the spherical harmonics, denoted as $Y_{l,m}(\theta,\phi)$. They satisfy:
 
-$$\hat{L}^2 Y_{l,m}(\theta,\phi) = l(l+1)\hbar^2 Y_{l,m}(\theta,\phi)$$
-$$\hat{L}_z Y_{l,m}(\theta,\phi) = m\hbar Y_{l,m}(\theta,\phi)$$
+$$
+\hat{L}^2 Y_{l,m}(\theta,\phi) = l(l+1)\hbar^2 Y_{l,m}(\theta,\phi)
+$$
+$$
+\hat{L}_z Y_{l,m}(\theta,\phi) = m\hbar Y_{l,m}(\theta,\phi)
+$$
 
 The spherical harmonics form a complete orthonormal set of functions on the unit sphere:
 
-$$\int_0^{2\pi} \int_0^{\pi} Y_{l,m}^*(\theta,\phi) Y_{l',m'}(\theta,\phi) \sin\theta \, d\theta \, d\phi = \delta_{ll'} \delta_{mm'}$$
+$$
+\int_0^{2\pi} \int_0^{\pi} Y_{l,m}^*(\theta,\phi) Y_{l',m'}(\theta,\phi) \sin\theta \, d\theta \, d\phi = \delta_{ll'} \delta_{mm'}
+$$
 
 The explicit form of the spherical harmonics is:
 
-$$Y_{l,m}(\theta,\phi) = \sqrt{\frac{(2l+1)}{4\pi}\frac{(l-|m|)!}{(l+|m|)!}}P_l^{|m|}(\cos\theta)e^{im\phi}$$
+$$
+Y_{l,m}(\theta,\phi) = \sqrt{\frac{(2l+1)}{4\pi}\frac{(l-|m|)!}{(l+|m|)!}}P_l^{|m|}(\cos\theta)e^{im\phi}
+$$
 
 Where $P_l^{|m|}(\cos\theta)$ are the associated Legendre polynomials.
 
@@ -125,25 +163,41 @@ These functions represent the angular part of the wavefunction for an electron i
 
 The ladder operators (also called raising and lowering operators) for angular momentum are defined as:
 
-$$\hat{L}_+ = \hat{L}_x + i\hat{L}_y$$
-$$\hat{L}_- = \hat{L}_x - i\hat{L}_y$$
+$$
+\hat{L}_+ = \hat{L}_x + i\hat{L}_y
+$$
+$$
+\hat{L}_- = \hat{L}_x - i\hat{L}_y
+$$
 
 These operators change the magnetic quantum number $m$ without affecting $l$:
 
-$$\hat{L}_+ |l,m\rangle = \hbar\sqrt{l(l+1) - m(m+1)} |l,m+1\rangle$$
-$$\hat{L}_- |l,m\rangle = \hbar\sqrt{l(l+1) - m(m-1)} |l,m-1\rangle$$
+$$
+\hat{L}_+ |l,m\rangle = \hbar\sqrt{l(l+1) - m(m+1)} |l,m+1\rangle
+$$
+$$
+\hat{L}_- |l,m\rangle = \hbar\sqrt{l(l+1) - m(m-1)} |l,m-1\rangle
+$$
 
 The ladder operators have several important properties:
 
 1. They allow us to generate all states $|l,m\rangle$ for a given $l$ by repeatedly applying $\hat{L}_+$ or $\hat{L}_-$ to the states $|l,-l\rangle$ or $|l,l\rangle$, respectively.
 
 2. They satisfy the commutation relations:
-   $$[\hat{L}_z, \hat{L}_\pm] = \pm\hbar\hat{L}_\pm$$
-   $$[\hat{L}_+, \hat{L}_-] = 2\hbar\hat{L}_z$$
+   $$
+   [\hat{L}_z, \hat{L}_\pm] = \pm\hbar\hat{L}_\pm
+   $$
+   $$
+   [\hat{L}_+, \hat{L}_-] = 2\hbar\hat{L}_z
+   $$
 
 3. They can be used to express the $x$ and $y$ components of angular momentum:
-   $$\hat{L}_x = \frac{1}{2}(\hat{L}_+ + \hat{L}_-)$$
-   $$\hat{L}_y = \frac{1}{2i}(\hat{L}_+ - \hat{L}_-)$$
+   $$
+   \hat{L}_x = \frac{1}{2}(\hat{L}_+ + \hat{L}_-)
+   $$
+   $$
+   \hat{L}_y = \frac{1}{2i}(\hat{L}_+ - \hat{L}_-)
+   $$
 
 4. The expectation values of $\hat{L}_x$ and $\hat{L}_y$ in any eigenstate $|l,m\rangle$ are zero, but their variances are not, indicating quantum uncertainty in these components.
 
@@ -167,14 +221,18 @@ The shapes of these orbitals are directly related to the probability distributio
 
 The orbital angular momentum gives rise to a magnetic moment:
 
-$$\vec{\mu}_L = -\frac{e}{2m_e}\vec{L} = -\mu_B\frac{\vec{L}}{\hbar}$$
+$$
+\vec{\mu}_L = -\frac{e}{2m_e}\vec{L} = -\mu_B\frac{\vec{L}}{\hbar}
+$$
 
 Where $\mu_B = \frac{e\hbar}{2m_e} \approx 9.274 \times 10^{-24}$ J/T is the Bohr magneton, the natural unit of magnetic moment at the atomic scale.
 
 This magnetic moment interacts with external magnetic fields, leading to effects such as:
 
 1. **Zeeman Effect**: The splitting of spectral lines in the presence of a magnetic field. The energy shift due to the interaction is:
-   $$\Delta E = -\vec{\mu} \cdot \vec{B} = \mu_B m B$$
+   $$
+   \Delta E = -\vec{\mu} \cdot \vec{B} = \mu_B m B
+   $$
    for a magnetic field $\vec{B}$ along the z-axis.
 
 2. **Magnetic Resonance**: The basis for techniques like Nuclear Magnetic Resonance (NMR) and Electron Spin Resonance (ESR), which are widely used in medical imaging, structural analysis, and quantum computing.
@@ -220,15 +278,21 @@ Orbital angular momentum has applications in emerging quantum technologies:
 
 For a particle in a spherically symmetric potential $V(r)$, the Hamiltonian commutes with $\hat{L}^2$ and $\hat{L}_z$:
 
-$$[\hat{H}, \hat{L}^2] = [\hat{H}, \hat{L}_z] = 0$$
+$$
+[\hat{H}, \hat{L}^2] = [\hat{H}, \hat{L}_z] = 0
+$$
 
 This means that energy eigenstates can be simultaneously eigenstates of $\hat{L}^2$ and $\hat{L}_z$. The Schrödinger equation in spherical coordinates is:
 
-$$-\frac{\hbar^2}{2m}\left[\frac{1}{r^2}\frac{\partial}{\partial r}\left(r^2\frac{\partial}{\partial r}\right) + \frac{1}{r^2\sin\theta}\frac{\partial}{\partial\theta}\left(\sin\theta\frac{\partial}{\partial\theta}\right) + \frac{1}{r^2\sin^2\theta}\frac{\partial^2}{\partial\phi^2}\right]\psi + V(r)\psi = E\psi$$
+$$
+-\frac{\hbar^2}{2m}\left[\frac{1}{r^2}\frac{\partial}{\partial r}\left(r^2\frac{\partial}{\partial r}\right) + \frac{1}{r^2\sin\theta}\frac{\partial}{\partial\theta}\left(\sin\theta\frac{\partial}{\partial\theta}\right) + \frac{1}{r^2\sin^2\theta}\frac{\partial^2}{\partial\phi^2}\right]\psi + V(r)\psi = E\psi
+$$
 
 Due to the spherical symmetry, the wavefunction can be separated as:
 
-$$\psi(r, \theta, \phi) = R_{n,l}(r)Y_{l,m}(\theta, \phi)$$
+$$
+\psi(r, \theta, \phi) = R_{n,l}(r)Y_{l,m}(\theta, \phi)
+$$
 
 Where $R_{n,l}(r)$ is the radial wavefunction, which depends on the specific form of the potential $V(r)$, and $Y_{l,m}(\theta, \phi)$ are the spherical harmonics.
 
@@ -236,13 +300,17 @@ Where $R_{n,l}(r)$ is the radial wavefunction, which depends on the specific for
 
 Substituting this separated form into the Schrödinger equation leads to the radial equation:
 
-$$\left[-\frac{\hbar^2}{2m}\frac{1}{r^2}\frac{d}{dr}\left(r^2\frac{d}{dr}\right) + \frac{l(l+1)\hbar^2}{2mr^2} + V(r)\right]R_{n,l}(r) = E_{n,l}R_{n,l}(r)$$
+$$
+\left[-\frac{\hbar^2}{2m}\frac{1}{r^2}\frac{d}{dr}\left(r^2\frac{d}{dr}\right) + \frac{l(l+1)\hbar^2}{2mr^2} + V(r)\right]R_{n,l}(r) = E_{n,l}R_{n,l}(r)
+$$
 
 The term $\frac{l(l+1)\hbar^2}{2mr^2}$ is known as the centrifugal potential. For $l > 0$, it creates an effective repulsive barrier that prevents the particle from reaching the origin. This term arises purely from the quantum mechanical properties of angular momentum.
 
 It's often convenient to define a new radial function $u_{n,l}(r) = rR_{n,l}(r)$, which simplifies the radial equation to:
 
-$$\left[-\frac{\hbar^2}{2m}\frac{d^2}{dr^2} + \frac{l(l+1)\hbar^2}{2mr^2} + V(r)\right]u_{n,l}(r) = E_{n,l}u_{n,l}(r)$$
+$$
+\left[-\frac{\hbar^2}{2m}\frac{d^2}{dr^2} + \frac{l(l+1)\hbar^2}{2mr^2} + V(r)\right]u_{n,l}(r) = E_{n,l}u_{n,l}(r)
+$$
 
 This form resembles a one-dimensional Schrödinger equation with an effective potential $V_{\text{eff}}(r) = V(r) + \frac{l(l+1)\hbar^2}{2mr^2}$.
 
@@ -254,17 +322,23 @@ When dealing with systems of multiple particles, the total orbital angular momen
 
 For two angular momenta $\vec{L}_1$ and $\vec{L}_2$ with quantum numbers $l_1$ and $l_2$, the total angular momentum $\vec{L} = \vec{L}_1 + \vec{L}_2$ has quantum number $L$ that can take values:
 
-$$|l_1 - l_2| \leq L \leq l_1 + l_2$$
+$$
+|l_1 - l_2| \leq L \leq l_1 + l_2
+$$
 
 This is a consequence of the triangle inequality for angular momentum addition. The z-component of the total angular momentum is simply the sum of the individual z-components:
 
-$$M = m_1 + m_2$$
+$$
+M = m_1 + m_2
+$$
 
 ### Clebsch-Gordan Coefficients
 
 The states of the combined system can be expressed in terms of the Clebsch-Gordan coefficients:
 
-$$|L, M\rangle = \sum_{m_1, m_2} C_{l_1, m_1; l_2, m_2}^{L, M} |l_1, m_1\rangle |l_2, m_2\rangle$$
+$$
+|L, M\rangle = \sum_{m_1, m_2} C_{l_1, m_1; l_2, m_2}^{L, M} |l_1, m_1\rangle |l_2, m_2\rangle
+$$
 
 Where $C_{l_1, m_1; l_2, m_2}^{L, M}$ are the Clebsch-Gordan coefficients, which ensure that:
 - $M = m_1 + m_2$ (conservation of the z-component)

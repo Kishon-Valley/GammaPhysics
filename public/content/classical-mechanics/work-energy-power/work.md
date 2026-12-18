@@ -173,11 +173,17 @@ $$
 
 **Solution**:
 Work during rise (against gravity):
-$$W_1 = mgh_1\cos(180°) = -500 \times 9.81 \times 30 = -147,150 \text{ J}$$
+$$
+W_1 = mgh_1\cos(180°) = -500 \times 9.81 \times 30 = -147,150 \text{ J}
+$$
 Work during fall (with gravity):
-$$W_2 = mgh_2\cos(0°) = 500 \times 9.81 \times 45 = 220,725 \text{ J}$$
+$$
+W_2 = mgh_2\cos(0°) = 500 \times 9.81 \times 45 = 220,725 \text{ J}
+$$
 Total work:
-$$W_{total} = W_1 + W_2 = 73,575 \text{ J}$$
+$$
+W_{total} = W_1 + W_2 = 73,575 \text{ J}
+$$
 
 ### Problem 3: Work-Energy Theorem
 
@@ -199,11 +205,21 @@ $$
 
 **Solution**:
 Using the work-energy theorem:
-$$\Delta KE = W$$
-$$\frac{1}{2}mv_f^2 - \frac{1}{2}mv_i^2 = W$$
-$$\frac{1}{2}(1000)(0)^2 - \frac{1}{2}(1000)(20)^2 = W$$
-$$0 - 200,000 = W$$
-$$W = -200,000 \text{ J}$$
+$$
+\Delta KE = W
+$$
+$$
+\frac{1}{2}mv_f^2 - \frac{1}{2}mv_i^2 = W
+$$
+$$
+\frac{1}{2}(1000)(0)^2 - \frac{1}{2}(1000)(20)^2 = W
+$$
+$$
+0 - 200,000 = W
+$$
+$$
+W = -200,000 \text{ J}
+$$
 (Negative because the brakes oppose motion)
 
 **Problem 3.3**: A 0.5 kg ball is thrown upward with an initial speed of 15 m/s. Calculate the work done by gravity when the ball reaches its maximum height.
@@ -211,9 +227,15 @@ $$W = -200,000 \text{ J}$$
 **Solution**:
 At maximum height, $v_f = 0$ m/s
 Using work-energy theorem:
-$$W = \Delta KE = \frac{1}{2}m(0)^2 - \frac{1}{2}m(15)^2$$
-$$W = 0 - \frac{1}{2}(0.5)(15)^2$$
-$$W = -56.25 \text{ J}$$
+$$
+W = \Delta KE = \frac{1}{2}m(0)^2 - \frac{1}{2}m(15)^2
+$$
+$$
+W = 0 - \frac{1}{2}(0.5)(15)^2
+$$
+$$
+W = -56.25 \text{ J}
+$$
 
 ### Problem 4: Work Done by Friction
 
@@ -233,29 +255,53 @@ $$
 
 **Solution**:
 Using work-energy theorem:
-$$\Delta KE = W_f$$
-$$-\frac{1}{2}mv_i^2 = \mu_k mgd$$
-$$-\frac{1}{2}(1200)(25)^2 = -0.6(1200)(9.81)d$$
+$$
+\Delta KE = W_f
+$$
+$$
+-\frac{1}{2}mv_i^2 = \mu_k mgd
+$$
+$$
+-\frac{1}{2}(1200)(25)^2 = -0.6(1200)(9.81)d
+$$
 Distance:
-$$d = \frac{375,000}{7063.2} = 53.1 \text{ m}$$
+$$
+d = \frac{375,000}{7063.2} = 53.1 \text{ m}
+$$
 Work done by friction:
-$$W = -375,000 \text{ J}$$
+$$
+W = -375,000 \text{ J}
+$$
 
 **Problem 4.3**: A 2 kg block slides up a rough inclined plane that makes an angle of 30° with the horizontal. The coefficient of kinetic friction is 0.25. If the block starts with a speed of 8 m/s, calculate the distance it travels before stopping.
 
 **Solution**:
 Normal force:
-$$N = mg\cos(30°) = 2(9.81)(0.866) = 17.0 \text{ N}$$
+$$
+N = mg\cos(30°) = 2(9.81)(0.866) = 17.0 \text{ N}
+$$
 Friction force:
-$$f = \mu_k N = 0.25(17.0) = 4.25 \text{ N}$$
+$$
+f = \mu_k N = 0.25(17.0) = 4.25 \text{ N}
+$$
 Component of weight along plane:
-$$mg\sin(30°) = 2(9.81)(0.5) = 9.81 \text{ N}$$
+$$
+mg\sin(30°) = 2(9.81)(0.5) = 9.81 \text{ N}
+$$
 Total opposing force:
-$$F_{total} = 4.25 + 9.81 = 14.06 \text{ N}$$
+$$
+F_{total} = 4.25 + 9.81 = 14.06 \text{ N}
+$$
 Using work-energy theorem:
-$$\frac{1}{2}mv_i^2 = F_{total}d$$
-$$\frac{1}{2}(2)(8)^2 = 14.06d$$
-$$d = \frac{64}{14.06} = 4.55 \text{ m}$$
+$$
+\frac{1}{2}mv_i^2 = F_{total}d
+$$
+$$
+\frac{1}{2}(2)(8)^2 = 14.06d
+$$
+$$
+d = \frac{64}{14.06} = 4.55 \text{ m}
+$$
 
 ### Problem 5: Work Done by a Spring
 
@@ -271,19 +317,31 @@ $$
 
 **Solution**:
 Work done by spring:
-$$W = \frac{1}{2}kx^2 = \frac{1}{2}(200)(0.15)^2 = 2.25 \text{ J}$$
+$$
+W = \frac{1}{2}kx^2 = \frac{1}{2}(200)(0.15)^2 = 2.25 \text{ J}
+$$
 This equals the ball's kinetic energy:
-$$2.25 = \frac{1}{2}(0.5)v^2$$
-$$v = \sqrt{\frac{4.5}{0.5}} = 3 \text{ m/s}$$
+$$
+2.25 = \frac{1}{2}(0.5)v^2
+$$
+$$
+v = \sqrt{\frac{4.5}{0.5}} = 3 \text{ m/s}
+$$
 
 **Problem 5.3**: Two springs with spring constants $k_1 = 300$ N/m and $k_2 = 500$ N/m are compressed in series by 0.2 m. Calculate the total work done.
 
 **Solution**:
 Effective spring constant for series springs:
-$$\frac{1}{k_{eff}} = \frac{1}{k_1} + \frac{1}{k_2}$$
-$$k_{eff} = \frac{k_1k_2}{k_1 + k_2} = \frac{300 \times 500}{800} = 187.5 \text{ N/m}$$
+$$
+\frac{1}{k_{eff}} = \frac{1}{k_1} + \frac{1}{k_2}
+$$
+$$
+k_{eff} = \frac{k_1k_2}{k_1 + k_2} = \frac{300 \times 500}{800} = 187.5 \text{ N/m}
+$$
 Work done:
-$$W = \frac{1}{2}k_{eff}x^2 = \frac{1}{2}(187.5)(0.2)^2 = 3.75 \text{ J}$$
+$$
+W = \frac{1}{2}k_{eff}x^2 = \frac{1}{2}(187.5)(0.2)^2 = 3.75 \text{ J}
+$$
 
 ### Problem 6: Work Done by a Variable Force
 
@@ -301,18 +359,34 @@ $$
 **Problem 6.2**: A force $F(x) = 5\sin(x)$ N acts on a particle moving from $x = 0$ to $x = \pi$ meters. Calculate the work done.
 
 **Solution**:
-$$W = \int_0^\pi 5\sin(x)dx$$
-$$W = -5\cos(x)|_0^\pi$$
-$$W = -5[\cos(\pi) - \cos(0)]$$
-$$W = -5[-1 - 1] = 10 \text{ J}$$
+$$
+W = \int_0^\pi 5\sin(x)dx
+$$
+$$
+W = -5\cos(x)|_0^\pi
+$$
+$$
+W = -5[\cos(\pi) - \cos(0)]
+$$
+$$
+W = -5[-1 - 1] = 10 \text{ J}
+$$
 
 **Problem 6.3**: A force $F(x) = 2x^3 - 4x$ N acts on an object moving from $x = 1$ to $x = 3$ meters. Find the work done.
 
 **Solution**:
-$$W = \int_1^3 (2x^3 - 4x)dx$$
-$$W = [\frac{1}{2}x^4 - 2x^2]_1^3$$
-$$W = [\frac{1}{2}(81) - 18] - [\frac{1}{2}(1) - 2]$$
-$$W = 40.5 - 18 - 0.5 + 2 = 24 \text{ J}$$
+$$
+W = \int_1^3 (2x^3 - 4x)dx
+$$
+$$
+W = [\frac{1}{2}x^4 - 2x^2]_1^3
+$$
+$$
+W = [\frac{1}{2}(81) - 18] - [\frac{1}{2}(1) - 2]
+$$
+$$
+W = 40.5 - 18 - 0.5 + 2 = 24 \text{ J}
+$$
 
 ### Problem 7: Work Done at an Angle
 
@@ -327,17 +401,27 @@ $$
 **Problem 7.2**: A worker pulls a crate up a loading ramp using a rope at an angle of 60° to the ramp. If the force applied is 200 N and the crate moves 8 meters along the ramp, calculate the work done by the applied force.
 
 **Solution**:
-$$W = F \cdot d \cdot \cos(\theta)$$
-$$W = 200 \text{ N} \times 8 \text{ m} \times \cos(60°)$$
-$$W = 1600 \times 0.5 = 800 \text{ J}$$
+$$
+W = F \cdot d \cdot \cos(\theta)
+$$
+$$
+W = 200 \text{ N} \times 8 \text{ m} \times \cos(60°)
+$$
+$$
+W = 1600 \times 0.5 = 800 \text{ J}
+$$
 
 **Problem 7.3**: A boat is pulled to shore with a force of 150 N at an angle of 35° to the horizontal. If the boat moves 15 meters, calculate the work done and the horizontal component of the force.
 
 **Solution**:
 Work done:
-$$W = F \cdot d \cdot \cos(35°) = 150 \times 15 \times 0.819 = 1,842.75 \text{ J}$$
+$$
+W = F \cdot d \cdot \cos(35°) = 150 \times 15 \times 0.819 = 1,842.75 \text{ J}
+$$
 Horizontal component:
-$$F_x = F\cos(35°) = 150 \times 0.819 = 122.85 \text{ N}$$
+$$
+F_x = F\cos(35°) = 150 \times 0.819 = 122.85 \text{ N}
+$$
 
 ### Problem 8: Work Done on an Inclined Plane
 
@@ -353,19 +437,31 @@ $$
 
 **Solution**:
 Normal force:
-$$N = mg\cos(25°) = 5 \times 9.81 \times 0.906 = 44.44 \text{ N}$$
+$$
+N = mg\cos(25°) = 5 \times 9.81 \times 0.906 = 44.44 \text{ N}
+$$
 Friction force:
-$$f = \mu N = 0.3 \times 44.44 = 13.33 \text{ N}$$
+$$
+f = \mu N = 0.3 \times 44.44 = 13.33 \text{ N}
+$$
 Work against friction:
-$$W = fd = 13.33 \times 4 = 53.32 \text{ J}$$
+$$
+W = fd = 13.33 \times 4 = 53.32 \text{ J}
+$$
 
 **Problem 8.3**: A 3 kg block slides down a frictionless inclined plane of length 6 meters at an angle of 40°. Calculate the work done by gravity.
 
 **Solution**:
 Work done by gravity:
-$$W = mgh = mgd\sin(40°)$$
-$$W = 3 \times 9.81 \times 6 \times 0.643$$
-$$W = 113.54 \text{ J}$$
+$$
+W = mgh = mgd\sin(40°)
+$$
+$$
+W = 3 \times 9.81 \times 6 \times 0.643
+$$
+$$
+W = 113.54 \text{ J}
+$$
 
 ### Problem 9: Work Done by a Person
 
@@ -381,19 +477,29 @@ $$
 
 **Solution**:
 Normal force = weight:
-$$N = mg = 50 \times 9.81 = 490.5 \text{ N}$$
+$$
+N = mg = 50 \times 9.81 = 490.5 \text{ N}
+$$
 Friction force:
-$$f = \mu N = 0.2 \times 490.5 = 98.1 \text{ N}$$
+$$
+f = \mu N = 0.2 \times 490.5 = 98.1 \text{ N}
+$$
 Work done by person:
-$$W_p = Fd = 150 \times 3 = 450 \text{ J}$$
+$$
+W_p = Fd = 150 \times 3 = 450 \text{ J}
+$$
 Work done by friction:
-$$W_f = -fd = -98.1 \times 3 = -294.3 \text{ J}$$
+$$
+W_f = -fd = -98.1 \times 3 = -294.3 \text{ J}
+$$
 
 **Problem 9.3**: A person carries a 10 kg box up a flight of stairs that rises 3 meters over a horizontal distance of 4 meters. Calculate the work done against gravity.
 
 **Solution**:
 Work against gravity only depends on vertical displacement:
-$$W = mgh = 10 \times 9.81 \times 3 = 294.3 \text{ J}$$
+$$
+W = mgh = 10 \times 9.81 \times 3 = 294.3 \text{ J}
+$$
 
 ### Problem 10: Work Done by Air Resistance
 
@@ -418,24 +524,48 @@ $$
 
 **Solution**:
 Using work-energy theorem:
-$$W = \Delta KE$$
-$$W = \frac{1}{2}m(v_f^2 - v_i^2)$$
-$$W = \frac{1}{2}(75)[(50)^2 - (60)^2]$$
-$$W = \frac{75}{2}(2500 - 3600)$$
-$$W = -41,250 \text{ J}$$
+$$
+W = \Delta KE
+$$
+$$
+W = \frac{1}{2}m(v_f^2 - v_i^2)
+$$
+$$
+W = \frac{1}{2}(75)[(50)^2 - (60)^2]
+$$
+$$
+W = \frac{75}{2}(2500 - 3600)
+$$
+$$
+W = -41,250 \text{ J}
+$$
 
 **Problem 10.3**: A baseball (mass 0.145 kg) is hit with an initial velocity of 45 m/s at an angle of 30° above horizontal. If air resistance does -100 J of work on the ball during its flight, calculate its velocity when it reaches its maximum height.
 
 **Solution**:
 Initial vertical velocity:
-$$v_{yi} = 45\sin(30°) = 22.5 \text{ m/s}$$
+$$
+v_{yi} = 45\sin(30°) = 22.5 \text{ m/s}
+$$
 Initial horizontal velocity:
-$$v_{xi} = 45\cos(30°) = 39 \text{ m/s}$$
+$$
+v_{xi} = 45\cos(30°) = 39 \text{ m/s}
+$$
 Using work-energy theorem in vertical direction:
-$$-mgh - \frac{100}{2} = \frac{1}{2}m(0 - v_{yi}^2)$$
-$$-0.145(9.81)h - 50 = -0.145(22.5)^2/2$$
-$$-1.42h - 50 = -36.6$$
+$$
+-mgh - \frac{100}{2} = \frac{1}{2}m(0 - v_{yi}^2)
+$$
+$$
+-0.145(9.81)h - 50 = -0.145(22.5)^2/2
+$$
+$$
+-1.42h - 50 = -36.6
+$$
 Maximum height:
-$$h = \frac{-13.4}{-1.42} = 9.4 \text{ m}$$
+$$
+h = \frac{-13.4}{-1.42} = 9.4 \text{ m}
+$$
 Final velocity at maximum height:
-$$v_f = v_{xi} = 39 \text{ m/s}$$
+$$
+v_f = v_{xi} = 39 \text{ m/s}
+$$

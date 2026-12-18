@@ -13,14 +13,18 @@ Reactance (X) represents the opposition to changes in current or voltage due to 
 #### 1. Inductive Reactance (XL)
 Inductive reactance represents the opposition to current change produced by an inductor. When current flows through an inductor, a magnetic field is established. Changes in this current induce a voltage that opposes the change, following Faraday's law of electromagnetic induction. The mathematical expression for inductive reactance is:
 
-$$ X_L = \omega L = 2\pi f L $$
+$$
+X_L = \omega L = 2\pi f L
+$$
 
 Here, $X_L$ is the inductive reactance in ohms, $\omega$ is the angular frequency in radians per second, $f$ is the frequency in hertz, and $L$ is the inductance in henries. Inductive reactance increases linearly with frequency, meaning that inductors present greater opposition to high-frequency currents than to low-frequency currents. In circuit analysis, inductive reactance is represented as a positive imaginary number ($jX_L$). At DC (zero frequency), an ideal inductor acts as a short circuit since $X_L = 0$. Conversely, as frequency approaches infinity, the inductive reactance approaches infinity, effectively becoming an open circuit.
 
 #### 2. Capacitive Reactance (XC)
 Capacitive reactance describes the opposition to voltage change produced by a capacitor. Capacitors store energy in an electric field between their plates. When voltage across a capacitor changes, the resulting current flow works to maintain the relationship $Q = CV$. The mathematical expression for capacitive reactance is:
 
-$$ X_C = \frac{1}{\omega C} = \frac{1}{2\pi f C} $$
+$$
+X_C = \frac{1}{\omega C} = \frac{1}{2\pi f C}
+$$
 
 Here, $X_C$ is the capacitive reactance in ohms, $\omega$ is the angular frequency, $f$ is the frequency, and $C$ is the capacitance in farads. Unlike inductive reactance, capacitive reactance decreases with increasing frequency. This means capacitors present less opposition to high-frequency currents than to low-frequency currents. In circuit analysis, capacitive reactance is represented as a negative imaginary number ($-jX_C$). At DC, an ideal capacitor acts as an open circuit since $X_C$ approaches infinity. At very high frequencies, the capacitive reactance approaches zero, effectively becoming a short circuit.
 
@@ -34,7 +38,9 @@ The frequency-dependent nature of reactance enables the creation of frequency-se
 ### Definition and Concept
 Impedance (Z) represents the total opposition to current flow in an AC circuit, extending the concept of resistance to include the effects of inductors and capacitors. Unlike pure resistance, impedance is a complex quantity that accounts for both the magnitude of opposition and the phase relationships between voltage and current. The mathematical representation of impedance combines resistance and reactance:
 
-$$ Z = R + jX $$
+$$
+Z = R + jX
+$$
 
 In this expression, $Z$ is the complex impedance in ohms, $R$ is the resistance (real part) in ohms, $X$ is the reactance (imaginary part) in ohms, and $j$ is the imaginary unit ($j = \sqrt{-1}$). The resistance component represents energy dissipation, while the reactance component represents energy storage.
 
@@ -43,19 +49,25 @@ The complex nature of impedance allows it to be represented in several equivalen
 
 #### 1. Rectangular Form
 The rectangular form expresses impedance as the sum of its real and imaginary components:
-$$ Z = R + jX $$
+$$
+Z = R + jX
+$$
 
 Where $X = X_L - X_C$ is the net reactance. This form is particularly useful for circuit analysis involving series and parallel combinations of components.
 
 #### 2. Polar Form
 The polar form expresses impedance in terms of its magnitude and phase angle:
-$$ Z = |Z| \angle \theta $$
+$$
+Z = |Z| \angle \theta
+$$
 
 The magnitude $|Z| = \sqrt{R^2 + X^2}$ represents the ratio of voltage to current amplitudes, while the phase angle $\theta = \tan^{-1}(\frac{X}{R})$ represents the phase difference between voltage and current. Polar form is especially useful for phasor analysis and power calculations.
 
 #### 3. Exponential Form
 The exponential form is mathematically equivalent to the polar form but uses complex exponential notation:
-$$ Z = |Z|e^{j\theta} $$
+$$
+Z = |Z|e^{j\theta}
+$$
 
 This representation is particularly useful in advanced circuit analysis, system theory, and when working with transfer functions.
 
@@ -63,19 +75,25 @@ This representation is particularly useful in advanced circuit analysis, system 
 
 #### 1. Resistor
 For a resistor, the impedance is simply its resistance value:
-$$ Z_R = R $$
+$$
+Z_R = R
+$$
 
 Resistors have purely real impedance with no imaginary component. This means there is no phase shift between voltage and current in a resistive circuit. The impedance of an ideal resistor remains constant regardless of frequency.
 
 #### 2. Inductor
 For an inductor, the impedance is purely imaginary and proportional to frequency:
-$$ Z_L = j\omega L = jX_L $$
+$$
+Z_L = j\omega L = jX_L
+$$
 
 The positive imaginary nature of inductive impedance causes voltage to lead current by 90°. As frequency increases, the impedance of an inductor increases linearly, making inductors useful for blocking high-frequency signals while passing low-frequency signals.
 
 #### 3. Capacitor
 For a capacitor, the impedance is also purely imaginary but inversely proportional to frequency:
-$$ Z_C = \frac{1}{j\omega C} = -j\frac{1}{\omega C} = -jX_C $$
+$$
+Z_C = \frac{1}{j\omega C} = -j\frac{1}{\omega C} = -jX_C
+$$
 
 The negative imaginary nature of capacitive impedance causes voltage to lag current by 90°. As frequency increases, the impedance of a capacitor decreases, making capacitors useful for passing high-frequency signals while blocking low-frequency signals.
 
@@ -84,23 +102,33 @@ The negative imaginary nature of capacitive impedance causes voltage to lag curr
 #### Series Connections
 In a series circuit, all components share the same current, and their impedances add directly, following the same principle as resistors in series:
 
-$$ Z_{series} = Z_1 + Z_2 + ... + Z_n $$
+$$
+Z_{series} = Z_1 + Z_2 + ... + Z_n
+$$
 
 For a series RLC circuit, the total impedance is:
-$$ Z_{series} = R + j(\omega L - \frac{1}{\omega C}) = R + j(X_L - X_C) $$
+$$
+Z_{series} = R + j(\omega L - \frac{1}{\omega C}) = R + j(X_L - X_C)
+$$
 
 This expression shows how the inductive and capacitive reactances can partially cancel each other, leading to resonance when they are equal.
 
 #### Parallel Connections
 In a parallel circuit, all components share the same voltage, and the reciprocals of their impedances (admittances) add:
 
-$$ \frac{1}{Z_{parallel}} = \frac{1}{Z_1} + \frac{1}{Z_2} + ... + \frac{1}{Z_n} $$
+$$
+\frac{1}{Z_{parallel}} = \frac{1}{Z_1} + \frac{1}{Z_2} + ... + \frac{1}{Z_n}
+$$
 
 For a parallel RLC circuit, the calculation becomes more complex:
-$$ \frac{1}{Z_{parallel}} = \frac{1}{R} + \frac{1}{j\omega L} + j\omega C $$
+$$
+\frac{1}{Z_{parallel}} = \frac{1}{R} + \frac{1}{j\omega L} + j\omega C
+$$
 
 This can be simplified to:
-$$ Z_{parallel} = \frac{R \cdot j\omega L \cdot \frac{1}{j\omega C}}{R \cdot j\omega L + R \cdot \frac{1}{j\omega C} + j\omega L \cdot \frac{1}{j\omega C}} $$
+$$
+Z_{parallel} = \frac{R \cdot j\omega L \cdot \frac{1}{j\omega C}}{R \cdot j\omega L + R \cdot \frac{1}{j\omega C} + j\omega L \cdot \frac{1}{j\omega C}}
+$$
 
 Parallel combinations often require algebraic manipulation to find the equivalent impedance in a form that provides insight into circuit behavior.
 
@@ -109,21 +137,27 @@ Parallel combinations often require algebraic manipulation to find the equivalen
 ### Admittance (Y)
 Admittance represents the ease with which alternating current flows through a circuit element or network. As the reciprocal of impedance, admittance provides an alternative approach to analyzing AC circuits, particularly those with parallel connections. The mathematical expression for admittance is:
 
-$$ Y = \frac{1}{Z} = G + jB $$
+$$
+Y = \frac{1}{Z} = G + jB
+$$
 
 In this expression, $Y$ is the complex admittance measured in siemens (S), $G$ is the conductance (real part) in siemens, and $B$ is the susceptance (imaginary part) in siemens. Just as impedance combines resistance and reactance, admittance combines conductance and susceptance.
 
 ### Conductance (G)
 Conductance represents the real part of admittance and corresponds to the energy-dissipating aspect of the circuit. For a complex impedance, the conductance is not simply the reciprocal of resistance but is given by:
 
-$$ G = \frac{1}{R} = \frac{R}{R^2 + X^2} $$
+$$
+G = \frac{1}{R} = \frac{R}{R^2 + X^2}
+$$
 
 This formula shows that conductance depends on both resistance and reactance. For a pure resistor, conductance is simply the reciprocal of resistance, but for circuits with reactance, the relationship becomes more complex.
 
 ### Susceptance (B)
 Susceptance represents the imaginary part of admittance and corresponds to the energy-storing aspect of the circuit. The mathematical expression for susceptance is:
 
-$$ B = \frac{-X}{R^2 + X^2} $$
+$$
+B = \frac{-X}{R^2 + X^2}
+$$
 
 The negative sign in this formula indicates that susceptance has the opposite sign to reactance. For specific circuit elements, the susceptance takes particular forms. Inductive susceptance is given by $B_L = -\frac{1}{X_L} = -\frac{1}{\omega L}$, which is negative and decreases in magnitude with increasing frequency. Capacitive susceptance is given by $B_C = \frac{1}{X_C} = \omega C$, which is positive and increases with frequency. These complementary behaviors are important in analyzing resonant circuits.
 
@@ -140,39 +174,57 @@ Phasor diagrams extend the concept of the impedance triangle to show the relatio
 ### Series Resonance
 Resonance represents one of the most fascinating phenomena in AC circuits, occurring when energy oscillates between the electric field of a capacitor and the magnetic field of an inductor. In a series RLC circuit, resonance occurs when the inductive reactance exactly equals the capacitive reactance:
 
-$$ X_L = X_C $$
-$$ \omega L = \frac{1}{\omega C} $$
+$$
+X_L = X_C
+$$
+$$
+\omega L = \frac{1}{\omega C}
+$$
 
 Solving this equality for frequency yields the resonant frequency:
 
-$$ \omega_0 = \frac{1}{\sqrt{LC}} $$
-$$ f_0 = \frac{1}{2\pi\sqrt{LC}} $$
+$$
+\omega_0 = \frac{1}{\sqrt{LC}}
+$$
+$$
+f_0 = \frac{1}{2\pi\sqrt{LC}}
+$$
 
 At this specific frequency, several remarkable circuit behaviors emerge. The net reactance becomes zero, leaving the circuit impedance at its minimum value, equal to just the resistance: $Z = R$. This minimum impedance results in maximum current flow for a given voltage source. The circuit operates at unity power factor, meaning voltage and current are in phase, and all power delivered to the circuit is dissipated in the resistor. Perhaps most interestingly, the voltages across the inductor and capacitor can be substantially larger than the source voltage, as they are 180° out of phase with each other and their magnitudes are Q times the source voltage.
 
 ### Parallel Resonance
 Parallel resonance occurs in RLC circuits where the components are connected in parallel rather than in series. At resonance, the condition becomes:
 
-$$ \frac{1}{X_L} = \frac{1}{X_C} $$
+$$
+\frac{1}{X_L} = \frac{1}{X_C}
+$$
 
 Which is equivalent to $X_L = X_C$. For an ideal parallel LC circuit with infinite resistance, the resonant frequency formula is identical to that of series resonance:
 
-$$ f_0 = \frac{1}{2\pi\sqrt{LC}} $$
+$$
+f_0 = \frac{1}{2\pi\sqrt{LC}}
+$$
 
 However, the circuit behavior at resonance differs significantly from series resonance. The impedance reaches its maximum value rather than its minimum, resulting in minimum line current for a given voltage source. The circuit again operates at unity power factor. A notable characteristic of parallel resonance is the potentially large circulating current between the inductor and capacitor, even while the source current remains small. This circulating current represents energy oscillating between the magnetic field of the inductor and the electric field of the capacitor.
 
 ### Quality Factor (Q)
 The quality factor, commonly denoted as Q, quantifies the "quality" of resonance in a circuit. It measures how sharply the circuit responds to frequencies near resonance and indicates the ratio of energy stored to energy dissipated per cycle. For a series resonant circuit, Q is given by:
 
-$$ Q = \frac{X_L}{R} = \frac{X_C}{R} = \frac{\omega_0 L}{R} = \frac{1}{\omega_0 CR} $$
+$$
+Q = \frac{X_L}{R} = \frac{X_C}{R} = \frac{\omega_0 L}{R} = \frac{1}{\omega_0 CR}
+$$
 
 For a parallel resonant circuit, Q takes the form:
 
-$$ Q = \frac{R}{X_L} = \frac{R}{X_C} = R\omega_0 C = \frac{R}{\omega_0 L} $$
+$$
+Q = \frac{R}{X_L} = \frac{R}{X_C} = R\omega_0 C = \frac{R}{\omega_0 L}
+$$
 
 A higher Q value indicates a more selective circuit with a sharper resonance peak. The Q factor directly relates to the bandwidth of the resonant circuit, which is the frequency range over which the response remains within 70.7% (3 dB) of its maximum value:
 
-$$ BW = \frac{f_0}{Q} $$
+$$
+BW = \frac{f_0}{Q}
+$$
 
 This relationship shows that higher Q circuits have narrower bandwidths, making them more selective but also more sensitive to component variations and environmental factors.
 
@@ -184,7 +236,9 @@ Impedance matching represents a critical concept in electrical engineering with 
 ### Maximum Power Transfer Theorem
 The maximum power transfer theorem provides the theoretical foundation for impedance matching. According to this theorem, maximum power is transferred from a source to a load when the load impedance equals the complex conjugate of the source impedance:
 
-$$ Z_{load} = Z_{source}^* $$
+$$
+Z_{load} = Z_{source}^*
+$$
 
 The complex conjugate relationship means that the resistive parts must be equal, while the reactive parts must be equal in magnitude but opposite in sign. For purely resistive circuits, this simplifies to matching the load resistance to the source resistance. For complex impedances, proper matching requires both resistance matching and reactance cancellation. This principle is particularly important in applications where power delivery is critical, such as audio amplifiers, RF transmitters, and power distribution systems.
 

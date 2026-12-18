@@ -4,7 +4,9 @@ In series RLC circuits, resonance occurs when the inductive reactance and capaci
 
 At the resonant frequency, the circuit impedance is purely resistive and at its minimum value:
 
-$$f_0 = \frac{1}{2\pi\sqrt{LC}}$$
+$$
+f_0 = \frac{1}{2\pi\sqrt{LC}}
+$$
 
 Where:
 - $f_0$ is the resonant frequency in Hz

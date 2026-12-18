@@ -14,11 +14,15 @@ In quantum mechanics, a central potential depends only on the distance from a fi
 
 The time-independent Schrödinger equation for a particle of mass $m$ in a central potential $V(r)$ is:
 
-$$-\frac{\hbar^2}{2m}\nabla^2\psi(\vec{r}) + V(r)\psi(\vec{r}) = E\psi(\vec{r})$$
+$$
+-\frac{\hbar^2}{2m}\nabla^2\psi(\vec{r}) + V(r)\psi(\vec{r}) = E\psi(\vec{r})
+$$
 
 In spherical coordinates $(r, \theta, \phi)$, the Laplacian operator takes the form:
 
-$$\nabla^2 = \frac{1}{r^2}\frac{\partial}{\partial r}\left(r^2\frac{\partial}{\partial r}\right) + \frac{1}{r^2\sin\theta}\frac{\partial}{\partial \theta}\left(\sin\theta\frac{\partial}{\partial \theta}\right) + \frac{1}{r^2\sin^2\theta}\frac{\partial^2}{\partial \phi^2}$$
+$$
+\nabla^2 = \frac{1}{r^2}\frac{\partial}{\partial r}\left(r^2\frac{\partial}{\partial r}\right) + \frac{1}{r^2\sin\theta}\frac{\partial}{\partial \theta}\left(\sin\theta\frac{\partial}{\partial \theta}\right) + \frac{1}{r^2\sin^2\theta}\frac{\partial^2}{\partial \phi^2}
+$$
 
 The central nature of the potential allows us to separate variables by writing $\psi(r, \theta, \phi) = R(r)Y(\theta, \phi)$, where $R(r)$ is the radial function and $Y(\theta, \phi)$ represents the angular dependence.
 
@@ -26,18 +30,28 @@ The central nature of the potential allows us to separate variables by writing $
 
 The angular part of the wavefunction satisfies the eigenvalue equation:
 
-$$\hat{L}^2 Y_{lm}(\theta, \phi) = l(l+1)\hbar^2 Y_{lm}(\theta, \phi)$$
-$$\hat{L}_z Y_{lm}(\theta, \phi) = m\hbar Y_{lm}(\theta, \phi)$$
+$$
+\hat{L}^2 Y_{lm}(\theta, \phi) = l(l+1)\hbar^2 Y_{lm}(\theta, \phi)
+$$
+$$
+\hat{L}_z Y_{lm}(\theta, \phi) = m\hbar Y_{lm}(\theta, \phi)
+$$
 
 Here, $\hat{L}^2$ is the square of the angular momentum operator, $\hat{L}_z$ is the z-component of angular momentum, $l$ is the angular momentum quantum number (taking values $0, 1, 2, ...$), and $m$ is the magnetic quantum number (taking values $-l, -l+1, ..., 0, ..., l-1, l$).
 
 The solutions to these equations are the spherical harmonics, $Y_{lm}(\theta, \phi)$, which form a complete orthonormal set of functions on the surface of a sphere. The first few spherical harmonics are:
 
-$$Y_{00}(\theta, \phi) = \frac{1}{\sqrt{4\pi}}$$
+$$
+Y_{00}(\theta, \phi) = \frac{1}{\sqrt{4\pi}}
+$$
 
-$$Y_{10}(\theta, \phi) = \sqrt{\frac{3}{4\pi}}\cos\theta$$
+$$
+Y_{10}(\theta, \phi) = \sqrt{\frac{3}{4\pi}}\cos\theta
+$$
 
-$$Y_{1\pm1}(\theta, \phi) = \mp\sqrt{\frac{3}{8\pi}}\sin\theta e^{\pm i\phi}$$
+$$
+Y_{1\pm1}(\theta, \phi) = \mp\sqrt{\frac{3}{8\pi}}\sin\theta e^{\pm i\phi}
+$$
 
 The physical significance of these quantum numbers becomes evident when we consider the angular momentum: $l$ determines the magnitude of angular momentum $(|\vec{L}| = \sqrt{l(l+1)}\hbar)$, while $m$ specifies the z-component $(L_z = m\hbar)$.
 
@@ -47,11 +61,15 @@ The physical significance of these quantum numbers becomes evident when we consi
 
 After separating the angular variables, we obtain the radial equation:
 
-$$-\frac{\hbar^2}{2m}\left[\frac{1}{r^2}\frac{d}{dr}\left(r^2\frac{dR(r)}{dr}\right) - \frac{l(l+1)}{r^2}R(r)\right] + V(r)R(r) = ER(r)$$
+$$
+-\frac{\hbar^2}{2m}\left[\frac{1}{r^2}\frac{d}{dr}\left(r^2\frac{dR(r)}{dr}\right) - \frac{l(l+1)}{r^2}R(r)\right] + V(r)R(r) = ER(r)
+$$
 
 The term $\frac{l(l+1)\hbar^2}{2mr^2}$ acts as an effective potential that combines with $V(r)$ to create a centrifugal barrier for $l > 0$. This equation can be simplified by defining a new function $u(r) = rR(r)$, resulting in:
 
-$$-\frac{\hbar^2}{2m}\frac{d^2u(r)}{dr^2} + \left[V(r) + \frac{l(l+1)\hbar^2}{2mr^2}\right]u(r) = Eu(r)$$
+$$
+-\frac{\hbar^2}{2m}\frac{d^2u(r)}{dr^2} + \left[V(r) + \frac{l(l+1)\hbar^2}{2mr^2}\right]u(r) = Eu(r)
+$$
 
 This transformation converts the radial equation into a one-dimensional Schrödinger equation with an effective potential $V_{\text{eff}}(r) = V(r) + \frac{l(l+1)\hbar^2}{2mr^2}$.
 
@@ -59,7 +77,9 @@ This transformation converts the radial equation into a one-dimensional Schrödi
 
 The hydrogen atom consists of a proton (nucleus) and an electron interacting through the Coulomb potential:
 
-$$V(r) = -\frac{e^2}{4\pi\epsilon_0 r} = -\frac{k_e e^2}{r}$$
+$$
+V(r) = -\frac{e^2}{4\pi\epsilon_0 r} = -\frac{k_e e^2}{r}
+$$
 
 where $e$ is the elementary charge, $\epsilon_0$ is the permittivity of free space, and $k_e = \frac{1}{4\pi\epsilon_0}$ is Coulomb's constant.
 
@@ -67,25 +87,33 @@ where $e$ is the elementary charge, $\epsilon_0$ is the permittivity of free spa
 
 The radial equation for hydrogen becomes:
 
-$$-\frac{\hbar^2}{2\mu}\frac{d^2u(r)}{dr^2} + \left[-\frac{k_e e^2}{r} + \frac{l(l+1)\hbar^2}{2\mu r^2}\right]u(r) = Eu(r)$$
+$$
+-\frac{\hbar^2}{2\mu}\frac{d^2u(r)}{dr^2} + \left[-\frac{k_e e^2}{r} + \frac{l(l+1)\hbar^2}{2\mu r^2}\right]u(r) = Eu(r)
+$$
 
 where $\mu$ is the reduced mass of the electron-proton system, approximately equal to the electron mass $m_e$ since the proton is much more massive.
 
 Solving this equation yields the energy eigenvalues:
 
-$$E_n = -\frac{\mu k_e^2 e^4}{2\hbar^2 n^2} = -\frac{13.6 \text{ eV}}{n^2}$$
+$$
+E_n = -\frac{\mu k_e^2 e^4}{2\hbar^2 n^2} = -\frac{13.6 \text{ eV}}{n^2}
+$$
 
 where $n$ is the principal quantum number, taking values $1, 2, 3, ...$. The energy depends only on $n$, not on $l$ or $m$, leading to degeneracy in the energy levels.
 
 The radial functions are associated Laguerre polynomials multiplied by exponential factors. For the ground state ($n=1, l=0$), the radial function is:
 
-$$R_{10}(r) = 2\left(\frac{Z}{a_0}\right)^{3/2}e^{-Zr/a_0}$$
+$$
+R_{10}(r) = 2\left(\frac{Z}{a_0}\right)^{3/2}e^{-Zr/a_0}
+$$
 
 where $a_0 = \frac{4\pi\epsilon_0\hbar^2}{\mu e^2} \approx 0.529 \times 10^{-10}$ m is the Bohr radius and $Z$ is the nuclear charge (Z=1 for hydrogen).
 
 The complete wavefunction for the hydrogen atom is the product of the radial and angular parts:
 
-$$\psi_{nlm}(r, \theta, \phi) = R_{nl}(r)Y_{lm}(\theta, \phi)$$
+$$
+\psi_{nlm}(r, \theta, \phi) = R_{nl}(r)Y_{lm}(\theta, \phi)
+$$
 
 ## Quantum Numbers and Selection Rules
 
@@ -111,7 +139,9 @@ The complete description of the hydrogen atom includes the electron's intrinsic 
 
 When we account for spin, the complete wavefunction becomes:
 
-$$\psi_{nlm_lm_s}(r, \theta, \phi, \sigma) = R_{nl}(r)Y_{lm_l}(\theta, \phi)\chi_{m_s}(\sigma)$$
+$$
+\psi_{nlm_lm_s}(r, \theta, \phi, \sigma) = R_{nl}(r)Y_{lm_l}(\theta, \phi)\chi_{m_s}(\sigma)
+$$
 
 where $\chi_{m_s}(\sigma)$ represents the spin function, and $\sigma$ is the spin variable.
 
@@ -124,11 +154,15 @@ The inclusion of spin explains the fine structure in the hydrogen spectrum, resu
 External fields break the spherical symmetry of the hydrogen atom, lifting the degeneracy of energy levels:
 
 1. **Zeeman Effect**: When a magnetic field is applied, the energy levels split according to the magnetic quantum number $m$, with the energy shift given by:
-   $$\Delta E = \mu_B B m_l g_l$$
+   $$
+   \Delta E = \mu_B B m_l g_l
+   $$
    where $\mu_B$ is the Bohr magneton, $B$ is the magnetic field strength, and $g_l$ is the Landé g-factor.
 
 2. **Stark Effect**: When an electric field is applied, the energy levels split due to the interaction between the field and the atom's electric dipole moment:
-   $$\Delta E \propto E \cdot \langle \psi | \vec{r} | \psi \rangle$$
+   $$
+   \Delta E \propto E \cdot \langle \psi | \vec{r} | \psi \rangle
+   $$
    where $E$ is the electric field strength and $\vec{r}$ is the position operator.
 
 These effects provide experimental verification of quantum theory and serve as techniques for spectroscopic analysis.
@@ -154,10 +188,14 @@ These methods extend the study of central potentials beyond exactly solvable sys
 The hydrogen atom model extends to several related systems:
 
 1. **Hydrogen-like Ions**: For single-electron ions with nuclear charge $Z$ (like He$^+$, Li$^{2+}$), the energy levels scale as:
-   $$E_n = -\frac{Z^2 \times 13.6 \text{ eV}}{n^2}$$
+   $$
+   E_n = -\frac{Z^2 \times 13.6 \text{ eV}}{n^2}
+   $$
 
 2. **Quantum Defect Theory**: For alkali metals (with one valence electron), the energy levels can be approximated as:
-   $$E_n = -\frac{13.6 \text{ eV}}{(n-\delta_l)^2}$$
+   $$
+   E_n = -\frac{13.6 \text{ eV}}{(n-\delta_l)^2}
+   $$
    where $\delta_l$ is the quantum defect that accounts for the screening effect of inner electrons.
 
 3. **Muonic Hydrogen**: Replacing the electron with a muon (which is about 207 times heavier) results in energy levels about 207 times deeper and orbital radii about 207 times smaller, providing tests of QED and measurements of the proton size.
@@ -176,7 +214,9 @@ The non-relativistic Schrödinger equation provides an excellent first approxima
 
 The Dirac equation provides a fully relativistic treatment of the hydrogen atom, predicting the fine structure correctly and explaining the intrinsic spin of the electron. The energy levels in the Dirac theory are:
 
-$$E_{n,j} = m_ec^2\left[1 + \frac{(Z\alpha)^2}{(n-j-1/2+\sqrt{(j+1/2)^2-(Z\alpha)^2})^2}\right]^{-1/2}$$
+$$
+E_{n,j} = m_ec^2\left[1 + \frac{(Z\alpha)^2}{(n-j-1/2+\sqrt{(j+1/2)^2-(Z\alpha)^2})^2}\right]^{-1/2}
+$$
 
 where $\alpha \approx 1/137$ is the fine structure constant and $j$ is the total angular momentum quantum number.
 
@@ -213,7 +253,9 @@ Below are ten practice problems to help consolidate your understanding of centra
 
 **Answer:** The energy of a state with principal quantum number $n$ is given by $E_n = -\frac{13.6 \text{ eV}}{n^2}$. For the first excited state ($n=2$):
 
-$$E_2 = -\frac{13.6 \text{ eV}}{2^2} = -\frac{13.6 \text{ eV}}{4} = -3.4 \text{ eV}$$
+$$
+E_2 = -\frac{13.6 \text{ eV}}{2^2} = -\frac{13.6 \text{ eV}}{4} = -3.4 \text{ eV}
+$$
 
 This is one-fourth the magnitude of the ground state energy (-13.6 eV).
 
@@ -222,7 +264,9 @@ This is one-fourth the magnitude of the ground state energy (-13.6 eV).
 
 **Answer:** For the hydrogen atom, the radial probability density is $P(r) = r^2|R_{nl}(r)|^2$. For 2p orbitals ($n=2, l=1$), the most probable radius occurs at $r = 4a_0$, where $a_0$ is the Bohr radius. Therefore:
 
-$$r_{\text{most probable}} = 4 \times 0.529 \text{ Å} = 2.116 \text{ Å}$$
+$$
+r_{\text{most probable}} = 4 \times 0.529 \text{ Å} = 2.116 \text{ Å}
+$$
 
 This illustrates how excited states have electron probability densities that peak farther from the nucleus.
 
@@ -245,7 +289,9 @@ The most common transitions would be 3d → 2p (emission) and 3d → 4f (absorpt
 
 **Answer:** For a state with angular momentum quantum number $l$, the magnitude of the orbital angular momentum is given by $|\vec{L}| = \sqrt{l(l+1)}\hbar$. For a 3d orbital, $l=2$, so:
 
-$$|\vec{L}| = \sqrt{2(2+1)}\hbar = \sqrt{6}\hbar \approx 2.45\hbar$$
+$$
+|\vec{L}| = \sqrt{2(2+1)}\hbar = \sqrt{6}\hbar \approx 2.45\hbar
+$$
 
 This means the angular momentum is approximately 2.45 times the reduced Planck constant.
 
@@ -254,11 +300,15 @@ This means the angular momentum is approximately 2.45 times the reduced Planck c
 
 **Answer:** The energy difference between the states is:
 
-$$\Delta E = E_2 - E_3 = -\frac{13.6 \text{ eV}}{2^2} - \left(-\frac{13.6 \text{ eV}}{3^2}\right) = -3.4 \text{ eV} - (-1.51 \text{ eV}) = -1.89 \text{ eV}$$
+$$
+\Delta E = E_2 - E_3 = -\frac{13.6 \text{ eV}}{2^2} - \left(-\frac{13.6 \text{ eV}}{3^2}\right) = -3.4 \text{ eV} - (-1.51 \text{ eV}) = -1.89 \text{ eV}
+$$
 
 The negative sign indicates energy is released. Using the relation $E = \frac{hc}{\lambda}$:
 
-$$\lambda = \frac{hc}{|\Delta E|} = \frac{1240 \text{ eV} \cdot \text{nm}}{1.89 \text{ eV}} = 656 \text{ nm}$$
+$$
+\lambda = \frac{hc}{|\Delta E|} = \frac{1240 \text{ eV} \cdot \text{nm}}{1.89 \text{ eV}} = 656 \text{ nm}
+$$
 
 This corresponds to the H-α line in the Balmer series, which appears red in the visible spectrum.
 
@@ -269,7 +319,9 @@ This corresponds to the H-α line in the Balmer series, which appears red in the
 
 For the 2p state, $l=1$, so $m_l = -1, 0, 1$. The energy difference between adjacent levels is:
 
-$$\Delta E = \mu_B B \Delta m_l g_l = 5.788 \times 10^{-5} \text{ eV/T} \times 1.0 \text{ T} \times 1 \times 1 = 5.788 \times 10^{-5} \text{ eV}$$
+$$
+\Delta E = \mu_B B \Delta m_l g_l = 5.788 \times 10^{-5} \text{ eV/T} \times 1.0 \text{ T} \times 1 \times 1 = 5.788 \times 10^{-5} \text{ eV}
+$$
 
 This small energy splitting can be detected spectroscopically as a splitting of the spectral lines.
 
@@ -280,13 +332,19 @@ This small energy splitting can be detected spectroscopically as a splitting of 
 
 For $Y_{10}(\theta, \phi) = \sqrt{\frac{3}{4\pi}}\cos\theta$:
 
-$$\int_0^{2\pi}\int_0^{\pi} \left|\sqrt{\frac{3}{4\pi}}\cos\theta\right|^2 \sin\theta d\theta d\phi = \frac{3}{4\pi}\int_0^{2\pi}d\phi \int_0^{\pi} \cos^2\theta \sin\theta d\theta$$
+$$
+\int_0^{2\pi}\int_0^{\pi} \left|\sqrt{\frac{3}{4\pi}}\cos\theta\right|^2 \sin\theta d\theta d\phi = \frac{3}{4\pi}\int_0^{2\pi}d\phi \int_0^{\pi} \cos^2\theta \sin\theta d\theta
+$$
 
-$$= \frac{3}{4\pi} \times 2\pi \times \int_0^{\pi} \cos^2\theta \sin\theta d\theta = \frac{3}{2} \times \int_0^{\pi} \cos^2\theta \sin\theta d\theta$$
+$$
+= \frac{3}{4\pi} \times 2\pi \times \int_0^{\pi} \cos^2\theta \sin\theta d\theta = \frac{3}{2} \times \int_0^{\pi} \cos^2\theta \sin\theta d\theta
+$$
 
 Using the substitution $u = \cos\theta$, $du = -\sin\theta d\theta$, and the limits change from $\theta=0$ to $u=1$ and from $\theta=\pi$ to $u=-1$:
 
-$$\frac{3}{2} \times \int_{1}^{-1} u^2 (-du) = \frac{3}{2} \times \int_{-1}^{1} u^2 du = \frac{3}{2} \times \left[\frac{u^3}{3}\right]_{-1}^{1} = \frac{3}{2} \times \frac{2}{3} = 1$$
+$$
+\frac{3}{2} \times \int_{1}^{-1} u^2 (-du) = \frac{3}{2} \times \int_{-1}^{1} u^2 du = \frac{3}{2} \times \left[\frac{u^3}{3}\right]_{-1}^{1} = \frac{3}{2} \times \frac{2}{3} = 1
+$$
 
 Therefore, $Y_{10}(\theta, \phi)$ is properly normalized.
 
@@ -295,15 +353,21 @@ Therefore, $Y_{10}(\theta, \phi)$ is properly normalized.
 
 **Answer:** According to the Heisenberg uncertainty principle, $\Delta x \cdot \Delta p \geq \frac{\hbar}{2}$. If we take $\Delta x \approx a_0$ for the ground state, then:
 
-$$\Delta p \geq \frac{\hbar}{2\Delta x} = \frac{\hbar}{2a_0}$$
+$$
+\Delta p \geq \frac{\hbar}{2\Delta x} = \frac{\hbar}{2a_0}
+$$
 
 Since $a_0 = \frac{\hbar^2}{m_e e^2 k_e}$, we can rewrite:
 
-$$\Delta p \geq \frac{\hbar}{2} \times \frac{m_e e^2 k_e}{\hbar^2} = \frac{m_e e^2 k_e}{2\hbar}$$
+$$
+\Delta p \geq \frac{\hbar}{2} \times \frac{m_e e^2 k_e}{\hbar^2} = \frac{m_e e^2 k_e}{2\hbar}
+$$
 
 Substituting values: $m_e = 9.11 \times 10^{-31}$ kg, $e = 1.602 \times 10^{-19}$ C, $k_e = 8.99 \times 10^9$ N·m²/C², $\hbar = 1.055 \times 10^{-34}$ J·s:
 
-$$\Delta p \gtrsim 1.92 \times 10^{-24} \text{ kg} \cdot \text{m/s}$$
+$$
+\Delta p \gtrsim 1.92 \times 10^{-24} \text{ kg} \cdot \text{m/s}
+$$
 
 This corresponds to an uncertainty in velocity of about $2.1 \times 10^6 \text{ m/s}$, which is significant compared to the expected orbital velocity.
 
@@ -312,15 +376,21 @@ This corresponds to an uncertainty in velocity of about $2.1 \times 10^6 \text{ 
 
 **Answer:** For hydrogen-like ions with nuclear charge Z, the energy formula is scaled by Z²:
 
-$$E_n = -\frac{Z^2 \times 13.6 \text{ eV}}{n^2}$$
+$$
+E_n = -\frac{Z^2 \times 13.6 \text{ eV}}{n^2}
+$$
 
 For the ground state of He⁺ (Z=2, n=1):
 
-$$E_1 = -\frac{2^2 \times 13.6 \text{ eV}}{1^2} = -54.4 \text{ eV}$$
+$$
+E_1 = -\frac{2^2 \times 13.6 \text{ eV}}{1^2} = -54.4 \text{ eV}
+$$
 
 The Bohr radius scales inversely with Z:
 
-$$a_0(Z) = \frac{a_0(Z=1)}{Z} = \frac{0.529 \text{ Å}}{2} = 0.2645 \text{ Å}$$
+$$
+a_0(Z) = \frac{a_0(Z=1)}{Z} = \frac{0.529 \text{ Å}}{2} = 0.2645 \text{ Å}
+$$
 
 This shows that the electron in He⁺ is bound more tightly (higher energy magnitude) and orbits closer to the nucleus than in hydrogen.
 
@@ -332,11 +402,17 @@ This shows that the electron in He⁺ is bound more tightly (higher energy magni
 The energy of the n=3 level is E₃ = -1.51 eV, and the 3s₁/₂ state has negligible fine structure shift.
 
 Therefore:
-$$\Delta E = E_{3s_{1/2}} - E_{2p_{3/2}} = -1.51 \text{ eV} - (-3.4 \text{ eV} + 4.5 \times 10^{-5} \text{ eV})$$
-$$\Delta E = -1.51 \text{ eV} - (-3.39955 \text{ eV}) = 1.88955 \text{ eV}$$
+$$
+\Delta E = E_{3s_{1/2}} - E_{2p_{3/2}} = -1.51 \text{ eV} - (-3.4 \text{ eV} + 4.5 \times 10^{-5} \text{ eV})
+$$
+$$
+\Delta E = -1.51 \text{ eV} - (-3.39955 \text{ eV}) = 1.88955 \text{ eV}
+$$
 
 The wavelength is then:
-$$\lambda = \frac{hc}{\Delta E} = \frac{1240 \text{ eV} \cdot \text{nm}}{1.88955 \text{ eV}} = 656.2 \text{ nm}$$
+$$
+\lambda = \frac{hc}{\Delta E} = \frac{1240 \text{ eV} \cdot \text{nm}}{1.88955 \text{ eV}} = 656.2 \text{ nm}
+$$
 
 This is very close to the wavelength of the H-α line but with a tiny shift due to fine structure, illustrating how high-resolution spectroscopy can resolve these subtle quantum effects. 
 

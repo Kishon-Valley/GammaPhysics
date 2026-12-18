@@ -38,12 +38,16 @@ In this elegant approach, portions of the same wavefront take different paths be
 
 1. Young's Double-Slit:
    Path difference at point P:
-   $$\Delta r = d\sin\theta$$
+   $$
+   \Delta r = d\sin\theta
+   $$
    where d is slit separation
 
 2. Fresnel's Biprism:
    Equivalent source separation:
-   $$a = 2h(n-1)\alpha$$
+   $$
+   a = 2h(n-1)\alpha
+   $$
    where:
    - h is height above prism base
    - n is refractive index
@@ -51,7 +55,9 @@ In this elegant approach, portions of the same wavefront take different paths be
 
 3. Lloyd's Mirror:
    Path difference includes π phase shift:
-   $$\Delta\phi = \frac{2\pi}{\lambda}\Delta r + \pi$$
+   $$
+   \Delta\phi = \frac{2\pi}{\lambda}\Delta r + \pi
+   $$
 
 ### Division of Amplitude
 
@@ -59,17 +65,23 @@ This technique splits the amplitude of a single wave through partial reflection 
 
 1. Thin Films:
    Phase difference includes both path and reflection:
-   $$\Delta\phi = \frac{4\pi nt\cos\theta}{\lambda} + \delta_r$$
+   $$
+   \Delta\phi = \frac{4\pi nt\cos\theta}{\lambda} + \delta_r
+   $$
    where δr is reflection phase shift
 
 2. Michelson Interferometer:
    Optical path difference:
-   $$\Delta r = 2(L_1 - L_2)$$
+   $$
+   \Delta r = 2(L_1 - L_2)
+   $$
    where L1, L2 are arm lengths
 
 3. Fabry-Pérot:
    Multiple beam interference with:
-   $$T = \frac{(1-R)^2}{1 + R^2 - 2R\cos\delta}$$
+   $$
+   T = \frac{(1-R)^2}{1 + R^2 - 2R\cos\delta}
+   $$
    where:
    - T is transmission
    - R is reflection coefficient
@@ -157,16 +169,24 @@ Light waves meeting in space create a mesmerizing choreography of brightness and
 
 When light waves overlap, their electric fields combine according to the superposition principle. For two waves with the same frequency but potentially different amplitudes and phases:
 
-$$E_1 = A_1\cos(kx - \omega t)$$
-$$E_2 = A_2\cos(kx - \omega t + \Delta\phi)$$
+$$
+E_1 = A_1\cos(kx - \omega t)
+$$
+$$
+E_2 = A_2\cos(kx - \omega t + \Delta\phi)
+$$
 
 The resultant field follows vector addition:
 
-$$E_{total} = E_1 + E_2 = A_1\cos(kx - \omega t) + A_2\cos(kx - \omega t + \Delta\phi)$$
+$$
+E_{total} = E_1 + E_2 = A_1\cos(kx - \omega t) + A_2\cos(kx - \omega t + \Delta\phi)
+$$
 
 Light intensity, proportional to the time-averaged square of the electric field, becomes:
 
-$$I = I_1 + I_2 + 2\sqrt{I_1I_2}\cos(\Delta\phi)$$
+$$
+I = I_1 + I_2 + 2\sqrt{I_1I_2}\cos(\Delta\phi)
+$$
 
 where:
 - I₁, I₂ are individual wave intensities
@@ -176,7 +196,9 @@ where:
 
 The phase difference between waves often arises from path differences:
 
-$$\Delta\phi = \frac{2\pi}{\lambda}\Delta r$$
+$$
+\Delta\phi = \frac{2\pi}{\lambda}\Delta r
+$$
 
 where:
 - λ is the wavelength
@@ -184,13 +206,21 @@ where:
 
 This relationship leads to constructive interference when:
 
-$$\Delta r = m\lambda$$
-$$\Delta\phi = 2\pi m$$
+$$
+\Delta r = m\lambda
+$$
+$$
+\Delta\phi = 2\pi m
+$$
 
 And destructive interference when:
 
-$$\Delta r = (m + \frac{1}{2})\lambda$$
-$$\Delta\phi = (2m + 1)\pi$$
+$$
+\Delta r = (m + \frac{1}{2})\lambda
+$$
+$$
+\Delta\phi = (2m + 1)\pi
+$$
 
 where m represents any integer.
 
@@ -198,11 +228,15 @@ where m represents any integer.
 
 Nature displays interference in soap bubbles and oil slicks. For a thin film of thickness t and refractive index n, the phase difference includes both path length and reflection phase shifts:
 
-$$\Delta\phi = \frac{4\pi nt\cos\theta}{\lambda} + \pi$$
+$$
+\Delta\phi = \frac{4\pi nt\cos\theta}{\lambda} + \pi
+$$
 
 The additional π term accounts for phase reversal upon reflection from the higher index medium. Constructive interference produces the vibrant colors when:
 
-$$2nt\cos\theta = (m + \frac{1}{2})\lambda$$
+$$
+2nt\cos\theta = (m + \frac{1}{2})\lambda
+$$
 
 ## Temporal and Spatial Coherence
 
@@ -211,12 +245,16 @@ The visibility of interference patterns depends on coherence:
 1. Temporal Coherence:
    The coherence length (Lc) relates to spectral width:
    
-   $$L_c = \frac{\lambda^2}{\Delta\lambda}$$
+   $$
+   L_c = \frac{\lambda^2}{\Delta\lambda}
+   $$
 
 2. Spatial Coherence:
    The coherence area (Ac) depends on source size and distance:
    
-   $$A_c = (\frac{\lambda R}{a})^2$$
+   $$
+   A_c = (\frac{\lambda R}{a})^2
+   $$
 
    where:
    - R is distance from source
@@ -226,7 +264,9 @@ The visibility of interference patterns depends on coherence:
 
 When N waves of equal amplitude interfere, the intensity distribution follows:
 
-$$I = I_0\left(\frac{\sin(N\Delta\phi/2)}{\sin(\Delta\phi/2)}\right)^2$$
+$$
+I = I_0\left(\frac{\sin(N\Delta\phi/2)}{\sin(\Delta\phi/2)}\right)^2
+$$
 
 This produces sharper maxima as N increases, forming the basis for diffraction gratings.
 
@@ -235,26 +275,36 @@ This produces sharper maxima as N increases, forming the basis for diffraction g
 1. Interferometry:
    Path difference measurement with precision:
    
-   $$\Delta r = \frac{m\lambda}{2}$$
+   $$
+   \Delta r = \frac{m\lambda}{2}
+   $$
 
 2. Anti-reflection Coatings:
    Optimal thickness for destructive interference:
    
-   $$t = \frac{\lambda}{4n}$$
+   $$
+   t = \frac{\lambda}{4n}
+   $$
 
 3. Fabry-Pérot Interferometer:
    Transmission peaks occur when:
    
-   $$2nd\cos\theta = m\lambda$$
+   $$
+   2nd\cos\theta = m\lambda
+   $$
 
    The finesse (F) determines peak sharpness:
    
-   $$F = \frac{\pi\sqrt{R}}{1-R}$$
+   $$
+   F = \frac{\pi\sqrt{R}}{1-R}
+   $$
 
 4. Holography:
    The interference pattern intensity:
    
-   $$I(x,y) = |E_r|^2 + |E_o|^2 + 2|E_r||E_o|\cos[\phi_r(x,y) - \phi_o(x,y)]$$
+   $$
+   I(x,y) = |E_r|^2 + |E_o|^2 + 2|E_r||E_o|\cos[\phi_r(x,y) - \phi_o(x,y)]
+   $$
 
    where Er and Eo are reference and object waves.
 
@@ -275,14 +325,20 @@ c) What happens to the fringe visibility if one slit is partially covered, reduc
 
 **Solution**:
 a) Fringe spacing:
-   $$y = \frac{\lambda L}{d} = \frac{632.8 \times 10^{-9} \times 2}{0.2 \times 10^{-3}} = 6.33\text{ mm}$$
+   $$
+   y = \frac{\lambda L}{d} = \frac{632.8 \times 10^{-9} \times 2}{0.2 \times 10^{-3}} = 6.33\text{ mm}
+   $$
 
 b) At 3 meters:
-   $$y_{new} = \frac{632.8 \times 10^{-9} \times 3}{0.2 \times 10^{-3}} = 9.49\text{ mm}$$
+   $$
+   y_{new} = \frac{632.8 \times 10^{-9} \times 3}{0.2 \times 10^{-3}} = 9.49\text{ mm}
+   $$
    The spacing increases proportionally with distance.
 
 c) Visibility calculation:
-   $$V = \frac{2\sqrt{I_1I_2}}{I_1 + I_2} = \frac{2\sqrt{1 \times 0.25}}{1 + 0.25} = 0.80$$
+   $$
+   V = \frac{2\sqrt{I_1I_2}}{I_1 + I_2} = \frac{2\sqrt{1 \times 0.25}}{1 + 0.25} = 0.80
+   $$
    The contrast reduces to 80% of perfect visibility.
 
 ### Problem 2: Thin Film Interference
@@ -296,14 +352,20 @@ c) Calculate the reflection coefficient at the design wavelength.
 
 **Solution**:
 a) Minimum thickness for destructive interference:
-   $$t = \frac{\lambda}{4n} = \frac{550 \times 10^{-9}}{4 \times 1.38} = 99.6\text{ nm}$$
+   $$
+   t = \frac{\lambda}{4n} = \frac{550 \times 10^{-9}}{4 \times 1.38} = 99.6\text{ nm}
+   $$
 
 b) Maximum reflection occurs when:
-   $$\lambda_{max} = \frac{4nt}{2} = 275\text{ nm}$$
+   $$
+   \lambda_{max} = \frac{4nt}{2} = 275\text{ nm}
+   $$
    This is in the UV region.
 
 c) Reflection coefficient:
-   $$r = \left|\frac{n_1 - n_2}{n_1 + n_2}\right|^2 = \left|\frac{1.38 - 1.52}{1.38 + 1.52}\right|^2 = 0.002$$
+   $$
+   r = \left|\frac{n_1 - n_2}{n_1 + n_2}\right|^2 = \left|\frac{1.38 - 1.52}{1.38 + 1.52}\right|^2 = 0.002
+   $$
    Only 0.2% of light is reflected.
 
 ### Problem 3: Michelson Interferometer
@@ -317,13 +379,19 @@ c) If the light source has Δλ = 0.1 nm, what is the coherence length?
 
 **Solution**:
 a) Mirror movement:
-   $$\Delta L = \frac{N\lambda}{2} = \frac{100 \times 546 \times 10^{-9}}{2} = 27.3\text{ μm}$$
+   $$
+   \Delta L = \frac{N\lambda}{2} = \frac{100 \times 546 \times 10^{-9}}{2} = 27.3\text{ μm}
+   $$
 
 b) Minimum movement:
-   $$\Delta L_{min} = \frac{\lambda}{4} = 136.5\text{ nm}$$
+   $$
+   \Delta L_{min} = \frac{\lambda}{4} = 136.5\text{ nm}
+   $$
 
 c) Coherence length:
-   $$L_c = \frac{\lambda^2}{\Delta\lambda} = \frac{(546 \times 10^{-9})^2}{0.1 \times 10^{-9}} = 3.0\text{ mm}$$
+   $$
+   L_c = \frac{\lambda^2}{\Delta\lambda} = \frac{(546 \times 10^{-9})^2}{0.1 \times 10^{-9}} = 3.0\text{ mm}
+   $$
 
 ### Problem 4: Multiple-Beam Interference
 
@@ -336,13 +404,19 @@ c) How many orders of interference are visible within 1 nm wavelength range?
 
 **Solution**:
 a) Finesse:
-   $$F = \frac{\pi\sqrt{R}}{1-R} = \frac{\pi\sqrt{0.90}}{1-0.90} = 29.8$$
+   $$
+   F = \frac{\pi\sqrt{R}}{1-R} = \frac{\pi\sqrt{0.90}}{1-0.90} = 29.8
+   $$
 
 b) Resolution:
-   $$\Delta\lambda = \frac{\lambda}{2d \cdot F} = \frac{600 \times 10^{-9}}{2 \times 0.5 \times 10^{-3} \times 29.8} = 0.020\text{ nm}$$
+   $$
+   \Delta\lambda = \frac{\lambda}{2d \cdot F} = \frac{600 \times 10^{-9}}{2 \times 0.5 \times 10^{-3} \times 29.8} = 0.020\text{ nm}
+   $$
 
 c) Number of orders:
-   $$m = \frac{2d}{\lambda^2}\Delta\lambda = \frac{2 \times 0.5 \times 10^{-3}}{(600 \times 10^{-9})^2} \times 10^{-9} = 2.8$$
+   $$
+   m = \frac{2d}{\lambda^2}\Delta\lambda = \frac{2 \times 0.5 \times 10^{-3}}{(600 \times 10^{-9})^2} \times 10^{-9} = 2.8
+   $$
    Therefore, 2 complete orders are visible.
 
 These problems demonstrate practical applications of interference in:

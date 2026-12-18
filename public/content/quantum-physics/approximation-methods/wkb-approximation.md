@@ -12,11 +12,15 @@ The WKB approximation bridges quantum and classical mechanics by treating quantu
 
 For a one-dimensional time-independent Schrödinger equation:
 
-$$-\frac{\hbar^2}{2m}\frac{d^2\psi(x)}{dx^2} + V(x)\psi(x) = E\psi(x)$$
+$$
+-\frac{\hbar^2}{2m}\frac{d^2\psi(x)}{dx^2} + V(x)\psi(x) = E\psi(x)
+$$
 
 We seek solutions in the form:
 
-$$\psi(x) = A(x)e^{iS(x)/\hbar}$$
+$$
+\psi(x) = A(x)e^{iS(x)/\hbar}
+$$
 
 Where $S(x)$ is a function related to the classical action and $A(x)$ is a slowly varying amplitude.
 
@@ -25,19 +29,29 @@ Where $S(x)$ is a function related to the classical action and $A(x)$ is a slowl
 Substituting this ansatz into the Schrödinger equation and collecting terms by powers of $\hbar$, we get:
 
 Order $\hbar^0$:
-$$\frac{1}{2m}\left(\frac{dS}{dx}\right)^2 + V(x) = E$$
+$$
+\frac{1}{2m}\left(\frac{dS}{dx}\right)^2 + V(x) = E
+$$
 
 Order $\hbar^1$:
-$$\frac{1}{m}\frac{dS}{dx}\frac{dA}{dx} + \frac{1}{2m}A\frac{d^2S}{dx^2} = 0$$
+$$
+\frac{1}{m}\frac{dS}{dx}\frac{dA}{dx} + \frac{1}{2m}A\frac{d^2S}{dx^2} = 0
+$$
 
 The first equation gives:
-$$\frac{dS}{dx} = \pm\sqrt{2m(E-V(x))} = \pm p(x)$$
+$$
+\frac{dS}{dx} = \pm\sqrt{2m(E-V(x))} = \pm p(x)
+$$
 
 Where $p(x)$ is the classical momentum. Integrating:
-$$S(x) = \pm\int^x \sqrt{2m(E-V(x'))}dx'$$
+$$
+S(x) = \pm\int^x \sqrt{2m(E-V(x'))}dx'
+$$
 
 The second equation gives:
-$$A(x) = \frac{C}{\sqrt{|p(x)|}}$$
+$$
+A(x) = \frac{C}{\sqrt{|p(x)|}}
+$$
 
 Where $C$ is a normalization constant.
 
@@ -45,11 +59,15 @@ Where $C$ is a normalization constant.
 
 The WKB approximation gives the wavefunction in classically allowed regions ($E > V(x)$):
 
-$$\psi(x) \approx \frac{C}{\sqrt{p(x)}}\exp\left(\pm\frac{i}{\hbar}\int^x p(x')dx'\right)$$
+$$
+\psi(x) \approx \frac{C}{\sqrt{p(x)}}\exp\left(\pm\frac{i}{\hbar}\int^x p(x')dx'\right)
+$$
 
 And in classically forbidden regions ($E < V(x)$):
 
-$$\psi(x) \approx \frac{C}{\sqrt{|p(x)|}}\exp\left(\pm\frac{1}{\hbar}\int^x |p(x')|dx'\right)$$
+$$
+\psi(x) \approx \frac{C}{\sqrt{|p(x)|}}\exp\left(\pm\frac{1}{\hbar}\int^x |p(x')|dx'\right)
+$$
 
 ## Connection Formulas
 
@@ -59,13 +77,17 @@ The WKB approximation breaks down at classical turning points where $E = V(x)$ a
 
 For a turning point at $x = a$ with $V(x) < E$ for $x > a$ and $V(x) > E$ for $x < a$:
 
-$$\frac{1}{\sqrt{p(x)}}\cos\left(\frac{1}{\hbar}\int_a^x p(x')dx' - \frac{\pi}{4}\right) \leftrightarrow \frac{1}{2\sqrt{|p(x)|}}\exp\left(-\frac{1}{\hbar}\int_x^a |p(x')|dx'\right)$$
+$$
+\frac{1}{\sqrt{p(x)}}\cos\left(\frac{1}{\hbar}\int_a^x p(x')dx' - \frac{\pi}{4}\right) \leftrightarrow \frac{1}{2\sqrt{|p(x)|}}\exp\left(-\frac{1}{\hbar}\int_x^a |p(x')|dx'\right)
+$$
 
 ### Bohr-Sommerfeld Quantization
 
 For bound states in a potential well with classical turning points $a$ and $b$, the WKB approximation leads to the Bohr-Sommerfeld quantization condition:
 
-$$\int_a^b p(x)dx = \left(n + \frac{1}{2}\right)\pi\hbar, \quad n = 0, 1, 2, ...$$
+$$
+\int_a^b p(x)dx = \left(n + \frac{1}{2}\right)\pi\hbar, \quad n = 0, 1, 2, ...
+$$
 
 This provides a method to determine the allowed energy levels without solving the Schrödinger equation directly.
 
@@ -77,11 +99,15 @@ For a harmonic oscillator with potential $V(x) = \frac{1}{2}m\omega^2 x^2$, the 
 
 The Bohr-Sommerfeld quantization gives:
 
-$$\int_{-\sqrt{2E/m\omega^2}}^{\sqrt{2E/m\omega^2}} \sqrt{2m\left(E - \frac{1}{2}m\omega^2 x^2\right)}dx = \left(n + \frac{1}{2}\right)\pi\hbar$$
+$$
+\int_{-\sqrt{2E/m\omega^2}}^{\sqrt{2E/m\omega^2}} \sqrt{2m\left(E - \frac{1}{2}m\omega^2 x^2\right)}dx = \left(n + \frac{1}{2}\right)\pi\hbar
+$$
 
 Evaluating this integral:
 
-$$E_n = \hbar\omega\left(n + \frac{1}{2}\right)$$
+$$
+E_n = \hbar\omega\left(n + \frac{1}{2}\right)
+$$
 
 This exactly matches the known quantum mechanical result, showing that the WKB approximation is exact for the harmonic oscillator.
 
@@ -89,7 +115,9 @@ This exactly matches the known quantum mechanical result, showing that the WKB a
 
 For a particle with energy $E$ incident on a potential barrier $V(x)$ where $E < V(x)$ in the barrier region $[a,b]$, the WKB approximation gives the transmission probability:
 
-$$T \approx \exp\left(-\frac{2}{\hbar}\int_a^b \sqrt{2m(V(x) - E)}dx\right)$$
+$$
+T \approx \exp\left(-\frac{2}{\hbar}\int_a^b \sqrt{2m(V(x) - E)}dx\right)
+$$
 
 This formula captures the essential physics of quantum tunneling, showing that the transmission probability decreases exponentially with the barrier width and height.
 
@@ -99,11 +127,15 @@ For a particle in a potential well, the WKB approximation provides approximate e
 
 For a finite square well of width $2a$ and depth $V_0$, the energy levels are approximately given by:
 
-$$\int_{-a}^a \sqrt{2m(E + V_0)}dx = \left(n + \frac{1}{2}\right)\pi\hbar$$
+$$
+\int_{-a}^a \sqrt{2m(E + V_0)}dx = \left(n + \frac{1}{2}\right)\pi\hbar
+$$
 
 Simplifying:
 
-$$E_n \approx \frac{\pi^2\hbar^2}{8ma^2}\left(n + \frac{1}{2}\right)^2 - V_0$$
+$$
+E_n \approx \frac{\pi^2\hbar^2}{8ma^2}\left(n + \frac{1}{2}\right)^2 - V_0
+$$
 
 ## Accuracy and Limitations
 
@@ -111,11 +143,15 @@ $$E_n \approx \frac{\pi^2\hbar^2}{8ma^2}\left(n + \frac{1}{2}\right)^2 - V_0$$
 
 The WKB approximation is valid when:
 
-$$\left|\frac{d\lambda}{dx}\right| \ll 1$$
+$$
+\left|\frac{d\lambda}{dx}\right| \ll 1
+$$
 
 Where $\lambda = \frac{h}{p(x)}$ is the local de Broglie wavelength. This condition can be rewritten as:
 
-$$\left|\frac{1}{p(x)}\frac{dp(x)}{dx}\right| \ll \frac{p(x)}{\hbar}$$
+$$
+\left|\frac{1}{p(x)}\frac{dp(x)}{dx}\right| \ll \frac{p(x)}{\hbar}
+$$
 
 This means the potential must vary slowly compared to the wavelength of the particle.
 
@@ -123,7 +159,9 @@ This means the potential must vary slowly compared to the wavelength of the part
 
 The accuracy of the WKB approximation can be improved by including higher-order terms in the expansion. The full WKB series is:
 
-$$S(x) = S_0(x) + \hbar S_1(x) + \hbar^2 S_2(x) + ...$$
+$$
+S(x) = S_0(x) + \hbar S_1(x) + \hbar^2 S_2(x) + ...
+$$
 
 Where $S_0(x) = \int p(x)dx$ is the classical action, and $S_1, S_2, ...$ are higher-order quantum corrections.
 
@@ -144,19 +182,27 @@ The WKB approximation complements other approximation methods:
 
 Applying the Bohr-Sommerfeld quantization condition:
 
-$$\int_{-(E/V_0)^{1/k}}^{(E/V_0)^{1/k}} \sqrt{2m(E - V_0|x|^k)}dx = \left(n + \frac{1}{2}\right)\pi\hbar$$
+$$
+\int_{-(E/V_0)^{1/k}}^{(E/V_0)^{1/k}} \sqrt{2m(E - V_0|x|^k)}dx = \left(n + \frac{1}{2}\right)\pi\hbar
+$$
 
 Making the substitution $x = (E/V_0)^{1/k}y$:
 
-$$2(E/V_0)^{1/k}\int_0^1 \sqrt{2mE(1 - y^k)}dy = \left(n + \frac{1}{2}\right)\pi\hbar$$
+$$
+2(E/V_0)^{1/k}\int_0^1 \sqrt{2mE(1 - y^k)}dy = \left(n + \frac{1}{2}\right)\pi\hbar
+$$
 
 The integral evaluates to:
 
-$$\int_0^1 \sqrt{1 - y^k}dy = \frac{\sqrt{\pi}\Gamma(1 + 1/k)}{k\Gamma(1/2 + 1/k)}$$
+$$
+\int_0^1 \sqrt{1 - y^k}dy = \frac{\sqrt{\pi}\Gamma(1 + 1/k)}{k\Gamma(1/2 + 1/k)}
+$$
 
 Solving for $E$:
 
-$$E_n = \left[\frac{\left(n + \frac{1}{2}\right)\pi\hbar}{2\sqrt{2m}}\frac{k\Gamma(1/2 + 1/k)}{\sqrt{\pi}\Gamma(1 + 1/k)}\right]^{\frac{2k}{k+2}}V_0^{\frac{2}{k+2}}$$
+$$
+E_n = \left[\frac{\left(n + \frac{1}{2}\right)\pi\hbar}{2\sqrt{2m}}\frac{k\Gamma(1/2 + 1/k)}{\sqrt{\pi}\Gamma(1 + 1/k)}\right]^{\frac{2k}{k+2}}V_0^{\frac{2}{k+2}}
+$$
 
 For $k = 2$ (harmonic oscillator), this gives $E_n = \hbar\omega(n + 1/2)$, matching the exact result.
 
@@ -166,25 +212,35 @@ For $k = 2$ (harmonic oscillator), this gives $E_n = \hbar\omega(n + 1/2)$, matc
 
 **Answer:** Using the WKB tunneling formula:
 
-$$T_{WKB} \approx \exp\left(-\frac{2}{\hbar}\int_0^a \sqrt{2m(V_0 - E)}dx\right)$$
+$$
+T_{WKB} \approx \exp\left(-\frac{2}{\hbar}\int_0^a \sqrt{2m(V_0 - E)}dx\right)
+$$
 
 Since the potential is constant in the barrier region, the integral simplifies to:
 
-$$T_{WKB} \approx \exp\left(-\frac{2a}{\hbar}\sqrt{2m(V_0 - E)}\right)$$
+$$
+T_{WKB} \approx \exp\left(-\frac{2a}{\hbar}\sqrt{2m(V_0 - E)}\right)
+$$
 
 The exact quantum mechanical result for a square barrier is:
 
-$$T_{exact} = \left[1 + \frac{V_0^2\sinh^2(ka)}{4E(V_0-E)}\right]^{-1}$$
+$$
+T_{exact} = \left[1 + \frac{V_0^2\sinh^2(ka)}{4E(V_0-E)}\right]^{-1}
+$$
 
 Where $k = \sqrt{2m(V_0-E)}/\hbar$.
 
 For $ka \gg 1$ (thick barrier), the exact result approaches:
 
-$$T_{exact} \approx 16\frac{E(V_0-E)}{V_0^2}e^{-2ka}$$
+$$
+T_{exact} \approx 16\frac{E(V_0-E)}{V_0^2}e^{-2ka}
+$$
 
 Comparing with the WKB result:
 
-$$\frac{T_{exact}}{T_{WKB}} \approx 16\frac{E(V_0-E)}{V_0^2}$$
+$$
+\frac{T_{exact}}{T_{WKB}} \approx 16\frac{E(V_0-E)}{V_0^2}
+$$
 
 The WKB approximation captures the exponential dependence correctly but misses the pre-exponential factor.
 
@@ -196,19 +252,27 @@ The WKB approximation captures the exponential dependence correctly but misses t
 
 Applying the Bohr-Sommerfeld quantization:
 
-$$\int_0^{E/F} \sqrt{2m(E - Fx)}dx = \left(n + \frac{1}{2}\right)\pi\hbar$$
+$$
+\int_0^{E/F} \sqrt{2m(E - Fx)}dx = \left(n + \frac{1}{2}\right)\pi\hbar
+$$
 
 Evaluating the integral:
 
-$$\frac{2}{3}\frac{\sqrt{2m}E^{3/2}}{F} = \left(n + \frac{1}{2}\right)\pi\hbar$$
+$$
+\frac{2}{3}\frac{\sqrt{2m}E^{3/2}}{F} = \left(n + \frac{1}{2}\right)\pi\hbar
+$$
 
 Solving for $E$:
 
-$$E_n = \left[\frac{3\pi F\hbar}{2\sqrt{2m}}\left(n + \frac{1}{2}\right)\right]^{2/3}$$
+$$
+E_n = \left[\frac{3\pi F\hbar}{2\sqrt{2m}}\left(n + \frac{1}{2}\right)\right]^{2/3}
+$$
 
 This can be compared with the exact result from the Airy function solution:
 
-$$E_n^{exact} = \left[\frac{3\pi F\hbar}{2\sqrt{2m}}\left(n + \frac{3}{4}\right)\right]^{2/3}$$
+$$
+E_n^{exact} = \left[\frac{3\pi F\hbar}{2\sqrt{2m}}\left(n + \frac{3}{4}\right)\right]^{2/3}
+$$
 
 The WKB approximation is quite accurate, differing only in the constant term inside the parentheses.
 
@@ -220,17 +284,23 @@ The WKB approximation is quite accurate, differing only in the constant term ins
 
 Applying the Bohr-Sommerfeld quantization:
 
-$$\int_{x_1}^{x_2} \sqrt{2m(E - D(e^{-2\alpha(x-x_0)} - 2e^{-\alpha(x-x_0)}))}dx = \left(n + \frac{1}{2}\right)\pi\hbar$$
+$$
+\int_{x_1}^{x_2} \sqrt{2m(E - D(e^{-2\alpha(x-x_0)} - 2e^{-\alpha(x-x_0)}))}dx = \left(n + \frac{1}{2}\right)\pi\hbar
+$$
 
 After a change of variables and evaluation of the integral:
 
-$$E_n = -D + \hbar\omega_0\left(n + \frac{1}{2}\right) - \frac{\hbar^2\omega_0^2}{4D}\left(n + \frac{1}{2}\right)^2$$
+$$
+E_n = -D + \hbar\omega_0\left(n + \frac{1}{2}\right) - \frac{\hbar^2\omega_0^2}{4D}\left(n + \frac{1}{2}\right)^2
+$$
 
 Where $\omega_0 = \alpha\sqrt{2D/m}$ is the classical oscillation frequency near the minimum.
 
 The exact quantum mechanical result is:
 
-$$E_n^{exact} = -D + \hbar\omega_0\left(n + \frac{1}{2}\right) - \frac{\hbar^2\omega_0^2}{4D}\left(n + \frac{1}{2}\right)^2$$
+$$
+E_n^{exact} = -D + \hbar\omega_0\left(n + \frac{1}{2}\right) - \frac{\hbar^2\omega_0^2}{4D}\left(n + \frac{1}{2}\right)^2
+$$
 
 The WKB approximation gives the exact result for the Morse potential, which is a remarkable feature of this potential.
 
@@ -242,13 +312,17 @@ The WKB approximation gives the exact result for the Morse potential, which is a
 
 For a smooth potential, the reflection coefficient is approximately:
 
-$$R \approx \exp\left(-2\pi\frac{(p_1 - p_2)^2}{|\frac{dV}{dx}|_{x=0}}\right)$$
+$$
+R \approx \exp\left(-2\pi\frac{(p_1 - p_2)^2}{|\frac{dV}{dx}|_{x=0}}\right)
+$$
 
 Where $p_1 = \sqrt{2mE}$ and $p_2 = \sqrt{2m(E-V_0)}$ are the momenta in the two regions.
 
 As $\lambda \to \infty$, $|\frac{dV}{dx}|_{x=0} \to \infty$, giving $R \to 0$. This contradicts the exact quantum result:
 
-$$R_{exact} = \left(\frac{p_1 - p_2}{p_1 + p_2}\right)^2$$
+$$
+R_{exact} = \left(\frac{p_1 - p_2}{p_1 + p_2}\right)^2
+$$
 
 This illustrates a limitation of the WKB method for abrupt potential changes.
 
@@ -260,11 +334,15 @@ This illustrates a limitation of the WKB method for abrupt potential changes.
 
 Applying the Bohr-Sommerfeld quantization and expanding to first order in $\lambda$:
 
-$$\int_{-x_1}^{x_1} \sqrt{2m(E - \frac{1}{2}m\omega^2 x^2 - \lambda x^4)}dx = \left(n + \frac{1}{2}\right)\pi\hbar$$
+$$
+\int_{-x_1}^{x_1} \sqrt{2m(E - \frac{1}{2}m\omega^2 x^2 - \lambda x^4)}dx = \left(n + \frac{1}{2}\right)\pi\hbar
+$$
 
 This gives:
 
-$$E_n = \hbar\omega\left(n + \frac{1}{2}\right) + \frac{3\lambda\hbar^2}{4m^2\omega^2}\left(n + \frac{1}{2}\right)^2 + O(\lambda^2)$$
+$$
+E_n = \hbar\omega\left(n + \frac{1}{2}\right) + \frac{3\lambda\hbar^2}{4m^2\omega^2}\left(n + \frac{1}{2}\right)^2 + O(\lambda^2)
+$$
 
 This matches the result from first-order perturbation theory.
 
@@ -274,19 +352,27 @@ This matches the result from first-order perturbation theory.
 
 **Answer:** The classical phase space area enclosed by an orbit with energy $E$ is:
 
-$$A(E) = \oint p\,dx$$
+$$
+A(E) = \oint p\,dx
+$$
 
 Where the integral is taken over one complete period of the motion. For a bound state with turning points $a$ and $b$, this becomes:
 
-$$A(E) = 2\int_a^b p(x)\,dx$$
+$$
+A(E) = 2\int_a^b p(x)\,dx
+$$
 
 The Bohr-Sommerfeld quantization condition states:
 
-$$\int_a^b p(x)\,dx = \left(n + \frac{1}{2}\right)\pi\hbar$$
+$$
+\int_a^b p(x)\,dx = \left(n + \frac{1}{2}\right)\pi\hbar
+$$
 
 Therefore:
 
-$$A(E_n) = 2\pi\hbar\left(n + \frac{1}{2}\right)$$
+$$
+A(E_n) = 2\pi\hbar\left(n + \frac{1}{2}\right)
+$$
 
 This shows that the allowed energies correspond to classical orbits that enclose phase space areas that are integer-plus-half multiples of $2\pi\hbar$. This is a manifestation of the correspondence principle and is related to the semiclassical interpretation of quantum mechanics.
 

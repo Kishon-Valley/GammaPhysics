@@ -10,11 +10,15 @@ The Pauli exclusion principle, formulated by Wolfgang Pauli in 1925, is a quantu
 
 The Pauli exclusion principle arises naturally from the antisymmetry requirement for fermionic wavefunctions. For a system of identical fermions, the total wavefunction must be antisymmetric under the exchange of any two particles:
 
-$$\Psi(r_1, r_2, ..., r_i, ..., r_j, ..., r_N) = -\Psi(r_1, r_2, ..., r_j, ..., r_i, ..., r_N)$$
+$$
+\Psi(r_1, r_2, ..., r_i, ..., r_j, ..., r_N) = -\Psi(r_1, r_2, ..., r_j, ..., r_i, ..., r_N)
+$$
 
 This antisymmetry requirement has a profound consequence: if two fermions occupy the same quantum state (i.e., if $r_i = r_j$), then the wavefunction must satisfy:
 
-$$\Psi(..., r_i, ..., r_i, ...) = -\Psi(..., r_i, ..., r_i, ...)$$
+$$
+\Psi(..., r_i, ..., r_i, ...) = -\Psi(..., r_i, ..., r_i, ...)
+$$
 
 This equation can only be satisfied if $\Psi = 0$, meaning that such a state cannot exist in nature. This is the mathematical statement of the Pauli exclusion principle.
 
@@ -22,7 +26,9 @@ This equation can only be satisfied if $\Psi = 0$, meaning that such a state can
 
 For a system of N fermions, the antisymmetric wavefunction can be elegantly expressed as a Slater determinant:
 
-$$\Psi(r_1, r_2, ..., r_N) = \frac{1}{\sqrt{N!}} \det\begin{pmatrix} \phi_1(r_1) & \phi_1(r_2) & \cdots & \phi_1(r_N) \\ \phi_2(r_1) & \phi_2(r_2) & \cdots & \phi_2(r_N) \\ \vdots & \vdots & \ddots & \vdots \\ \phi_N(r_1) & \phi_N(r_2) & \cdots & \phi_N(r_N) \end{pmatrix}$$
+$$
+\Psi(r_1, r_2, ..., r_N) = \frac{1}{\sqrt{N!}} \det\begin{pmatrix} \phi_1(r_1) & \phi_1(r_2) & \cdots & \phi_1(r_N) \\ \phi_2(r_1) & \phi_2(r_2) & \cdots & \phi_2(r_N) \\ \vdots & \vdots & \ddots & \vdots \\ \phi_N(r_1) & \phi_N(r_2) & \cdots & \phi_N(r_N) \end{pmatrix}
+$$
 
 Where $\phi_i(r_j)$ represents the i-th single-particle state evaluated at the position of the j-th particle.
 
@@ -72,7 +78,9 @@ This explains why metals have high electrical conductivity and why this conducti
 
 Fermions, which obey the Pauli exclusion principle, follow Fermi-Dirac statistics. The average occupation number of a single-particle state with energy E at temperature T is given by:
 
-$$f(E) = \frac{1}{e^{(E-\mu)/k_BT} + 1}$$
+$$
+f(E) = \frac{1}{e^{(E-\mu)/k_BT} + 1}
+$$
 
 Where μ is the chemical potential and k_B is the Boltzmann constant.
 
@@ -84,7 +92,9 @@ In contrast to fermions, bosons (particles with integer spin) follow Bose-Einste
 
 The average occupation number for bosons is:
 
-$$f(E) = \frac{1}{e^{(E-\mu)/k_BT} - 1}$$
+$$
+f(E) = \frac{1}{e^{(E-\mu)/k_BT} - 1}
+$$
 
 The fundamental difference between these two statistics—the plus sign for fermions versus the minus sign for bosons—arises directly from the symmetry requirements of the respective wavefunctions.
 
@@ -150,7 +160,9 @@ In iron, the 3d subshell is partially filled with 6 electrons, following Hund's 
 
 The Fermi energy for a three-dimensional free electron gas is:
 
-$$E_F = \frac{\hbar^2}{2m_e}\left(\frac{3\pi^2 n}{V}\right)^{2/3}$$
+$$
+E_F = \frac{\hbar^2}{2m_e}\left(\frac{3\pi^2 n}{V}\right)^{2/3}
+$$
 
 Where:
 - $\hbar$ is the reduced Planck constant (1.055 × 10⁻³⁴ J·s)
@@ -162,9 +174,13 @@ For a cube with side length 1 cm, $V = 10⁻⁶ m³$. With $n = 8.5 × 10²²$, 
 
 Substituting these values:
 
-$$E_F = \frac{(1.055 × 10^{-34})^2}{2 × 9.11 × 10^{-31}}\left(\frac{3\pi^2 × 8.5 × 10^{28}}{1}\right)^{2/3}$$
+$$
+E_F = \frac{(1.055 × 10^{-34})^2}{2 × 9.11 × 10^{-31}}\left(\frac{3\pi^2 × 8.5 × 10^{28}}{1}\right)^{2/3}
+$$
 
-$$E_F \approx 7.0 × 10^{-19} J \approx 4.4 eV$$
+$$
+E_F \approx 7.0 × 10^{-19} J \approx 4.4 eV
+$$
 
 This is close to the accepted value for copper (approximately 7 eV), with the difference due to the effective mass of electrons in the crystal lattice.
 
@@ -176,7 +192,9 @@ This is close to the accepted value for copper (approximately 7 eV), with the di
 
 The electron degeneracy pressure for a non-relativistic degenerate electron gas is:
 
-$$P = \frac{1}{5}\frac{\hbar^2}{m_e}\left(\frac{3\pi^2}{m_N}\right)^{5/3}\left(\frac{Z}{A}\right)^{5/3}\rho^{5/3}$$
+$$
+P = \frac{1}{5}\frac{\hbar^2}{m_e}\left(\frac{3\pi^2}{m_N}\right)^{5/3}\left(\frac{Z}{A}\right)^{5/3}\rho^{5/3}
+$$
 
 Where:
 - $m_N$ is the nucleon mass (1.67 × 10⁻²⁷ kg)
@@ -186,9 +204,13 @@ Where:
 
 Substituting the values:
 
-$$P = \frac{1}{5}\frac{(1.055 × 10^{-34})^2}{9.11 × 10^{-31}}\left(\frac{3\pi^2}{1.67 × 10^{-27}}\right)^{5/3}\left(\frac{6}{12}\right)^{5/3}(10^9)^{5/3}$$
+$$
+P = \frac{1}{5}\frac{(1.055 × 10^{-34})^2}{9.11 × 10^{-31}}\left(\frac{3\pi^2}{1.67 × 10^{-27}}\right)^{5/3}\left(\frac{6}{12}\right)^{5/3}(10^9)^{5/3}
+$$
 
-$$P \approx 3.3 × 10^{13} \text{ Pa} \approx 3.3 × 10^8 \text{ atm}$$
+$$
+P \approx 3.3 × 10^{13} \text{ Pa} \approx 3.3 × 10^8 \text{ atm}
+$$
 
 This enormous pressure counteracts the gravitational force, preventing the white dwarf from collapsing further.
 
@@ -206,13 +228,17 @@ However, only electrons near the Fermi surface can change their spin orientation
 
 The number of electrons that can contribute to the magnetization is proportional to:
 
-$$N(E_F) \times \mu_B B$$
+$$
+N(E_F) \times \mu_B B
+$$
 
 Where $N(E_F)$ is the density of states at the Fermi energy, $\mu_B$ is the Bohr magneton, and $B$ is the magnetic field.
 
 Since $N(E_F)$ is approximately constant for metals at low temperatures, the magnetic susceptibility:
 
-$$\chi = \frac{M}{B} \propto \mu_B^2 N(E_F)$$
+$$
+\chi = \frac{M}{B} \propto \mu_B^2 N(E_F)
+$$
 
 is also approximately constant. This is known as Pauli paramagnetism and is a direct consequence of the Pauli exclusion principle.
 
@@ -226,19 +252,27 @@ The ground state of helium has two electrons in the 1s orbital with opposite spi
 
 The exchange energy is the difference between the energy of the symmetric spatial state (singlet) and the antisymmetric spatial state (triplet):
 
-$$\Delta E = E_{\text{singlet}} - E_{\text{triplet}} = J$$
+$$
+\Delta E = E_{\text{singlet}} - E_{\text{triplet}} = J
+$$
 
 Where $J$ is the exchange integral:
 
-$$J = \int \int \phi^*(r_1)\phi^*(r_2)\frac{e^2}{4\pi\epsilon_0|r_1-r_2|}\phi(r_2)\phi(r_1)dr_1dr_2$$
+$$
+J = \int \int \phi^*(r_1)\phi^*(r_2)\frac{e^2}{4\pi\epsilon_0|r_1-r_2|}\phi(r_2)\phi(r_1)dr_1dr_2
+$$
 
 For the 1s orbital of helium with $Z = 2$:
 
-$$\phi(r) = \frac{1}{\sqrt{\pi a_0^3}}e^{-2r/a_0}$$
+$$
+\phi(r) = \frac{1}{\sqrt{\pi a_0^3}}e^{-2r/a_0}
+$$
 
 Evaluating this integral (which involves complex calculations):
 
-$$J = \frac{5}{4}\frac{e^2}{4\pi\epsilon_0 a_0} \approx 5.4 \text{ eV}$$
+$$
+J = \frac{5}{4}\frac{e^2}{4\pi\epsilon_0 a_0} \approx 5.4 \text{ eV}
+$$
 
 This means the triplet state (with parallel spins) has an energy approximately 5.4 eV lower than the singlet state (with antiparallel spins). However, the ground state must be a singlet due to the Pauli exclusion principle, as both electrons occupy the same spatial orbital.
 
@@ -250,7 +284,9 @@ This means the triplet state (with parallel spins) has an energy approximately 5
 
 The Fermi temperature is:
 
-$$T_F = \frac{E_F}{k_B}$$
+$$
+T_F = \frac{E_F}{k_B}
+$$
 
 Where:
 - $E_F$ is the Fermi energy (5.5 eV = 8.8 × 10⁻¹⁹ J)
@@ -258,7 +294,9 @@ Where:
 
 Substituting these values:
 
-$$T_F = \frac{8.8 × 10^{-19}}{1.38 × 10^{-23}} \approx 6.4 × 10^4 \text{ K}$$
+$$
+T_F = \frac{8.8 × 10^{-19}}{1.38 × 10^{-23}} \approx 6.4 × 10^4 \text{ K}
+$$
 
 This extremely high temperature indicates that the conduction electrons in silver behave as a highly degenerate Fermi gas at room temperature ($T \ll T_F$), and the Pauli exclusion principle dominates their behavior.
 
@@ -270,7 +308,9 @@ This extremely high temperature indicates that the conduction electrons in silve
 
 For a three-dimensional harmonic oscillator, the energy levels are:
 
-$$E_{n_x,n_y,n_z} = \hbar\omega(n_x + n_y + n_z + \frac{3}{2})$$
+$$
+E_{n_x,n_y,n_z} = \hbar\omega(n_x + n_y + n_z + \frac{3}{2})
+$$
 
 Where $n_x, n_y, n_z$ are non-negative integers.
 

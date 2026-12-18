@@ -117,14 +117,22 @@ c) What angle gives 25% of the maximum transmitted intensity?
 
 **Solution**:
 a) After first polarizer:
-   $$I_1 = \frac{I_0}{2} = 50\text{ mW/cm²}$$
+   $$
+   I_1 = \frac{I_0}{2} = 50\text{ mW/cm²}
+   $$
 
 b) After second polarizer:
-   $$I_2 = I_1\cos^2(30°) = 50 \times 0.75 = 37.5\text{ mW/cm²}$$
+   $$
+   I_2 = I_1\cos^2(30°) = 50 \times 0.75 = 37.5\text{ mW/cm²}
+   $$
 
 c) For 25% intensity:
-   $$\cos^2\theta = 0.25$$
-   $$\theta = 60°$$
+   $$
+   \cos^2\theta = 0.25
+   $$
+   $$
+   \theta = 60°
+   $$
 
 ### Problem 2: Brewster's Angle
 
@@ -137,15 +145,21 @@ c) If the incident light is unpolarized, what percentage is reflected?
 
 **Solution**:
 a) Brewster's angle:
-   $$\theta_B = \tan^{-1}(\frac{n_2}{n_1}) = \tan^{-1}(1.52) = 56.7°$$
+   $$
+   \theta_B = \tan^{-1}(\frac{n_2}{n_1}) = \tan^{-1}(1.52) = 56.7°
+   $$
 
 b) Refraction angle:
-   $$\theta_r = 90° - \theta_B = 33.3°$$
+   $$
+   \theta_r = 90° - \theta_B = 33.3°
+   $$
    (perpendicular to reflected ray)
 
 c) Reflected percentage:
    Only s-polarization reflects:
-   $$\text{Percentage} = 50\%\text{ of incident unpolarized light}$$
+   $$
+   \text{Percentage} = 50\%\text{ of incident unpolarized light}
+   $$
 
 ### Problem 3: Quarter-Wave Plate
 
@@ -158,14 +172,20 @@ c) What happens if the incident light is at 30° to the fast axis?
 
 **Solution**:
 a) Thickness:
-   $$d = \frac{\lambda}{4\Delta n} = \frac{589 \times 10^{-9}}{4 \times 0.009} = 16.4\text{ μm}$$
+   $$
+   d = \frac{\lambda}{4\Delta n} = \frac{589 \times 10^{-9}}{4 \times 0.009} = 16.4\text{ μm}
+   $$
 
 b) Number of wavelengths:
-   $$N = \frac{d}{\lambda} = \frac{16.4 \times 10^{-6}}{589 \times 10^{-9}} = 27.8$$
+   $$
+   N = \frac{d}{\lambda} = \frac{16.4 \times 10^{-6}}{589 \times 10^{-9}} = 27.8
+   $$
 
 c) At 30°:
    Elliptical polarization with ratio:
-   $$\frac{E_y}{E_x} = \tan(30°) = 0.577$$
+   $$
+   \frac{E_y}{E_x} = \tan(30°) = 0.577
+   $$
 
 ### Problem 4: Optical Activity
 
@@ -178,13 +198,19 @@ c) Calculate the specific rotation at 20°C.
 
 **Solution**:
 a) Concentration:
-   $$c = \frac{20^\circ}{66.5^\circ/\text{dm}\cdot \text{g/mL} \times 1\text{ dm}} = 0.301\text{ g/mL}$$
+   $$
+   c = \frac{20^\circ}{66.5^\circ/\text{dm}\cdot \text{g/mL} \times 1\text{ dm}} = 0.301\text{ g/mL}
+   $$
 
 b) Complete rotations:
-   $$N = \frac{\theta}{90^\circ} = \frac{20^\circ}{90^\circ} = 0.22\text{ rotations}$$
+   $$
+   N = \frac{\theta}{90^\circ} = \frac{20^\circ}{90^\circ} = 0.22\text{ rotations}
+   $$
 
 c) Specific rotation:
-   $$[\alpha]_D^{20} = \frac{\alpha}{l \times c} = 66.5^\circ\text{ /dm}\cdot \text{g/mL}$$
+   $$
+   [\alpha]_D^{20} = \frac{\alpha}{l \times c} = 66.5^\circ\text{ /dm}\cdot \text{g/mL}
+   $$
 
 ### Problem 5: Stress Birefringence
 
@@ -200,14 +226,20 @@ c) Calculate the phase difference introduced.
 
 **Solution**:
 a) Stress-optical coefficient:
-   $$C = \frac{\Delta n}{σ} = \frac{500 \times 10^{-9}}{10 \times 10^6} = 5 \times 10^{-11}\text{ Pa}^{-1}$$
+   $$
+   C = \frac{\Delta n}{σ} = \frac{500 \times 10^{-9}}{10 \times 10^6} = 5 \times 10^{-11}\text{ Pa}^{-1}
+   $$
 
 b) Blocked wavelength:
-   $$\lambda = \frac{\Delta nd}{m + \frac{1}{2}} = 1000\text{ nm}$$
+   $$
+   \lambda = \frac{\Delta nd}{m + \frac{1}{2}} = 1000\text{ nm}
+   $$
    (m = integer)
 
 c) Phase difference:
-   $$\phi = \frac{2\pi\Delta nd}{\lambda} = 3.14\text{ radians}$$
+   $$
+   \phi = \frac{2\pi\Delta nd}{\lambda} = 3.14\text{ radians}
+   $$
 
 ### Problem 6: Liquid Crystal Display
 
@@ -220,13 +252,19 @@ c) What is the contrast ratio if polarizers are 99.9% efficient?
 
 **Solution**:
 a) Required birefringence:
-   $$\Delta n = \frac{\lambda}{4d} = 0.1178$$
+   $$
+   \Delta n = \frac{\lambda}{4d} = 0.1178
+   $$
 
 b) Voltage for π/2 shift:
-   $$V = V_{th}\sqrt{1 + (\frac{\pi}{2})^2} = 2.24V_{th}$$
+   $$
+   V = V_{th}\sqrt{1 + (\frac{\pi}{2})^2} = 2.24V_{th}
+   $$
 
 c) Contrast ratio:
-   $$CR = \frac{0.999}{0.001} = 999:1$$
+   $$
+   CR = \frac{0.999}{0.001} = 999:1
+   $$
 
 ### Problem 7: Reflection Polarization
 
@@ -239,10 +277,14 @@ c) How does polarizing sunglasses reduce glare?
 
 **Solution**:
 a) Brewster's angle for water (n = 1.33):
-   $$\theta_B = \tan^{-1}(1.33) = 53.1°$$
+   $$
+   \theta_B = \tan^{-1}(1.33) = 53.1°
+   $$
 
 b) Reflected fraction:
-   $$R = \left|\frac{n_1\cos\theta_i - n_2\cos\theta_t}{n_1\cos\theta_i + n_2\cos\theta_t}\right|^2 = 0.041$$
+   $$
+   R = \left|\frac{n_1\cos\theta_i - n_2\cos\theta_t}{n_1\cos\theta_i + n_2\cos\theta_t}\right|^2 = 0.041
+   $$
    or 4.1%
 
 c) Sunglasses block vertically polarized light:
@@ -259,13 +301,19 @@ c) What field strength makes the rod act as a half-wave plate?
 
 **Solution**:
 a) Required field:
-   $$B = \frac{\theta}{VL} = \frac{0.785}{32 \times 0.1} = 0.245\text{ T}$$
+   $$
+   B = \frac{\theta}{VL} = \frac{0.785}{32 \times 0.1} = 0.245\text{ T}
+   $$
 
 b) Rotation per tesla:
-   $$\frac{\theta}{B} = VL = 3.2\text{ rad/T} = 183°\text{ /T}$$
+   $$
+   \frac{\theta}{B} = VL = 3.2\text{ rad/T} = 183°\text{ /T}
+   $$
 
 c) Half-wave plate field:
-   $$B = \frac{\pi}{VL} = 0.491\text{ T}$$
+   $$
+   B = \frac{\pi}{VL} = 0.491\text{ T}
+   $$
 
 ### Problem 9: Photoelasticity
 
@@ -278,13 +326,19 @@ c) What is the stress-optic coefficient if maximum stress is 15 MPa?
 
 **Solution**:
 a) Stress difference:
-   $$\sigma_1 - \sigma_2 = \frac{Nf_σ}{t} = \frac{3 \times 7}{0.005} = 4.2\text{ MPa}$$
+   $$
+   \sigma_1 - \sigma_2 = \frac{Nf_σ}{t} = \frac{3 \times 7}{0.005} = 4.2\text{ MPa}
+   $$
 
 b) Birefringence:
-   $$\Delta n = \frac{N\lambda}{t} = \frac{3 \times 500 \times 10^{-9}}{5 \times 10^{-3}} = 3 \times 10^{-4}$$
+   $$
+   \Delta n = \frac{N\lambda}{t} = \frac{3 \times 500 \times 10^{-9}}{5 \times 10^{-3}} = 3 \times 10^{-4}
+   $$
 
 c) Stress-optic coefficient:
-   $$C = \frac{\Delta n}{\sigma} = 2 \times 10^{-11}\text{ Pa}^{-1}$$
+   $$
+   C = \frac{\Delta n}{\sigma} = 2 \times 10^{-11}\text{ Pa}^{-1}
+   $$
 
 ### Problem 10: Polarization Microscopy
 
@@ -297,14 +351,20 @@ c) What wavelength appears brightest for d = 30 μm?
 
 **Solution**:
 a) First-order thickness:
-   $$d = \frac{\lambda}{\Delta n} = \frac{550 \times 10^{-9}}{0.008} = 68.75\text{ μm}$$
+   $$
+   d = \frac{\lambda}{\Delta n} = \frac{550 \times 10^{-9}}{0.008} = 68.75\text{ μm}
+   $$
 
 b) Transmission with misalignment:
-   $$T = \sin^2(2°) = 0.001$$
+   $$
+   T = \sin^2(2°) = 0.001
+   $$
    or 0.1%
 
 c) Brightest wavelength:
-   $$\lambda = \frac{\Delta nd}{m} = \frac{0.008 \times 30 \times 10^{-6}}{1} = 240\text{ nm}$$
+   $$
+   \lambda = \frac{\Delta nd}{m} = \frac{0.008 \times 30 \times 10^{-6}}{1} = 240\text{ nm}
+   $$
 
 
 ---

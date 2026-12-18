@@ -165,21 +165,31 @@ A solid sphere of mass 2 kg and radius 0.1 meters rolls without slipping on a ho
 **Solution:**
 
 1. **Translational Kinetic Energy:**
-   $$ KE_{\text{trans}} = \frac{1}{2}Mv_{COM}^2 = \frac{1}{2} \times 2 \text{ kg} \times (5 \text{ m/s})^2 = 25 \text{ J} $$
+   $$
+   KE_{\text{trans}} = \frac{1}{2}Mv_{COM}^2 = \frac{1}{2} \times 2 \text{ kg} \times (5 \text{ m/s})^2 = 25 \text{ J}
+   $$
 
 2. **Moment of Inertia:**
    For a solid sphere:
-   $$ I = \frac{2}{5}MR^2 = \frac{2}{5} \times 2 \text{ kg} \times (0.1 \text{ m})^2 = 0.008 \text{ kg}\cdot\text{m}^2 $$
+   $$
+   I = \frac{2}{5}MR^2 = \frac{2}{5} \times 2 \text{ kg} \times (0.1 \text{ m})^2 = 0.008 \text{ kg}\cdot\text{m}^2
+   $$
 
 3. **Angular Velocity:**
    For rolling without slipping:
-   $$ \omega = \frac{v_{\text{COM}}}{R} = \frac{5 \text{ m/s}}{0.1 \text{ m}} = 50 \text{ rad/s} $$
+   $$
+   \omega = \frac{v_{\text{COM}}}{R} = \frac{5 \text{ m/s}}{0.1 \text{ m}} = 50 \text{ rad/s}
+   $$
 
 4. **Rotational Kinetic Energy:**
-   $$ KE_{\text{rot}} = \frac{1}{2}I\omega^2 = \frac{1}{2} \times 0.008 \text{ kg}\cdot\text{m}^2 \times (50 \text{ rad/s})^2 = 10 \text{ J} $$
+   $$
+   KE_{\text{rot}} = \frac{1}{2}I\omega^2 = \frac{1}{2} \times 0.008 \text{ kg}\cdot\text{m}^2 \times (50 \text{ rad/s})^2 = 10 \text{ J}
+   $$
 
 5. **Total Kinetic Energy:**
-   $$ KE_{\text{total}} = KE_{\text{trans}} + KE_{\text{rot}} = 25 \text{ J} + 10 \text{ J} = 35 \text{ J} $$
+   $$
+   KE_{\text{total}} = KE_{\text{trans}} + KE_{\text{rot}} = 25 \text{ J} + 10 \text{ J} = 35 \text{ J}
+   $$
 
 ---
 
@@ -210,25 +220,39 @@ A hollow sphere of mass 4 kg and radius 0.3 meters rolls with slipping on a hori
 **Solution:**
 
 1. **Translational Kinetic Energy:**
-   $$ KE_{\text{trans}} = \frac{1}{2}Mv_{COM}^2 = \frac{1}{2} \times 4 \text{ kg} \times (6 \text{ m/s})^2 = 72 \text{ J} $$
+   $$
+   KE_{\text{trans}} = \frac{1}{2}Mv_{COM}^2 = \frac{1}{2} \times 4 \text{ kg} \times (6 \text{ m/s})^2 = 72 \text{ J}
+   $$
 
 2. **Moment of Inertia:**
    For a hollow sphere:
-   $$ I = \frac{2}{3}MR^2 = \frac{2}{3} \times 4 \text{ kg} \times (0.3 \text{ m})^2 = 0.24 \text{ kg}\cdot\text{m}^2 $$
+   $$
+   I = \frac{2}{3}MR^2 = \frac{2}{3} \times 4 \text{ kg} \times (0.3 \text{ m})^2 = 0.24 \text{ kg}\cdot\text{m}^2
+   $$
 
 3. **Rotational Kinetic Energy:**
-   $$ KE_{\text{rot}} = \frac{1}{2}I\omega^2 = \frac{1}{2} \times 0.24 \text{ kg}\cdot\text{m}^2 \times (10 \text{ rad/s})^2 = 12 \text{ J} $$
+   $$
+   KE_{\text{rot}} = \frac{1}{2}I\omega^2 = \frac{1}{2} \times 0.24 \text{ kg}\cdot\text{m}^2 \times (10 \text{ rad/s})^2 = 12 \text{ J}
+   $$
 
 4. **Total Kinetic Energy:**
-   $$ KE_{\text{total}} = KE_{\text{trans}} + KE_{\text{rot}} = 72 \text{ J} + 12 \text{ J} = 84 \text{ J} $$
+   $$
+   KE_{\text{total}} = KE_{\text{trans}} + KE_{\text{rot}} = 72 \text{ J} + 12 \text{ J} = 84 \text{ J}
+   $$
 
 5. **Energy Lost Due to Slipping:**
    If the sphere were rolling without slipping, the angular velocity would be:
-   $$ \omega = \frac{v_{\text{COM}}}{R} = \frac{6 \text{ m/s}}{0.3 \text{ m}} = 20 \text{ rad/s} $$
+   $$
+   \omega = \frac{v_{\text{COM}}}{R} = \frac{6 \text{ m/s}}{0.3 \text{ m}} = 20 \text{ rad/s}
+   $$
    The rotational kinetic energy without slipping would be:
-   $$ KE_{\text{rot}} = \frac{1}{2}I\omega^2 = \frac{1}{2} \times 0.24 \text{ kg}\cdot\text{m}^2 \times (20 \text{ rad/s})^2 = 48 \text{ J} $$
+   $$
+   KE_{\text{rot}} = \frac{1}{2}I\omega^2 = \frac{1}{2} \times 0.24 \text{ kg}\cdot\text{m}^2 \times (20 \text{ rad/s})^2 = 48 \text{ J}
+   $$
    Thus, the energy lost due to slipping is:
-   $$ \Delta KE = 48 \text{ J} - 12 \text{ J} = 36 \text{ J} $$
+   $$
+   \Delta KE = 48 \text{ J} - 12 \text{ J} = 36 \text{ J}
+   $$
 
 ---
 

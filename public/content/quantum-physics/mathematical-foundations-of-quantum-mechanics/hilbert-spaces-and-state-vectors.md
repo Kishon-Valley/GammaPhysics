@@ -28,17 +28,23 @@ The dual space $\mathcal{H}^*$ consists of linear functionals on $\mathcal{H}$. 
 
 A basis for a Hilbert space is a set of vectors $\{|e_i\rangle\}$ that spans the space and satisfies certain orthogonality conditions. In quantum mechanics, we typically work with orthonormal bases, where:
 
-$$\langle e_i | e_j \rangle = \delta_{ij}$$
+$$
+\langle e_i | e_j \rangle = \delta_{ij}
+$$
 
 where $\delta_{ij}$ is the Kronecker delta.
 
 Any state $|\psi\rangle$ can be expanded in terms of a basis:
 
-$$|\psi\rangle = \sum_i c_i |e_i\rangle$$
+$$
+|\psi\rangle = \sum_i c_i |e_i\rangle
+$$
 
 where the coefficients $c_i = \langle e_i | \psi \rangle$ are the probability amplitudes. For continuous bases, such as position eigenstates $\{|x\rangle\}$, the expansion becomes an integral:
 
-$$|\psi\rangle = \int dx \, \psi(x) |x\rangle$$
+$$
+|\psi\rangle = \int dx \, \psi(x) |x\rangle
+$$
 
 where $\psi(x) = \langle x | \psi \rangle$ is the wavefunction in position representation.
 
@@ -46,11 +52,15 @@ where $\psi(x) = \langle x | \psi \rangle$ is the wavefunction in position repre
 
 For any orthonormal basis $\{|e_i\rangle\}$, the completeness relation states:
 
-$$\sum_i |e_i\rangle\langle e_i| = \mathbb{I}$$
+$$
+\sum_i |e_i\rangle\langle e_i| = \mathbb{I}
+$$
 
 where $\mathbb{I}$ is the identity operator on $\mathcal{H}$. For continuous bases, this becomes:
 
-$$\int dx \, |x\rangle\langle x| = \mathbb{I}$$
+$$
+\int dx \, |x\rangle\langle x| = \mathbb{I}
+$$
 
 The completeness relation is fundamental for calculating inner products and expectation values.
 
@@ -62,7 +72,9 @@ For a quantum system composed of subsystems A and B with respective Hilbert spac
 
 If $\{|a_i\rangle\}$ is a basis for $\mathcal{H}_A$ and $\{|b_j\rangle\}$ is a basis for $\mathcal{H}_B$, then $\{|a_i\rangle \otimes |b_j\rangle\}$ forms a basis for $\mathcal{H}_A \otimes \mathcal{H}_B$. A general state in the composite system can be written as:
 
-$$|\psi\rangle_{AB} = \sum_{i,j} c_{ij} |a_i\rangle \otimes |b_j\rangle$$
+$$
+|\psi\rangle_{AB} = \sum_{i,j} c_{ij} |a_i\rangle \otimes |b_j\rangle
+$$
 
 States that cannot be factored as $|\psi\rangle_A \otimes |\phi\rangle_B$ are called entangled states, a uniquely quantum phenomenon with no classical analog.
 
@@ -76,7 +88,9 @@ This principle is a direct consequence of the linearity of the Hilbert space and
 
 While pure states are represented by vectors in $\mathcal{H}$, mixed states (statistical ensembles of pure states) are represented by density operators $\rho: \mathcal{H} \rightarrow \mathcal{H}$. For a mixed state composed of pure states $|\psi_i\rangle$ with probabilities $p_i$, the density operator is:
 
-$$\rho = \sum_i p_i |\psi_i\rangle\langle\psi_i|$$
+$$
+\rho = \sum_i p_i |\psi_i\rangle\langle\psi_i|
+$$
 
 The density operator satisfies:
 1. Hermiticity: $\rho = \rho^\dagger$
@@ -91,11 +105,15 @@ For a pure state $|\psi\rangle$, the density operator is simply $\rho = |\psi\ra
 
 The Hilbert space for a spin-1/2 particle is $\mathcal{H} = \mathbb{C}^2$. The standard basis states, corresponding to spin-up and spin-down along the z-axis, are:
 
-$$|+\rangle = \begin{pmatrix} 1 \\ 0 \end{pmatrix}, \quad |-\rangle = \begin{pmatrix} 0 \\ 1 \end{pmatrix}$$
+$$
+|+\rangle = \begin{pmatrix} 1 \\ 0 \end{pmatrix}, \quad |-\rangle = \begin{pmatrix} 0 \\ 1 \end{pmatrix}
+$$
 
 A general spin state is:
 
-$$|\psi\rangle = \alpha|+\rangle + \beta|-\rangle = \begin{pmatrix} \alpha \\ \beta \end{pmatrix}$$
+$$
+|\psi\rangle = \alpha|+\rangle + \beta|-\rangle = \begin{pmatrix} \alpha \\ \beta \end{pmatrix}
+$$
 
 where $|\alpha|^2 + |\beta|^2 = 1$.
 
@@ -103,11 +121,15 @@ where $|\alpha|^2 + |\beta|^2 = 1$.
 
 The Hilbert space for a quantum harmonic oscillator is infinite-dimensional. The energy eigenstates $\{|n\rangle\}$ form a countable orthonormal basis:
 
-$$\langle m|n\rangle = \delta_{mn}$$
+$$
+\langle m|n\rangle = \delta_{mn}
+$$
 
 The position representation of these states involves Hermite polynomials:
 
-$$\langle x|n\rangle = \frac{1}{\sqrt{2^n n!}} \left(\frac{m\omega}{\pi\hbar}\right)^{1/4} e^{-m\omega x^2/2\hbar} H_n\left(\sqrt{\frac{m\omega}{\hbar}}x\right)$$
+$$
+\langle x|n\rangle = \frac{1}{\sqrt{2^n n!}} \left(\frac{m\omega}{\pi\hbar}\right)^{1/4} e^{-m\omega x^2/2\hbar} H_n\left(\sqrt{\frac{m\omega}{\hbar}}x\right)
+$$
 
 ### Practical Questions and Answers
 
@@ -117,13 +139,19 @@ Given two normalized states $|\psi\rangle = \frac{1}{\sqrt{2}}(|0\rangle + |1\ra
 **Answer:**  
 The inner product is calculated as:
 
-$$\langle\phi|\psi\rangle = \left(\frac{1}{\sqrt{3}}\langle 0| + \sqrt{\frac{2}{3}}\langle 1|\right)\left(\frac{1}{\sqrt{2}}(|0\rangle + |1\rangle)\right)$$
+$$
+\langle\phi|\psi\rangle = \left(\frac{1}{\sqrt{3}}\langle 0| + \sqrt{\frac{2}{3}}\langle 1|\right)\left(\frac{1}{\sqrt{2}}(|0\rangle + |1\rangle)\right)
+$$
 
-$$= \frac{1}{\sqrt{3}} \cdot \frac{1}{\sqrt{2}} \langle 0|0\rangle + \frac{1}{\sqrt{3}} \cdot \frac{1}{\sqrt{2}} \langle 0|1\rangle + \sqrt{\frac{2}{3}} \cdot \frac{1}{\sqrt{2}} \langle 1|0\rangle + \sqrt{\frac{2}{3}} \cdot \frac{1}{\sqrt{2}} \langle 1|1\rangle$$
+$$
+= \frac{1}{\sqrt{3}} \cdot \frac{1}{\sqrt{2}} \langle 0|0\rangle + \frac{1}{\sqrt{3}} \cdot \frac{1}{\sqrt{2}} \langle 0|1\rangle + \sqrt{\frac{2}{3}} \cdot \frac{1}{\sqrt{2}} \langle 1|0\rangle + \sqrt{\frac{2}{3}} \cdot \frac{1}{\sqrt{2}} \langle 1|1\rangle
+$$
 
 Since $\langle i|j\rangle = \delta_{ij}$, we have:
 
-$$\langle\phi|\psi\rangle = \frac{1}{\sqrt{3}} \cdot \frac{1}{\sqrt{2}} \cdot 1 + \sqrt{\frac{2}{3}} \cdot \frac{1}{\sqrt{2}} \cdot 1 = \frac{1}{\sqrt{6}} + \sqrt{\frac{2}{6}} = \frac{1 + \sqrt{2}}{\sqrt{6}}$$
+$$
+\langle\phi|\psi\rangle = \frac{1}{\sqrt{3}} \cdot \frac{1}{\sqrt{2}} \cdot 1 + \sqrt{\frac{2}{3}} \cdot \frac{1}{\sqrt{2}} \cdot 1 = \frac{1}{\sqrt{6}} + \sqrt{\frac{2}{6}} = \frac{1 + \sqrt{2}}{\sqrt{6}}
+$$
 
 Since $\langle\phi|\psi\rangle \neq 0$, the states are not orthogonal.
 
@@ -133,13 +161,19 @@ For a two-qubit system, express the Bell state $|\Phi^+\rangle = \frac{1}{\sqrt{
 **Answer:**  
 To determine if the Bell state is separable, we need to check if it can be written as a tensor product of two single-qubit states:
 
-$$|\Phi^+\rangle = \frac{1}{\sqrt{2}}(|00\rangle + |11\rangle) = \frac{1}{\sqrt{2}}(|0\rangle \otimes |0\rangle + |1\rangle \otimes |1\rangle)$$
+$$
+|\Phi^+\rangle = \frac{1}{\sqrt{2}}(|00\rangle + |11\rangle) = \frac{1}{\sqrt{2}}(|0\rangle \otimes |0\rangle + |1\rangle \otimes |1\rangle)
+$$
 
 If $|\Phi^+\rangle$ were separable, there would exist states $|\alpha\rangle = a_0|0\rangle + a_1|1\rangle$ and $|\beta\rangle = b_0|0\rangle + b_1|1\rangle$ such that:
 
-$$|\Phi^+\rangle = |\alpha\rangle \otimes |\beta\rangle = (a_0|0\rangle + a_1|1\rangle) \otimes (b_0|0\rangle + b_1|1\rangle)$$
+$$
+|\Phi^+\rangle = |\alpha\rangle \otimes |\beta\rangle = (a_0|0\rangle + a_1|1\rangle) \otimes (b_0|0\rangle + b_1|1\rangle)
+$$
 
-$$= a_0b_0|00\rangle + a_0b_1|01\rangle + a_1b_0|10\rangle + a_1b_1|11\rangle$$
+$$
+= a_0b_0|00\rangle + a_0b_1|01\rangle + a_1b_0|10\rangle + a_1b_1|11\rangle
+$$
 
 Comparing with the original expression:
 - $a_0b_0 = \frac{1}{\sqrt{2}}$
@@ -155,27 +189,45 @@ Calculate the density operator for the state $|\psi\rangle = \cos\theta|0\rangle
 **Answer:**  
 The density operator for the pure state $|\psi\rangle$ is:
 
-$$\rho = |\psi\rangle\langle\psi| = (\cos\theta|0\rangle + \sin\theta|1\rangle)(\cos\theta\langle 0| + \sin\theta\langle 1|)$$
+$$
+\rho = |\psi\rangle\langle\psi| = (\cos\theta|0\rangle + \sin\theta|1\rangle)(\cos\theta\langle 0| + \sin\theta\langle 1|)
+$$
 
-$$= \cos^2\theta|0\rangle\langle 0| + \cos\theta\sin\theta|0\rangle\langle 1| + \sin\theta\cos\theta|1\rangle\langle 0| + \sin^2\theta|1\rangle\langle 1|$$
+$$
+= \cos^2\theta|0\rangle\langle 0| + \cos\theta\sin\theta|0\rangle\langle 1| + \sin\theta\cos\theta|1\rangle\langle 0| + \sin^2\theta|1\rangle\langle 1|
+$$
 
 In matrix form, using the basis $\{|0\rangle, |1\rangle\}$:
 
-$$\rho = \begin{pmatrix} \cos^2\theta & \cos\theta\sin\theta \\ \cos\theta\sin\theta & \sin^2\theta \end{pmatrix}$$
+$$
+\rho = \begin{pmatrix} \cos^2\theta & \cos\theta\sin\theta \\ \cos\theta\sin\theta & \sin^2\theta \end{pmatrix}
+$$
 
 The probability of measuring the system in state $|+\rangle$ is:
 
-$$P(+) = \langle +|\rho|+\rangle = \text{Tr}(|+\rangle\langle +|\rho)$$
+$$
+P(+) = \langle +|\rho|+\rangle = \text{Tr}(|+\rangle\langle +|\rho)
+$$
 
-$$= \text{Tr}\left(\frac{1}{2}\begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmatrix}\begin{pmatrix} \cos^2\theta & \cos\theta\sin\theta \\ \cos\theta\sin\theta & \sin^2\theta \end{pmatrix}\right)$$
+$$
+= \text{Tr}\left(\frac{1}{2}\begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmatrix}\begin{pmatrix} \cos^2\theta & \cos\theta\sin\theta \\ \cos\theta\sin\theta & \sin^2\theta \end{pmatrix}\right)
+$$
 
-$$= \frac{1}{2}\text{Tr}\begin{pmatrix} \cos^2\theta + \cos\theta\sin\theta & \cos^2\theta + \sin^2\theta \\ \cos\theta\sin\theta + \sin^2\theta & \cos\theta\sin\theta + \sin^2\theta \end{pmatrix}$$
+$$
+= \frac{1}{2}\text{Tr}\begin{pmatrix} \cos^2\theta + \cos\theta\sin\theta & \cos^2\theta + \sin^2\theta \\ \cos\theta\sin\theta + \sin^2\theta & \cos\theta\sin\theta + \sin^2\theta \end{pmatrix}
+$$
 
-$$= \frac{1}{2}(\cos^2\theta + \cos\theta\sin\theta + \cos\theta\sin\theta + \sin^2\theta)$$
+$$
+= \frac{1}{2}(\cos^2\theta + \cos\theta\sin\theta + \cos\theta\sin\theta + \sin^2\theta)
+$$
 
-$$= \frac{1}{2}(\cos^2\theta + \sin^2\theta + 2\cos\theta\sin\theta)$$
+$$
+= \frac{1}{2}(\cos^2\theta + \sin^2\theta + 2\cos\theta\sin\theta)
+$$
 
-$$= \frac{1}{2}(1 + \sin 2\theta)$$
+$$
+= \frac{1}{2}(1 + \sin 2\theta)
+$$
 
 Therefore, the probability of measuring the system in state $|+\rangle$ is $\frac{1}{2}(1 + \sin 2\theta)$.
 

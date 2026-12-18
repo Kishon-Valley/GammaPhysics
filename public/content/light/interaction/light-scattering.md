@@ -12,19 +12,25 @@ Scattering is a fundamental physical process where light interacts with particle
 
 The characteristics of light scattering are governed by several key physical parameters that determine the intensity and angular distribution of scattered light. The particle size parameter is defined as:
 
-$$ \alpha = \frac{2\pi a}{\lambda} $$
+$$
+\alpha = \frac{2\pi a}{\lambda}
+$$
 
 where $a$ is the particle radius and $\lambda$ is the wavelength of light. This parameter plays a crucial role in determining the scattering regime. When $\alpha \ll 1$, the process follows Rayleigh scattering theory. When $\alpha \approx 1$ or larger, Mie scattering theory becomes applicable.
 
 The refractive index contrast between the scattering particle and its surrounding medium significantly influences the scattering cross-section. This contrast is expressed as:
 
-$$ m = \frac{n_\text{p}}{n_\text{m}} $$
+$$
+m = \frac{n_\text{p}}{n_\text{m}}
+$$
 
 where $n_\text{p}$ is the particle's refractive index and $n_\text{m}$ is the medium's refractive index. A larger contrast typically results in stronger scattering.
 
 The wavelength dependence of scattering is particularly significant in understanding various natural phenomena. The scattering cross-section generally varies with wavelength according to:
 
-$$ \sigma_\text{s} \propto \lambda^{-n} $$
+$$
+\sigma_\text{s} \propto \lambda^{-n}
+$$
 
 where $n$ depends on the scattering regime. In the Rayleigh regime, $n = 4$, leading to the stronger scattering of shorter wavelengths.
 
@@ -40,7 +46,9 @@ Rayleigh scattering occurs when light interacts with particles much smaller than
 ##### Key Features  
 The wavelength dependence of scattering intensity $I$ follows:
 
-$$ I \propto \frac{1}{\lambda^4} $$
+$$
+I \propto \frac{1}{\lambda^4}
+$$
 
 This explains why blue light ($\lambda \approx 450 \text{ nm}$) scatters more than red light ($\lambda \approx 650 \text{ nm}$).
 
@@ -93,7 +101,9 @@ Brillouin scattering involves inelastic scattering from acoustic phonons (quanti
 ####  **Rayleigh Scattering Intensity**  
 The intensity $I$ of Rayleigh-scattered light at an angle $\theta$ is given by:
 
-$$ I(\theta) = I_0 \frac{8\pi^4 a^6}{\lambda^4 r^2} \left( \frac{n^2 - 1}{n^2 + 2} \right)^2 (1 + \cos^2\theta) $$
+$$
+I(\theta) = I_0 \frac{8\pi^4 a^6}{\lambda^4 r^2} \left( \frac{n^2 - 1}{n^2 + 2} \right)^2 (1 + \cos^2\theta)
+$$
 
 where:
 - $I_0$: Incident intensity
@@ -105,14 +115,18 @@ where:
 ####  **Mie Scattering Theory**  
 Mie theory provides an exact solution for scattering by spherical particles of any size. The scattering cross-section $\sigma_s$ and efficiency factor $Q_s$ are key parameters:
 
-$$ \sigma_s = \pi a^2 Q_s $$
+$$
+\sigma_s = \pi a^2 Q_s
+$$
 
 where $Q_s$ depends on the size parameter $x = \frac{2\pi a}{\lambda}$ and the refractive index contrast.
 
 ####  **Raman Scattering Intensity**  
 The intensity of Raman-scattered light is proportional to the incident intensity and the molecular polarizability $\alpha$:
 
-$$ I_{\text{Raman}} \propto I_0 |\alpha|^2 $$
+$$
+I_{\text{Raman}} \propto I_0 |\alpha|^2
+$$
 
 ---
 
@@ -143,7 +157,9 @@ $$ I_{\text{Raman}} \propto I_0 |\alpha|^2 $$
 **Solution:**
 1. Using the Rayleigh scattering intensity relation: $I \propto \frac{1}{\lambda^4}$
 2. The ratio of intensities is:
-   $$ \frac{I_1}{I_2} = \left(\frac{\lambda_2}{\lambda_1}\right)^4 = \left(\frac{650\text{ nm}}{450\text{ nm}}\right)^4 \approx 4.33 $$
+   $$
+   \frac{I_1}{I_2} = \left(\frac{\lambda_2}{\lambda_1}\right)^4 = \left(\frac{650\text{ nm}}{450\text{ nm}}\right)^4 \approx 4.33
+   $$
 3. Therefore, blue light is scattered approximately 4.33 times more intensely than red light.
 
 #### Problem 2: Particle Size Analysis
@@ -152,16 +168,22 @@ $$ I_{\text{Raman}} \propto I_0 |\alpha|^2 $$
 **Solution:**
 1. Using the size parameter equation: $\alpha = \frac{2\pi a}{\lambda}$
 2. Rearranging for radius $a$:
-   $$ a = \frac{\alpha\lambda}{2\pi} = \frac{0.8 \times 500\text{ nm}}{2\pi} \approx 63.7\text{ nm} $$
+   $$
+   a = \frac{\alpha\lambda}{2\pi} = \frac{0.8 \times 500\text{ nm}}{2\pi} \approx 63.7\text{ nm}
+   $$
 
 #### Problem 3: Refractive Index Effect
 **Question:** In a Rayleigh scattering experiment, if the refractive index of particles increases from $n_1 = 1.4$ to $n_2 = 1.6$ (relative to air, $n_m = 1.0$), calculate the ratio of scattering intensities.
 
 **Solution:**
 1. Using the refractive index term from Rayleigh scattering:
-   $$ \frac{I_2}{I_1} = \left(\frac{n_2^2-1}{n_2^2+2}\right)^2 \bigg/ \left(\frac{n_1^2-1}{n_1^2+2}\right)^2 $$
+   $$
+   \frac{I_2}{I_1} = \left(\frac{n_2^2-1}{n_2^2+2}\right)^2 \bigg/ \left(\frac{n_1^2-1}{n_1^2+2}\right)^2
+   $$
 2. Substituting values:
-   $$ \frac{I_2}{I_1} = \left(\frac{1.6^2-1}{1.6^2+2}\right)^2 \bigg/ \left(\frac{1.4^2-1}{1.4^2+2}\right)^2 \approx 1.54 $$
+   $$
+   \frac{I_2}{I_1} = \left(\frac{1.6^2-1}{1.6^2+2}\right)^2 \bigg/ \left(\frac{1.4^2-1}{1.4^2+2}\right)^2 \approx 1.54
+   $$
 3. The scattering intensity increases by approximately 54%.
 
 #### Problem 4: Angular Distribution
@@ -178,7 +200,9 @@ $$ I_{\text{Raman}} \propto I_0 |\alpha|^2 $$
 
 **Solution:**
 1. Calculate the size parameter $\alpha$:
-   $$ \alpha = \frac{2\pi a}{\lambda} = \frac{2\pi \times 250\text{ nm}}{632.8\text{ nm}} \approx 2.48 $$
+   $$
+   \alpha = \frac{2\pi a}{\lambda} = \frac{2\pi \times 250\text{ nm}}{632.8\text{ nm}} \approx 2.48
+   $$
 2. Since $\alpha > 1$, Mie theory is more appropriate
 3. The strong forward scattering is consistent with Mie theory for particles of this size
 

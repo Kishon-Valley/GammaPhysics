@@ -37,7 +37,9 @@ In the immediate vicinity of an aperture, light exhibits intricate patterns born
 
 The Fresnel number (F) emerges as the key parameter:
 
-$$F = \frac{a^2}{\lambda z}$$
+$$
+F = \frac{a^2}{\lambda z}
+$$
 
 where:
 - a = characteristic aperture size
@@ -51,7 +53,9 @@ This dimensionless number determines pattern characteristics:
 
 The Fresnel integral for amplitude distribution:
 
-$$U(P) = \frac{e^{ikr}}{i\lambda r}\iint_\Sigma U(x,y)\exp\left[\frac{ik}{2r}(x^2 + y^2)\right]dx dy$$
+$$
+U(P) = \frac{e^{ikr}}{i\lambda r}\iint_\Sigma U(x,y)\exp\left[\frac{ik}{2r}(x^2 + y^2)\right]dx dy
+$$
 
 ### Fraunhofer Diffraction: The Far-Field Simplicity
 
@@ -59,31 +63,43 @@ As light propagates further from its source (z >> a²/λ), wavefronts flatten in
 
 For a rectangular aperture of width a:
 
-$$I(\theta) = I_0\left(\frac{\sin\alpha}{\alpha}\right)^2$$
+$$
+I(\theta) = I_0\left(\frac{\sin\alpha}{\alpha}\right)^2
+$$
 
 where:
-$$\alpha = \frac{\pi a\sin\theta}{\lambda}$$
+$$
+\alpha = \frac{\pi a\sin\theta}{\lambda}
+$$
 
 Key characteristics include:
 
 1. Angular Distribution:
    First minimum occurs at:
-   $$\sin\theta = \frac{\lambda}{a}$$
+   $$
+   \sin\theta = \frac{\lambda}{a}
+   $$
 
 2. Resolution Criterion:
    Rayleigh limit:
-   $$\theta_{min} = 1.22\frac{\lambda}{D}$$
+   $$
+   \theta_{min} = 1.22\frac{\lambda}{D}
+   $$
    for circular apertures
 
 ### The Transition Zone
 
 Between these regimes lies a transition region where:
 
-$$z_{transition} \approx \frac{a^2}{\lambda}$$
+$$
+z_{transition} \approx \frac{a^2}{\lambda}
+$$
 
 The field amplitude evolves according to the Fresnel-Kirchhoff integral:
 
-$$U(P) = \frac{1}{i\lambda}\iint_\Sigma U_0(x,y)\frac{e^{ikr}}{r}\cos\theta dx dy$$
+$$
+U(P) = \frac{1}{i\lambda}\iint_\Sigma U_0(x,y)\frac{e^{ikr}}{r}\cos\theta dx dy
+$$
 
 ### Practical Implications
 
@@ -97,11 +113,15 @@ $$U(P) = \frac{1}{i\lambda}\iint_\Sigma U_0(x,y)\frac{e^{ikr}}{r}\cos\theta dx d
 
 3. Focusing Systems:
    Lens transforms Fresnel to Fraunhofer patterns by:
-   $$\phi_{lens}(x,y) = -\frac{k}{2f}(x^2 + y^2)$$
+   $$
+   \phi_{lens}(x,y) = -\frac{k}{2f}(x^2 + y^2)
+   $$
 
 4. Diffraction Efficiency:
    For phase gratings:
-   $$\eta_m = \left|J_m\left(\frac{\Delta\phi}{2}\right)\right|^2$$
+   $$
+   \eta_m = \left|J_m\left(\frac{\Delta\phi}{2}\right)\right|^2
+   $$
    where J_m is the Bessel function
 
 Understanding these regimes proves crucial in:
@@ -196,15 +216,21 @@ The quantum realm reveals diffraction not as a peculiarity of light but as a fun
 
 Matter waves manifest through de Broglie's relationship:
 
-$$\lambda = \frac{h}{p} = \frac{h}{mv}$$
+$$
+\lambda = \frac{h}{p} = \frac{h}{mv}
+$$
 
 For electrons accelerated through potential V:
 
-$$\lambda = \frac{h}{\sqrt{2meV}} = \frac{12.3}{\sqrt{V}} \text{ Å}$$
+$$
+\lambda = \frac{h}{\sqrt{2meV}} = \frac{12.3}{\sqrt{V}} \text{ Å}
+$$
 
 The wave function ψ(r,t) describes quantum states:
 
-$$i\hbar\frac{\partial\psi}{\partial t} = -\frac{\hbar^2}{2m}\nabla^2\psi + V\psi$$
+$$
+i\hbar\frac{\partial\psi}{\partial t} = -\frac{\hbar^2}{2m}\nabla^2\psi + V\psi
+$$
 
 ### Experimental Verification
 
@@ -216,12 +242,16 @@ Electron diffraction from nickel crystal:
 - Bragg condition: $$2d\sin\theta = n\lambda$$
 
 Measured angles match wavelength:
-$$\lambda_{measured} = \frac{h}{\sqrt{2meV}} = 1.67 \text{ Å}$$
+$$
+\lambda_{measured} = \frac{h}{\sqrt{2meV}} = 1.67 \text{ Å}
+$$
 
 #### Thomson-Reid Experiment
 
 Thin metal foil diffraction:
-$$\frac{\sin\theta}{\lambda} = \frac{n}{d}$$
+$$
+\frac{\sin\theta}{\lambda} = \frac{n}{d}
+$$
 where n = diffraction order
 
 ### Quantum Interference Effects
@@ -229,10 +259,14 @@ where n = diffraction order
 #### Double-Slit Electron Diffraction
 
 Probability distribution:
-$$P(x) = |A_1e^{iS_1/\hbar} + A_2e^{iS_2/\hbar}|^2$$
+$$
+P(x) = |A_1e^{iS_1/\hbar} + A_2e^{iS_2/\hbar}|^2
+$$
 
 Phase difference:
-$$\Delta S = \frac{2\pi d x}{\lambda L}$$
+$$
+\Delta S = \frac{2\pi d x}{\lambda L}
+$$
 where:
 - d = slit separation
 - L = screen distance
@@ -243,19 +277,27 @@ where:
 #### Electron Microscopy
 
 Resolution limit:
-$$d_{min} = \frac{0.61\lambda}{\alpha}$$
+$$
+d_{min} = \frac{0.61\lambda}{\alpha}
+$$
 
 For 100 keV electrons:
-$$\lambda = 0.037 \text{ Å}$$
+$$
+\lambda = 0.037 \text{ Å}
+$$
 enabling atomic resolution
 
 #### Neutron Diffraction
 
 Wavelength-velocity relationship:
-$$\lambda = \frac{h}{mn v} = \frac{3956}{v} \text{ Å}$$
+$$
+\lambda = \frac{h}{mn v} = \frac{3956}{v} \text{ Å}
+$$
 
 Thermal neutrons (2200 m/s):
-$$\lambda \approx 1.8 \text{ Å}$$
+$$
+\lambda \approx 1.8 \text{ Å}
+$$
 ideal for crystal structure analysis
 
 ### Quantum Technologies
@@ -263,7 +305,9 @@ ideal for crystal structure analysis
 #### Matter Wave Interferometry
 
 Phase shift in gravitational field:
-$$\Delta\phi = \frac{mgL\tau}{\hbar}$$
+$$
+\Delta\phi = \frac{mgL\tau}{\hbar}
+$$
 where:
 - g = gravitational acceleration
 - L = interferometer arm length
@@ -272,23 +316,33 @@ where:
 #### Quantum Tunneling Microscopy
 
 Tunneling probability:
-$$T \approx e^{-2\kappa d}$$
+$$
+T \approx e^{-2\kappa d}
+$$
 where:
-$$\kappa = \sqrt{\frac{2m(V_0-E)}{\hbar^2}}$$
+$$
+\kappa = \sqrt{\frac{2m(V_0-E)}{\hbar^2}}
+$$
 
 ### Fundamental Implications
 
 1. Uncertainty Relations:
-   $$\Delta x \Delta p \geq \frac{\hbar}{2}$$
+   $$
+   \Delta x \Delta p \geq \frac{\hbar}{2}
+   $$
    Limits simultaneous position-momentum measurement
 
 2. Complementarity:
    Wave-particle behavior manifests through measurement choice:
-   $$\text{Which-path info} \times \text{Interference visibility} \leq \frac{1}{2}$$
+   $$
+   \text{Which-path info} \times \text{Interference visibility} \leq \frac{1}{2}
+   $$
 
 3. Quantum Decoherence:
    Environmental interaction timescale:
-   $$\tau_{decoherence} \approx \frac{\hbar}{kT}\left(\frac{\lambda_{thermal}}{\Delta x}\right)^2$$
+   $$
+   \tau_{decoherence} \approx \frac{\hbar}{kT}\left(\frac{\lambda_{thermal}}{\Delta x}\right)^2
+   $$
 
 These quantum diffraction phenomena underpin:
 - Precision measurements
@@ -317,14 +371,20 @@ c) What is the theoretical resolution limit at a numerical aperture of 0.01?
 
 **Solution**:
 a) De Broglie wavelength:
-   $$\lambda = \frac{h}{\sqrt{2meV}} = \frac{12.3}{\sqrt{100,000}} = 0.0037\text{ nm}$$
+   $$
+   \lambda = \frac{h}{\sqrt{2meV}} = \frac{12.3}{\sqrt{100,000}} = 0.0037\text{ nm}
+   $$
 
 b) Comparison ratio:
-   $$\frac{\lambda_{light}}{\lambda_{electron}} = \frac{500}{0.0037} \approx 135,000$$
+   $$
+   \frac{\lambda_{light}}{\lambda_{electron}} = \frac{500}{0.0037} \approx 135,000
+   $$
    Electron wavelength is ~135,000 times shorter!
 
 c) Resolution limit:
-   $$d_{min} = \frac{0.61\lambda}{\text{NA}} = \frac{0.61 \times 0.0037}{0.01} = 0.23\text{ nm}$$
+   $$
+   d_{min} = \frac{0.61\lambda}{\text{NA}} = \frac{0.61 \times 0.0037}{0.01} = 0.23\text{ nm}
+   $$
    Enabling atomic-scale imaging.
 
 ### Problem 2: Crystal Diffraction
@@ -338,14 +398,22 @@ c) What is the momentum transfer in the diffraction?
 
 **Solution**:
 a) Wavelength:
-   $$\lambda = \frac{12.3}{\sqrt{54}} = 1.67\text{ Å}$$
+   $$
+   \lambda = \frac{12.3}{\sqrt{54}} = 1.67\text{ Å}
+   $$
 
 b) First-order Bragg angle:
-   $$\sin\theta = \frac{\lambda}{2d} = \frac{1.67}{2 \times 2.15} = 0.388$$
-   $$\theta = 22.8°$$
+   $$
+   \sin\theta = \frac{\lambda}{2d} = \frac{1.67}{2 \times 2.15} = 0.388
+   $$
+   $$
+   \theta = 22.8°
+   $$
 
 c) Momentum transfer:
-   $$\Delta p = \frac{h}{d} = \frac{6.626 \times 10^{-34}}{2.15 \times 10^{-10}} = 3.08 \times 10^{-24}\text{ kg⋅m/s}$$
+   $$
+   \Delta p = \frac{h}{d} = \frac{6.626 \times 10^{-34}}{2.15 \times 10^{-10}} = 3.08 \times 10^{-24}\text{ kg⋅m/s}
+   $$
 
 ### Problem 3: Matter Wave Interference
 
@@ -358,16 +426,24 @@ c) What is the phase difference between adjacent maxima?
 
 **Solution**:
 a) De Broglie wavelength:
-   $$\lambda = \frac{12.3}{\sqrt{50}} = 1.74\text{ Å}$$
+   $$
+   \lambda = \frac{12.3}{\sqrt{50}} = 1.74\text{ Å}
+   $$
    
    Fringe spacing:
-   $$y = \frac{\lambda L}{d} = \frac{1.74 \times 10^{-10} \times 1}{300 \times 10^{-9}} = 0.58\text{ μm}$$
+   $$
+   y = \frac{\lambda L}{d} = \frac{1.74 \times 10^{-10} \times 1}{300 \times 10^{-9}} = 0.58\text{ μm}
+   $$
 
 b) At ±1°:
-   $$N = \frac{\tan(1°)}{y/L} = \frac{0.0175}{0.58 \times 10^{-6}} \approx 30\text{ fringes}$$
+   $$
+   N = \frac{\tan(1°)}{y/L} = \frac{0.0175}{0.58 \times 10^{-6}} \approx 30\text{ fringes}
+   $$
 
 c) Phase difference:
-   $$\Delta\phi = \frac{2\pi d\sin\theta}{\lambda} = 2\pi$$
+   $$
+   \Delta\phi = \frac{2\pi d\sin\theta}{\lambda} = 2\pi
+   $$
    between adjacent maxima
 
 ### Problem 4: Quantum Tunneling Microscope
@@ -381,14 +457,22 @@ c) What voltage would restore the original current at 6 Å?
 
 **Solution**:
 a) Decay constant:
-   $$\kappa = \sqrt{\frac{2m\Phi}{\hbar^2}} = \sqrt{\frac{2 \times 9.1 \times 10^{-31} \times 4 \times 1.6 \times 10^{-19}}{(1.05 \times 10^{-34})^2}} = 1.025 \times 10^{10}\text{ m}^{-1}$$
+   $$
+   \kappa = \sqrt{\frac{2m\Phi}{\hbar^2}} = \sqrt{\frac{2 \times 9.1 \times 10^{-31} \times 4 \times 1.6 \times 10^{-19}}{(1.05 \times 10^{-34})^2}} = 1.025 \times 10^{10}\text{ m}^{-1}
+   $$
 
 b) Current at 6 Å:
-   $$\frac{I_2}{I_1} = e^{-2\kappa\Delta d} = e^{-2 \times 1.025 \times 10^{10} \times 10^{-11}} = 0.13$$
-   $$I_2 = 0.13\text{ nA}$$
+   $$
+   \frac{I_2}{I_1} = e^{-2\kappa\Delta d} = e^{-2 \times 1.025 \times 10^{10} \times 10^{-11}} = 0.13
+   $$
+   $$
+   I_2 = 0.13\text{ nA}
+   $$
 
 c) Required voltage:
-   $$V = \frac{\hbar^2\kappa^2}{2m} = 4\text{ V}$$
+   $$
+   V = \frac{\hbar^2\kappa^2}{2m} = 4\text{ V}
+   $$
    to maintain 1 nA current
 
 ### Problem 5: Quantum Decoherence
@@ -402,13 +486,19 @@ c) How does this compare to the transit time through the apparatus?
 
 **Solution**:
 a) Thermal wavelength:
-   $$\lambda_{th} = \frac{h}{\sqrt{2\pi mkT}} = 7.7\text{ nm}$$
+   $$
+   \lambda_{th} = \frac{h}{\sqrt{2\pi mkT}} = 7.7\text{ nm}
+   $$
 
 b) Decoherence time:
-   $$\tau_d = \frac{\hbar}{kT}\left(\frac{\lambda_{th}}{\Delta x}\right)^2 \approx 10^{-20}\text{ s}$$
+   $$
+   \tau_d = \frac{\hbar}{kT}\left(\frac{\lambda_{th}}{\Delta x}\right)^2 \approx 10^{-20}\text{ s}
+   $$
 
 c) Transit time (v ≈ 10⁶ m/s):
-   $$\tau_t = \frac{L}{v} \approx 10^{-6}\text{ s}$$
+   $$
+   \tau_t = \frac{L}{v} \approx 10^{-6}\text{ s}
+   $$
    Decoherence occurs much faster than transit!
 
 These problems illustrate:

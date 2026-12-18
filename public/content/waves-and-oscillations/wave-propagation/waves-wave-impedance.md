@@ -258,11 +258,15 @@ a) Using the reflection coefficient formula:
    So 36% of the incident energy is reflected.
 
 b) The transmission coefficient is:
-   $$T = 1 - R = 1 - 0.36 = 0.64$$
+   $$
+   T = 1 - R = 1 - 0.36 = 0.64
+   $$
    Therefore, 64% of the incident energy is transmitted.
 
 c) For optimal impedance matching, the intermediate layer should have an impedance of:
-   $$Z_{intermediate} = \sqrt{Z_1Z_2} = \sqrt{400 \times 1600} = 800 \text{ kg/m²s}$$
+   $$
+   Z_{intermediate} = \sqrt{Z_1Z_2} = \sqrt{400 \times 1600} = 800 \text{ kg/m²s}
+   $$
 
 ### Problem 2: Wave Intensity in a String
 A wave traveling on a string has an amplitude of 2 cm, a frequency of 100 Hz, and the string has a linear mass density of 0.05 kg/m under a tension of 100 N.
@@ -324,7 +328,9 @@ c) For water to steel:
    \end{aligned}
    $$
    The transmission coefficient is:
-   $$T = 1 - R = 1 - 0.8427 = 0.1573$$
+   $$
+   T = 1 - R = 1 - 0.8427 = 0.1573
+   $$
    Therefore, approximately 15.73% of the sound energy is transmitted from water to steel.
 
 ## Applications and Real-World Examples

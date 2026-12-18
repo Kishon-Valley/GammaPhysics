@@ -12,11 +12,15 @@ In quantum mechanics, identical particles (particles of the same type, such as e
 
 For a system of two identical particles, if we denote the wavefunction as $\Psi(r_1, r_2)$, where $r_1$ and $r_2$ represent the coordinates of the two particles, then the probability density must satisfy:
 
-$$|\Psi(r_1, r_2)|^2 = |\Psi(r_2, r_1)|^2$$
+$$
+|\Psi(r_1, r_2)|^2 = |\Psi(r_2, r_1)|^2
+$$
 
 This requirement allows two possibilities for the wavefunction under particle exchange:
 
-$$\Psi(r_1, r_2) = \pm\Psi(r_2, r_1)$$
+$$
+\Psi(r_1, r_2) = \pm\Psi(r_2, r_1)
+$$
 
 The (+) sign corresponds to symmetric wavefunctions, and the (-) sign corresponds to antisymmetric wavefunctions.
 
@@ -35,21 +39,29 @@ This fundamental distinction leads to dramatically different collective behavior
 
 For a system of N identical bosons, the wavefunction must be symmetric under the exchange of any two particles:
 
-$$\Psi(r_1, r_2, ..., r_i, ..., r_j, ..., r_N) = \Psi(r_1, r_2, ..., r_j, ..., r_i, ..., r_N)$$
+$$
+\Psi(r_1, r_2, ..., r_i, ..., r_j, ..., r_N) = \Psi(r_1, r_2, ..., r_j, ..., r_i, ..., r_N)
+$$
 
 For a two-boson system with single-particle states $\phi_a$ and $\phi_b$, the properly symmetrized wavefunction is:
 
-$$\Psi_S(r_1, r_2) = \frac{1}{\sqrt{2(1+|\langle\phi_a|\phi_b\rangle|^2)}}[\phi_a(r_1)\phi_b(r_2) + \phi_b(r_1)\phi_a(r_2)]$$
+$$
+\Psi_S(r_1, r_2) = \frac{1}{\sqrt{2(1+|\langle\phi_a|\phi_b\rangle|^2)}}[\phi_a(r_1)\phi_b(r_2) + \phi_b(r_1)\phi_a(r_2)]
+$$
 
 If the two bosons occupy the same state $\phi_a$, the wavefunction simplifies to:
 
-$$\Psi_S(r_1, r_2) = \phi_a(r_1)\phi_a(r_2)$$
+$$
+\Psi_S(r_1, r_2) = \phi_a(r_1)\phi_a(r_2)
+$$
 
 ### Bose-Einstein Statistics
 
 Bosons follow Bose-Einstein statistics, which allows multiple particles to occupy the same quantum state. The average occupation number of a single-particle state with energy $E$ at temperature $T$ is:
 
-$$\langle n \rangle = \frac{1}{e^{(E-\mu)/k_BT} - 1}$$
+$$
+\langle n \rangle = \frac{1}{e^{(E-\mu)/k_BT} - 1}
+$$
 
 where $\mu$ is the chemical potential and $k_B$ is the Boltzmann constant.
 
@@ -69,7 +81,9 @@ At very low temperatures, bosons can collectively occupy the lowest energy state
 
 The critical temperature for BEC formation in a three-dimensional ideal gas is:
 
-$$T_c = \frac{2\pi\hbar^2}{m k_B}\left(\frac{n}{\zeta(3/2)}\right)^{2/3}$$
+$$
+T_c = \frac{2\pi\hbar^2}{m k_B}\left(\frac{n}{\zeta(3/2)}\right)^{2/3}
+$$
 
 where $n$ is the particle density and $\zeta(3/2) \approx 2.612$ is the Riemann zeta function.
 
@@ -79,17 +93,23 @@ where $n$ is the particle density and $\zeta(3/2) \approx 2.612$ is the Riemann 
 
 For a system of N identical fermions, the wavefunction must be antisymmetric under the exchange of any two particles:
 
-$$\Psi(r_1, r_2, ..., r_i, ..., r_j, ..., r_N) = -\Psi(r_1, r_2, ..., r_j, ..., r_i, ..., r_N)$$
+$$
+\Psi(r_1, r_2, ..., r_i, ..., r_j, ..., r_N) = -\Psi(r_1, r_2, ..., r_j, ..., r_i, ..., r_N)
+$$
 
 For a two-fermion system with single-particle states $\phi_a$ and $\phi_b$, the properly antisymmetrized wavefunction is:
 
-$$\Psi_A(r_1, r_2) = \frac{1}{\sqrt{2}}[\phi_a(r_1)\phi_b(r_2) - \phi_b(r_1)\phi_a(r_2)]$$
+$$
+\Psi_A(r_1, r_2) = \frac{1}{\sqrt{2}}[\phi_a(r_1)\phi_b(r_2) - \phi_b(r_1)\phi_a(r_2)]
+$$
 
 ### Slater Determinants
 
 For a system of N fermions, the antisymmetric wavefunction can be elegantly expressed as a Slater determinant:
 
-$$\Psi(r_1, r_2, ..., r_N) = \frac{1}{\sqrt{N!}} \det\begin{pmatrix} \phi_1(r_1) & \phi_1(r_2) & \cdots & \phi_1(r_N) \\ \phi_2(r_1) & \phi_2(r_2) & \cdots & \phi_2(r_N) \\ \vdots & \vdots & \ddots & \vdots \\ \phi_N(r_1) & \phi_N(r_2) & \cdots & \phi_N(r_N) \end{pmatrix}$$
+$$
+\Psi(r_1, r_2, ..., r_N) = \frac{1}{\sqrt{N!}} \det\begin{pmatrix} \phi_1(r_1) & \phi_1(r_2) & \cdots & \phi_1(r_N) \\ \phi_2(r_1) & \phi_2(r_2) & \cdots & \phi_2(r_N) \\ \vdots & \vdots & \ddots & \vdots \\ \phi_N(r_1) & \phi_N(r_2) & \cdots & \phi_N(r_N) \end{pmatrix}
+$$
 
 This mathematical structure automatically ensures antisymmetry under particle exchange.
 
@@ -101,7 +121,9 @@ A direct consequence of the antisymmetry requirement is the Pauli exclusion prin
 
 Fermions follow Fermi-Dirac statistics, with the average occupation number of a single-particle state with energy $E$ at temperature $T$ given by:
 
-$$\langle n \rangle = \frac{1}{e^{(E-\mu)/k_BT} + 1}$$
+$$
+\langle n \rangle = \frac{1}{e^{(E-\mu)/k_BT} + 1}
+$$
 
 At zero temperature, all states up to the Fermi energy $E_F = \mu(T=0)$ are occupied, while all states above it are empty.
 
@@ -124,7 +146,9 @@ The total wavefunction of a multi-particle system must include both spatial and 
 
 For a two-particle system, the total wavefunction is:
 
-$$\Psi(r_1, s_1; r_2, s_2) = \psi(r_1, r_2) \chi(s_1, s_2)$$
+$$
+\Psi(r_1, s_1; r_2, s_2) = \psi(r_1, r_2) \chi(s_1, s_2)
+$$
 
 where $\psi(r_1, r_2)$ is the spatial wavefunction and $\chi(s_1, s_2)$ is the spin wavefunction.
 
@@ -184,15 +208,25 @@ Cooper pairs in superconductors consist of two electrons with opposite spins. De
 **Answer:** 
 
 The unsymmetrized wavefunction would be:
-$$\Psi(x_1, x_2) = \phi_1(x_1)\phi_2(x_2) = \frac{2}{L}\sin\left(\frac{\pi x_1}{L}\right)\sin\left(\frac{2\pi x_2}{L}\right)$$
+$$
+\Psi(x_1, x_2) = \phi_1(x_1)\phi_2(x_2) = \frac{2}{L}\sin\left(\frac{\pi x_1}{L}\right)\sin\left(\frac{2\pi x_2}{L}\right)
+$$
 
 The properly symmetrized wavefunction (for bosons) is:
-$$\Psi_S(x_1, x_2) = \frac{1}{\sqrt{2}}[\phi_1(x_1)\phi_2(x_2) + \phi_2(x_1)\phi_1(x_2)]$$
-$$\Psi_S(x_1, x_2) = \frac{1}{\sqrt{2}} \cdot \frac{2}{L}\left[\sin\left(\frac{\pi x_1}{L}\right)\sin\left(\frac{2\pi x_2}{L}\right) + \sin\left(\frac{2\pi x_1}{L}\right)\sin\left(\frac{\pi x_2}{L}\right)\right]$$
+$$
+\Psi_S(x_1, x_2) = \frac{1}{\sqrt{2}}[\phi_1(x_1)\phi_2(x_2) + \phi_2(x_1)\phi_1(x_2)]
+$$
+$$
+\Psi_S(x_1, x_2) = \frac{1}{\sqrt{2}} \cdot \frac{2}{L}\left[\sin\left(\frac{\pi x_1}{L}\right)\sin\left(\frac{2\pi x_2}{L}\right) + \sin\left(\frac{2\pi x_1}{L}\right)\sin\left(\frac{\pi x_2}{L}\right)\right]
+$$
 
 The properly antisymmetrized wavefunction (for fermions) is:
-$$\Psi_A(x_1, x_2) = \frac{1}{\sqrt{2}}[\phi_1(x_1)\phi_2(x_2) - \phi_2(x_1)\phi_1(x_2)]$$
-$$\Psi_A(x_1, x_2) = \frac{1}{\sqrt{2}} \cdot \frac{2}{L}\left[\sin\left(\frac{\pi x_1}{L}\right)\sin\left(\frac{2\pi x_2}{L}\right) - \sin\left(\frac{2\pi x_1}{L}\right)\sin\left(\frac{\pi x_2}{L}\right)\right]$$
+$$
+\Psi_A(x_1, x_2) = \frac{1}{\sqrt{2}}[\phi_1(x_1)\phi_2(x_2) - \phi_2(x_1)\phi_1(x_2)]
+$$
+$$
+\Psi_A(x_1, x_2) = \frac{1}{\sqrt{2}} \cdot \frac{2}{L}\left[\sin\left(\frac{\pi x_1}{L}\right)\sin\left(\frac{2\pi x_2}{L}\right) - \sin\left(\frac{2\pi x_1}{L}\right)\sin\left(\frac{\pi x_2}{L}\right)\right]
+$$
 
 ### Problem 2: Pauli Exclusion Principle
 
@@ -201,18 +235,26 @@ $$\Psi_A(x_1, x_2) = \frac{1}{\sqrt{2}} \cdot \frac{2}{L}\left[\sin\left(\frac{\
 **Answer:** 
 
 For two fermions, the total wavefunction must be antisymmetric under particle exchange. If both fermions occupy the same spatial state $\phi(r)$, the spatial part of the wavefunction is:
-$$\psi(r_1, r_2) = \phi(r_1)\phi(r_2)$$
+$$
+\psi(r_1, r_2) = \phi(r_1)\phi(r_2)
+$$
 
 This spatial wavefunction is symmetric under particle exchange: $\psi(r_1, r_2) = \psi(r_2, r_1)$.
 
 For the total wavefunction to be antisymmetric, the spin part $\chi(s_1, s_2)$ must be antisymmetric. For two spin-1/2 particles, the only antisymmetric spin state is the singlet state:
-$$\chi(s_1, s_2) = \frac{1}{\sqrt{2}}(|↑↓\rangle - |↓↑\rangle)$$
+$$
+\chi(s_1, s_2) = \frac{1}{\sqrt{2}}(|↑↓\rangle - |↓↑\rangle)
+$$
 
 The total wavefunction is:
-$$\Psi(r_1, s_1; r_2, s_2) = \phi(r_1)\phi(r_2) \cdot \frac{1}{\sqrt{2}}(|↑↓\rangle - |↓↑\rangle)$$
+$$
+\Psi(r_1, s_1; r_2, s_2) = \phi(r_1)\phi(r_2) \cdot \frac{1}{\sqrt{2}}(|↑↓\rangle - |↓↑\rangle)
+$$
 
 When we exchange the particles (both position and spin), we get:
-$$\Psi(r_2, s_2; r_1, s_1) = \phi(r_2)\phi(r_1) \cdot \frac{1}{\sqrt{2}}(|↓↑\rangle - |↑↓\rangle) = -\phi(r_1)\phi(r_2) \cdot \frac{1}{\sqrt{2}}(|↑↓\rangle - |↓↑\rangle) = -\Psi(r_1, s_1; r_2, s_2)$$
+$$
+\Psi(r_2, s_2; r_1, s_1) = \phi(r_2)\phi(r_1) \cdot \frac{1}{\sqrt{2}}(|↓↑\rangle - |↑↓\rangle) = -\phi(r_1)\phi(r_2) \cdot \frac{1}{\sqrt{2}}(|↑↓\rangle - |↓↑\rangle) = -\Psi(r_1, s_1; r_2, s_2)
+$$
 
 This confirms that the total wavefunction is antisymmetric, as required for fermions.
 
@@ -229,17 +271,23 @@ The spatial part of the wavefunction depends on the spin state:
 - For the triplet state (parallel spins, S=1), the spatial wavefunction is antisymmetric
 
 The symmetric spatial wavefunction is:
-$$\psi_S(r_1, r_2) = \phi_{1s}(r_1)\phi_{1s}(r_2)$$
+$$
+\psi_S(r_1, r_2) = \phi_{1s}(r_1)\phi_{1s}(r_2)
+$$
 
 The antisymmetric spatial wavefunction would need different spatial states, so this isn't applicable for two electrons both in the 1s state.
 
 The energy difference comes from the Coulomb repulsion between the electrons. For the symmetric spatial wavefunction, the electrons have a higher probability of being close to each other, increasing the repulsion energy.
 
 The exchange energy is given by:
-$$\Delta E = E_{\text{triplet}} - E_{\text{singlet}} = -J$$
+$$
+\Delta E = E_{\text{triplet}} - E_{\text{singlet}} = -J
+$$
 
 Where $J$ is the exchange integral:
-$$J = \int \phi_{1s}^*(r_1)\phi_{1s}^*(r_2)\frac{e^2}{|r_1-r_2|}\phi_{1s}(r_2)\phi_{1s}(r_1)dr_1dr_2$$
+$$
+J = \int \phi_{1s}^*(r_1)\phi_{1s}^*(r_2)\frac{e^2}{|r_1-r_2|}\phi_{1s}(r_2)\phi_{1s}(r_1)dr_1dr_2
+$$
 
 For the 1s orbital of helium, $\phi_{1s}(r) = \frac{1}{\sqrt{\pi a_0^3}}e^{-Zr/a_0}$ where $Z$ is the effective nuclear charge and $a_0$ is the Bohr radius.
 
@@ -255,14 +303,20 @@ The single-particle energy levels of a harmonic oscillator are $E_n = \hbar\omeg
 
 (a) For two bosons:
 Both particles can occupy the ground state ($n=0$), so the total energy is:
-$$E_{\text{boson}} = 2E_0 = 2 \cdot \hbar\omega \cdot \frac{1}{2} = \hbar\omega$$
+$$
+E_{\text{boson}} = 2E_0 = 2 \cdot \hbar\omega \cdot \frac{1}{2} = \hbar\omega
+$$
 
 (b) For two fermions:
 Due to the Pauli exclusion principle, the fermions must occupy different energy levels. If we consider only spatial states, one fermion will be in the ground state ($n=0$) and the other in the first excited state ($n=1$), giving:
-$$E_{\text{fermion}} = E_0 + E_1 = \hbar\omega \cdot \frac{1}{2} + \hbar\omega \cdot \frac{3}{2} = 2\hbar\omega$$
+$$
+E_{\text{fermion}} = E_0 + E_1 = \hbar\omega \cdot \frac{1}{2} + \hbar\omega \cdot \frac{3}{2} = 2\hbar\omega
+$$
 
 If we include spin, two fermions with opposite spins can occupy the same spatial ground state, giving:
-$$E_{\text{fermion with spin}} = 2E_0 = \hbar\omega$$
+$$
+E_{\text{fermion with spin}} = 2E_0 = \hbar\omega
+$$
 
 ### Problem 5: Fermi Energy
 
@@ -271,21 +325,31 @@ $$E_{\text{fermion with spin}} = 2E_0 = \hbar\omega$$
 **Answer:** 
 
 For a particle in a 3D box, the energy levels are:
-$$E_{n_x, n_y, n_z} = \frac{\hbar^2\pi^2}{2mL^2}(n_x^2 + n_y^2 + n_z^2)$$
+$$
+E_{n_x, n_y, n_z} = \frac{\hbar^2\pi^2}{2mL^2}(n_x^2 + n_y^2 + n_z^2)
+$$
 where $L = V^{1/3}$ is the length of the box and $n_x, n_y, n_z$ are positive integers.
 
 The number of states with energy less than $E$ is approximately:
-$$N(E) = \frac{V}{6\pi^2}\left(\frac{2mE}{\hbar^2}\right)^{3/2}$$
+$$
+N(E) = \frac{V}{6\pi^2}\left(\frac{2mE}{\hbar^2}\right)^{3/2}
+$$
 
 The Fermi energy $E_F$ is defined as the energy of the highest occupied state at zero temperature. Setting $N(E_F) = N$:
-$$E_F = \frac{\hbar^2}{2m}\left(\frac{6\pi^2N}{V}\right)^{2/3}$$
+$$
+E_F = \frac{\hbar^2}{2m}\left(\frac{6\pi^2N}{V}\right)^{2/3}
+$$
 
 The ground state energy is the sum of the energies of all occupied states:
-$$E_{\text{ground}} = \int_0^{E_F} E \cdot g(E) \cdot dE$$
+$$
+E_{\text{ground}} = \int_0^{E_F} E \cdot g(E) \cdot dE
+$$
 where $g(E) = \frac{dN(E)}{dE}$ is the density of states.
 
 Evaluating this integral:
-$$E_{\text{ground}} = \frac{3}{5}NE_F = \frac{3}{5}\frac{\hbar^2}{2m}\left(\frac{6\pi^2N}{V}\right)^{2/3}N$$
+$$
+E_{\text{ground}} = \frac{3}{5}NE_F = \frac{3}{5}\frac{\hbar^2}{2m}\left(\frac{6\pi^2N}{V}\right)^{2/3}N
+$$
 
 ### Problem 6: Bose-Einstein Condensation
 
@@ -294,17 +358,25 @@ $$E_{\text{ground}} = \frac{3}{5}NE_F = \frac{3}{5}\frac{\hbar^2}{2m}\left(\frac
 **Answer:** 
 
 The critical temperature for Bose-Einstein condensation is:
-$$T_c = \frac{2\pi\hbar^2}{mk_B}\left(\frac{N}{V\zeta(3/2)}\right)^{2/3}$$
+$$
+T_c = \frac{2\pi\hbar^2}{mk_B}\left(\frac{N}{V\zeta(3/2)}\right)^{2/3}
+$$
 where $\zeta(3/2) \approx 2.612$ is the Riemann zeta function.
 
 Below $T_c$, the number of particles in the excited states is:
-$$N_e = N\left(\frac{T}{T_c}\right)^{3/2}$$
+$$
+N_e = N\left(\frac{T}{T_c}\right)^{3/2}
+$$
 
 Therefore, the number of particles in the ground state is:
-$$N_0 = N - N_e = N\left[1 - \left(\frac{T}{T_c}\right)^{3/2}\right]$$
+$$
+N_0 = N - N_e = N\left[1 - \left(\frac{T}{T_c}\right)^{3/2}\right]
+$$
 
 The fraction of particles in the ground state is:
-$$\frac{N_0}{N} = 1 - \left(\frac{T}{T_c}\right)^{3/2}$$
+$$
+\frac{N_0}{N} = 1 - \left(\frac{T}{T_c}\right)^{3/2}
+$$
 
 At $T = 0$, all particles are in the ground state ($N_0/N = 1$), while at $T = T_c$, the ground state population becomes macroscopic ($N_0/N \approx 0$).
 
@@ -315,16 +387,26 @@ At $T = 0$, all particles are in the ground state ($N_0/N = 1$), while at $T = T
 **Answer:** 
 
 In the LCAO approach, we construct molecular orbitals as linear combinations of atomic orbitals. For H₂⁺, we can use the 1s orbitals of hydrogen centered at each proton:
-$$\phi_A(r) = \frac{1}{\sqrt{\pi a_0^3}}e^{-|r-R_A|/a_0}$$
-$$\phi_B(r) = \frac{1}{\sqrt{\pi a_0^3}}e^{-|r-R_B|/a_0}$$
+$$
+\phi_A(r) = \frac{1}{\sqrt{\pi a_0^3}}e^{-|r-R_A|/a_0}
+$$
+$$
+\phi_B(r) = \frac{1}{\sqrt{\pi a_0^3}}e^{-|r-R_B|/a_0}
+$$
 
 The symmetric (bonding) and antisymmetric (antibonding) combinations are:
-$$\phi_+(r) = \frac{1}{\sqrt{2(1+S)}}[\phi_A(r) + \phi_B(r)]$$
-$$\phi_-(r) = \frac{1}{\sqrt{2(1-S)}}[\phi_A(r) - \phi_B(r)]$$
+$$
+\phi_+(r) = \frac{1}{\sqrt{2(1+S)}}[\phi_A(r) + \phi_B(r)]
+$$
+$$
+\phi_-(r) = \frac{1}{\sqrt{2(1-S)}}[\phi_A(r) - \phi_B(r)]
+$$
 where $S = \langle\phi_A|\phi_B\rangle$ is the overlap integral.
 
 The energy of each state is:
-$$E_{\pm} = \frac{\langle\phi_{\pm}|H|\phi_{\pm}\rangle}{\langle\phi_{\pm}|\phi_{\pm}\rangle}$$
+$$
+E_{\pm} = \frac{\langle\phi_{\pm}|H|\phi_{\pm}\rangle}{\langle\phi_{\pm}|\phi_{\pm}\rangle}
+$$
 
 For the symmetric state, the electron has a higher probability of being between the two protons, which lowers the energy by screening the proton-proton repulsion. This creates a bonding orbital with energy lower than that of an isolated hydrogen atom.
 

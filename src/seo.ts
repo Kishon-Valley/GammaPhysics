@@ -21,6 +21,12 @@ const STATIC_META: Record<string, PageMeta> = {
   },
   '/terms': { title: 'Terms of Use', description: 'Terms of use for GammaPhysics and the AP Physics Exam Pass.' },
   '/privacy': { title: 'Privacy Policy', description: 'What GammaPhysics collects, why, and how to ask us to delete it.' },
+  '/changelog': {
+    title: 'Corrections Log',
+    description: 'Mistakes found and fixed in GammaPhysics practice questions and notes, newest first.',
+    // Thin until corrections are logged.
+    noindex: true,
+  },
   '/pass': { title: 'Your AP Physics Exam Pass', description: DEFAULT_DESCRIPTION },
   '/pass/restore': { title: 'Sign in to your AP Physics Exam Pass', description: DEFAULT_DESCRIPTION },
   '/': {

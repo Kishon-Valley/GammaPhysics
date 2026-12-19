@@ -44,6 +44,7 @@ const PassHomePage = lazy(() => import('./pages/PassHomePage'));
 const PassSetPage = lazy(() => import('./pages/PassSetPage'));
 const PassRestorePage = lazy(() => import('./pages/PassRestorePage'));
 const TermsPage = lazy(() => import('./pages/LegalPages').then((m) => ({ default: m.TermsPage })));
+const ChangelogPage = lazy(() => import('./pages/ChangelogPage'));
 const PrivacyPage = lazy(() => import('./pages/LegalPages').then((m) => ({ default: m.PrivacyPage })));
 
 const PageFallback = () => <div className="min-h-[60vh]" aria-busy="true" />;
@@ -261,6 +262,7 @@ function App() {
               <Route path="/pass/:course/:unit" element={<PassSetPage />} />
               <Route path="/terms" element={<TermsPage />} />
               <Route path="/privacy" element={<PrivacyPage />} />
+              <Route path="/changelog" element={<ChangelogPage />} />
 
               <Route path="*" element={<NotFoundPage />} />
             </Routes>
@@ -273,6 +275,7 @@ function App() {
               <Link to="/contact" className="hover:text-blue-600">Contact</Link>
               <Link to="/terms" className="hover:text-blue-600">Terms</Link>
               <Link to="/privacy" className="hover:text-blue-600">Privacy</Link>
+              <Link to="/changelog" className="hover:text-blue-600">Corrections log</Link>
             </div>
             <p className="mx-auto mt-3 max-w-7xl">
               AP® is a trademark registered by the College Board, which is not affiliated with, and does not endorse, GammaPhysics.

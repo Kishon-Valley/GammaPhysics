@@ -26,6 +26,7 @@ const SEEDS = [
   '/ap-physics-pass',
   '/terms',
   '/privacy',
+  '/changelog',
   '/definitions',
   '/simulations',
   '/free-fall',

@@ -38,6 +38,9 @@ Sales stay **closed** until `PASS_SALES_OPEN=true`. While closed, `/ap-physics-p
 | `EMAIL_FROM` | `GammaPhysics <pass@gammaphysics.app>` |
 | `PUBLIC_SITE_URL` | `https://www.gammaphysics.app` |
 | `PASS_SALES_OPEN` | leave unset until launch, then `true` |
+| `WAITLIST_OPEN` | leave unset. `true` lets `/api/waitlist` accept sign-ups. Only with your OK (it collects emails). |
+| `VITE_WAITLIST_OPEN` | leave unset. `true` shows the waitlist form and the privacy-page section (read at build time; redeploy). Set together with `WAITLIST_OPEN`. |
+| `RESEND_SEGMENT_ID` | the Resend segment for the waitlist (see `launch/waitlist/SETUP.md`); the API key needs Full access to add contacts |
 | `PASS_BETA` | leave unset. `true` shows the beta label (below) on `/ap-physics-pass` and `/pass`. Only with your OK on the beta launch (decision D5). |
 | `PASS_SHOW_DRAFTS` | `true` **only** in a preview environment you use for review; never in Production |
 

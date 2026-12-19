@@ -1,11 +1,12 @@
 import { Link, useSearchParams } from 'react-router-dom';
 import { AP_COURSES } from '../data/apCourses';
 import { PASS, usePassCatalog, usePassStatus } from '../data/pass';
+import { BetaLabel } from '../components/BetaLabel';
 
 /** /pass: the pass holder's list of units, or a prompt to buy or sign in. */
 export const PassHomePage = () => {
   const status = usePassStatus();
-  const counts = usePassCatalog();
+  const counts = usePassCatalog()?.counts;
   const [params] = useSearchParams();
 
   if (status === null) return <p className="text-gray-500">Loading…</p>;
@@ -35,6 +36,7 @@ export const PassHomePage = () => {
 
   return (
     <div className="max-w-4xl mx-auto">
+      {status.beta && <BetaLabel className="mb-6" />}
       {params.get('welcome') && (
         <div className="p-4 mb-6 border border-green-300 rounded-lg bg-green-50 dark:bg-green-950 dark:border-green-800">
           <p className="font-semibold">Thanks for buying the pass!</p>

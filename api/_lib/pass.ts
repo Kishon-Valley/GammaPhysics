@@ -10,6 +10,7 @@
 //   STRIPE_PRICE_ID       price_... for the pass (one-time price)
 //   PASS_SECRET           long random string used to sign access tokens
 //   PASS_SALES_OPEN       "true" to accept payments; anything else keeps sales closed
+//   PASS_BETA             optional "true" to show the beta label on the pass pages (decision D5)
 //   PASS_EXPIRES          optional ISO date access ends (default 2027-08-31T23:59:59Z)
 //   PASS_SHOW_DRAFTS      optional "true" to serve unreviewed questions (preview/testing only)
 //   STRIPE_AUTOMATIC_TAX  optional "true" if Stripe Tax is set up
@@ -35,6 +36,10 @@ export function passExpiry(): number {
 
 export function salesOpen(): boolean {
   return env('PASS_SALES_OPEN') === 'true';
+}
+
+export function betaLabel(): boolean {
+  return env('PASS_BETA') === 'true';
 }
 
 export function siteUrl(request: Request): string {

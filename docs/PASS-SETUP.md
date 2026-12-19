@@ -38,6 +38,7 @@ Sales stay **closed** until `PASS_SALES_OPEN=true`. While closed, `/ap-physics-p
 | `EMAIL_FROM` | `GammaPhysics <pass@gammaphysics.app>` |
 | `PUBLIC_SITE_URL` | `https://www.gammaphysics.app` |
 | `PASS_SALES_OPEN` | leave unset until launch, then `true` |
+| `PASS_BETA` | leave unset. `true` shows the beta label (below) on `/ap-physics-pass` and `/pass`. Only with your OK on the beta launch (decision D5). |
 | `PASS_SHOW_DRAFTS` | `true` **only** in a preview environment you use for review; never in Production |
 
 Redeploy after changing variables.
@@ -64,7 +65,20 @@ Redeploy after changing variables.
 ## Refunds
 Refund in the Stripe Dashboard. A refunded or disputed purchase can no longer be restored by email. A cookie already set on the buyer's device keeps working until it expires, so if that matters, rotate `PASS_SECRET`.
 
+## Beta label (decision D5; not switched on)
+If you approve a beta launch, set `PASS_BETA=true` and paste this text, unchanged, into the Stripe product's **Description** (Product catalog → AP Physics Exam Pass → Edit). It is the same text the site shows (`src/components/BetaLabel.tsx`):
+
+> Beta (spring 2027). Every question in the pass has been worked through and checked by a named person: a physics graduate or teacher. Each question shows who checked it. Not every question has yet been checked by an AP Physics teacher; those that have say so. If you spot a mistake, use "Report an error". We fix confirmed errors within 48 hours and list them in the public change log. Full refund within 7 days, no questions asked. GammaPhysics is independent and not endorsed by the College Board.
+
+Keep it true: only switch it on when every live pass question has a review level, and only while you can fix reported errors within 48 hours and log them in `content-review/fixes.csv` (shown on `/changelog`).
+
 ## Adding questions
 Add items to the files in `api/_lib/content/` and register them in `api/_lib/content/index.ts`, using the same course and unit slugs as `src/data/apCourses.ts`.
 
-Each item starts as `reviewed: false`. Set `reviewed: true` only after a person has worked the problem and checked the answer and explanation.
+Each item starts as `reviewed: false`, and stays that way in the source file. To mark items reviewed:
+1. The reviewer must be a real, named physics teacher or physics graduate who worked each item without looking at the key first (policy in `src/data/reviewLevels.ts`). AI checks, scripts and anonymous reports never count.
+2. Add one row per item to `content-review/log.csv`: `id,reviewer,level,date,verdict,note,credit` (level: `ap-teacher`, `teacher`, `physics-grad`, or `author-physics-grad`; verdict `ok` or `fix`; credit `yes` to show their name).
+3. Run `node scripts/apply-review.mjs` (dry run), then `node scripts/apply-review.mjs --write`. It refuses rows with a blank or AI reviewer, an unknown id, a bad level or a future date, and regenerates `src/data/reviews.generated.ts` and `api/_lib/content/reviews.generated.ts`.
+4. When you fix a reported error, add a row to `content-review/fixes.csv` (`date,item,what_changed`); it appears on `/changelog`.
+
+`/api/pass/catalog` returns `{ counts, levels }`: questions per unit, and per course the number checked at each review level. The pass page shows these, generated, never hard-coded.

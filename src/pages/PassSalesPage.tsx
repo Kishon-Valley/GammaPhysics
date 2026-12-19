@@ -1,7 +1,10 @@
 import { useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { CheckCircle2 } from 'lucide-react';
-import { PASS, startCheckout, usePassCatalog, usePassStatus } from '../data/pass';
+import { PASS, startCheckout, usePassCatalog, usePassStatus, type PassCatalog } from '../data/pass';
+import { AP_COURSES } from '../data/apCourses';
+import { LEVEL_PHRASE, REVIEW_LEVELS } from '../data/reviewLevels';
+import { BetaLabel } from '../components/BetaLabel';
 
 const INCLUDED = [
   'Extra AP-style multiple-choice questions for every AP Physics 1 and AP Physics 2 unit, beyond the free sets.',
@@ -9,6 +12,33 @@ const INCLUDED = [
   'Links from questions to the interactive simulation or notes page that shows the idea.',
   'Progress saved on your device, so you can see which questions you have already got right.',
 ];
+
+const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
+
+/** Live counts per course and per review level, generated from /api/pass/catalog (never hard-coded). */
+function catalogSummary({ counts, levels }: PassCatalog) {
+  const courses = AP_COURSES.map((course) => {
+    const perUnit = course.units.map((u) => counts[`${course.slug}/${u.slug}`] ?? 0);
+    return {
+      course,
+      total: perUnit.reduce((a, b) => a + b, 0),
+      units: perUnit.filter((n) => n > 0).length,
+      of: course.units.length,
+    };
+  });
+  const total = courses.reduce((a, c) => a + c.total, 0);
+  if (total === 0) return null;
+  const live = courses
+    .filter((c) => c.total > 0)
+    .map((c) => `${plural(c.total, 'checked question')} across ${c.units} of ${c.of} ${c.course.shortTitle} units`)
+    .join(', and ');
+  const byLevel = REVIEW_LEVELS.map((level) => {
+    const n = Object.values(levels).reduce((a, l) => a + (l[level] ?? 0), 0);
+    return n > 0 ? `${n} ${LEVEL_PHRASE[level]}` : null;
+  }).filter(Boolean);
+  const unfinished = courses.filter((c) => c.units < c.of).map((c) => c.course.shortTitle);
+  return { live, byLevel, unfinished };
+}
 
 const COMING = [
   'Free-response practice in the current AP exam question types, with scoring guides.',
@@ -18,13 +48,12 @@ const COMING = [
 /** /ap-physics-pass: what the paid pass is, its price, and how to buy or restore it. */
 export const PassSalesPage = () => {
   const status = usePassStatus();
-  const counts = usePassCatalog();
+  const catalog = usePassCatalog();
   const [params] = useSearchParams();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
-  const total = counts ? Object.values(counts).reduce((a, b) => a + b, 0) : null;
-  const units = counts ? Object.values(counts).filter((n) => n > 0).length : null;
+  const summary = catalog ? catalogSummary(catalog) : null;
   const s = status && status !== 'error' ? status : null;
 
   const buy = async () => {
@@ -46,6 +75,8 @@ export const PassSalesPage = () => {
         More AP-style practice for the units you find hardest, with worked explanations tied to GammaPhysics' interactive simulations. Every
         question is checked by a person before it goes in. The notes, simulations and free practice sets stay free.
       </p>
+
+      {s?.beta && <BetaLabel className="mt-6" />}
 
       {params.get('checkout') === 'cancelled' && (
         <p className="p-3 mt-6 text-sm rounded-lg bg-gray-100 dark:bg-gray-800">Checkout was cancelled. You have not been charged.</p>
@@ -99,11 +130,23 @@ export const PassSalesPage = () => {
 
       <section className="mt-10">
         <h2 className="text-2xl font-bold">What you get</h2>
-        {total !== null && total > 0 && (
-          <p className="mt-2 text-gray-700 dark:text-gray-300">
-            Right now: {total} reviewed pass question{total === 1 ? '' : 's'} across {units} unit{units === 1 ? '' : 's'}. We add more each
-            week until the May exams.
-          </p>
+        {summary && (
+          <div className="mt-2 space-y-2 text-gray-700 dark:text-gray-300">
+            <p>
+              Live now: {summary.live}. We add more each week until the May exams.
+            </p>
+            {summary.byLevel.length > 0 && (
+              <p>
+                Checked {summary.byLevel.join(', ')}. Each question shows who checked it.
+              </p>
+            )}
+            {summary.unfinished.length > 0 && (
+              <p>
+                {summary.unfinished.join(' and ')} sets are still being added. If you only take{' '}
+                {summary.unfinished.join(' or ')}, you may want to wait; either way, you can get a full refund within {PASS.refundDays} days.
+              </p>
+            )}
+          </div>
         )}
         <ul className="mt-4 space-y-3">
           {INCLUDED.map((item) => (

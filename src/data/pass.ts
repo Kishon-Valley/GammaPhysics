@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import type { ReviewLevel } from './reviewLevels';
 
 /** Shown on the site. Must match the Stripe price (STRIPE_PRICE_ID) and PASS_EXPIRES. */
 export const PASS = {
@@ -13,6 +14,8 @@ export interface PassStatus {
   email: string | null;
   expiresAt: string | null;
   salesOpen: boolean;
+  /** True while the pass is labelled as a beta (server env PASS_BETA). */
+  beta?: boolean;
 }
 
 /** Pass status from the server. `null` while loading or if the API can't be reached. */
@@ -31,16 +34,25 @@ export function usePassStatus(): PassStatus | null | 'error' {
   return status;
 }
 
-/** Question counts per `${course}/${unit}`, from the server. */
-export function usePassCatalog(): Record<string, number> | null {
-  const [counts, setCounts] = useState<Record<string, number> | null>(null);
+/** Per course, how many live questions were checked at each review level. */
+export type LevelCounts = Partial<Record<ReviewLevel | 'unlabelled', number>>;
+
+export interface PassCatalog {
+  /** Questions per `${course}/${unit}`. */
+  counts: Record<string, number>;
+  levels: Record<string, LevelCounts>;
+}
+
+/** Live question counts from the server (empty if it can't be reached). */
+export function usePassCatalog(): PassCatalog | null {
+  const [catalog, setCatalog] = useState<PassCatalog | null>(null);
   useEffect(() => {
     fetch('/api/pass/catalog')
       .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
-      .then((d: { counts: Record<string, number> }) => setCounts(d.counts))
-      .catch(() => setCounts({}));
+      .then((d: Partial<PassCatalog>) => setCatalog({ counts: d.counts ?? {}, levels: d.levels ?? {} }))
+      .catch(() => setCatalog({ counts: {}, levels: {} }));
   }, []);
-  return counts;
+  return catalog;
 }
 
 export async function startCheckout(): Promise<string> {

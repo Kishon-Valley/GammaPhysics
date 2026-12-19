@@ -25,7 +25,8 @@ export const PracticeSetPage = () => {
       {questions.length === 0 ? (
         <div className="p-6 mt-6 text-center rounded-xl bg-blue-50 dark:bg-gray-800">
           <p className="mb-4 text-lg">
-            Practice questions for this unit are being written and checked by a physics teacher before we publish them.
+            Practice questions for this unit are being written. We publish each one only after a named physics teacher or physics graduate
+            has worked it and checked the answer.
           </p>
           <Link to={unitUrl} className="inline-block px-6 py-3 font-medium text-white bg-blue-600 rounded-lg hover:bg-blue-700">
             Study the unit notes

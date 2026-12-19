@@ -3,8 +3,9 @@ import ReactMarkdown from 'react-markdown';
 import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex';
 import 'katex/dist/katex.min.css';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import type { McqQuestion } from '../data/practice';
+import { ReviewBadge } from './ReviewBadge';
 
 /** The fields McqCard needs; pass questions add an optional link to a simulation or notes page. */
 export type McqLike = McqQuestion & { seeAlso?: { title: string; url: string } };
@@ -34,6 +35,7 @@ export const McqCard = ({
   const [picked, setPicked] = useState<number | null>(null);
   const [checked, setChecked] = useState(false);
   const correct = picked === q.answer;
+  const { pathname } = useLocation();
 
   return (
     <article className="p-6 bg-white border border-gray-200 rounded-xl dark:bg-gray-800 dark:border-gray-700">
@@ -125,6 +127,15 @@ export const McqCard = ({
           </button>
         </div>
       )}
+      <footer className="flex flex-wrap items-baseline justify-between gap-2 pt-3 mt-4 text-sm border-t border-gray-100 dark:border-gray-700">
+        <ReviewBadge meta={q} />
+        <Link
+          to={`/contact?page=${encodeURIComponent(`${pathname}#${q.id}`)}`}
+          className="ml-auto text-gray-500 underline hover:text-blue-600 dark:text-gray-400"
+        >
+          Report an error
+        </Link>
+      </footer>
     </article>
   );
 };

@@ -21,6 +21,10 @@ const STATIC_META: Record<string, PageMeta> = {
   },
   '/terms': { title: 'Terms of Use', description: 'Terms of use for GammaPhysics and the AP Physics Exam Pass.' },
   '/privacy': { title: 'Privacy Policy', description: 'What GammaPhysics collects, why, and how to ask us to delete it.' },
+  '/teachers': {
+    title: 'AP Physics Teachers: Free Simulations, Practice & Printables',
+    description: 'Free AP Physics 1 and 2 classroom resources: embeddable simulations, unit study guides, checked practice questions and printable sheets. No student accounts or data.',
+  },
   '/changelog': {
     title: 'Corrections Log',
     description: 'Mistakes found and fixed in GammaPhysics practice questions and notes, newest first.',
@@ -101,7 +105,7 @@ const STATIC_META: Record<string, PageMeta> = {
 
 // Thin pages, or pages without real content yet. (Duplicate index pages are
 // handled by CANONICAL_ALIASES; the notes under those paths stay indexable.)
-const NOINDEX_PREFIXES = ['/practice', '/topic', '/embed', '/pass'];
+const NOINDEX_PREFIXES = ['/practice', '/topic', '/embed', '/pass', '/print'];
 
 /**
  * Notes well beyond high-school and AP level. They stay on the site, labelled

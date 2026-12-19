@@ -27,6 +27,7 @@ const SEEDS = [
   '/terms',
   '/privacy',
   '/changelog',
+  '/teachers',
   '/definitions',
   '/simulations',
   '/free-fall',

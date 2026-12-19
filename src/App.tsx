@@ -45,6 +45,8 @@ const PassSetPage = lazy(() => import('./pages/PassSetPage'));
 const PassRestorePage = lazy(() => import('./pages/PassRestorePage'));
 const TermsPage = lazy(() => import('./pages/LegalPages').then((m) => ({ default: m.TermsPage })));
 const ChangelogPage = lazy(() => import('./pages/ChangelogPage'));
+const TeachersPage = lazy(() => import('./pages/TeachersPage'));
+const PrintPage = lazy(() => import('./pages/PrintPage'));
 const PrivacyPage = lazy(() => import('./pages/LegalPages').then((m) => ({ default: m.PrivacyPage })));
 
 const PageFallback = () => <div className="min-h-[60vh]" aria-busy="true" />;
@@ -77,6 +79,20 @@ function App() {
           </Routes>
         </Suspense>
       </ThemeProvider>
+    );
+  }
+
+  // Printable sheets: no site menu or footer, always light.
+  if (pathname.startsWith('/print/')) {
+    return (
+      <>
+        <RouteMeta />
+        <Suspense fallback={<PageFallback />}>
+          <Routes>
+            <Route path="/print/:course/:unit" element={<PrintPage />} />
+          </Routes>
+        </Suspense>
+      </>
     );
   }
 
@@ -263,6 +279,7 @@ function App() {
               <Route path="/terms" element={<TermsPage />} />
               <Route path="/privacy" element={<PrivacyPage />} />
               <Route path="/changelog" element={<ChangelogPage />} />
+              <Route path="/teachers" element={<TeachersPage />} />
 
               <Route path="*" element={<NotFoundPage />} />
             </Routes>
@@ -272,6 +289,7 @@ function App() {
           <footer className="px-4 py-8 mt-8 text-sm text-gray-600 border-t border-gray-200 dark:border-gray-800 dark:text-gray-400">
             <div className="flex flex-wrap gap-x-6 gap-y-2 mx-auto max-w-7xl">
               <Link to="/ap-physics-pass" className="hover:text-blue-600">AP Physics Exam Pass</Link>
+              <Link to="/teachers" className="hover:text-blue-600">For teachers</Link>
               <Link to="/contact" className="hover:text-blue-600">Contact</Link>
               <Link to="/terms" className="hover:text-blue-600">Terms</Link>
               <Link to="/privacy" className="hover:text-blue-600">Privacy</Link>

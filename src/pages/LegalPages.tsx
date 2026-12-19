@@ -1,12 +1,14 @@
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { PASS } from '../data/pass';
+import { WAITLIST_OPEN } from '../components/WaitlistForm';
 
 // Plain-language terms and privacy policy for the free site and the AP Physics
 // Exam Pass. Drafted for the site owner to review before sales open; not legal
 // advice. Keep these in step with what the code actually does.
 
-const UPDATED = 'December 11, 2026';
+// The waitlist section appears only when the waitlist is switched on (VITE_WAITLIST_OPEN).
+const UPDATED = WAITLIST_OPEN ? 'December 19, 2026' : 'December 11, 2026';
 
 const Page = ({ title, children }: { title: string; children: ReactNode }) => (
   <article className="max-w-3xl mx-auto prose dark:prose-invert">
@@ -92,6 +94,31 @@ export const PrivacyPage = () => (
         through our email provider, Resend.
       </li>
     </ul>
+    {WAITLIST_OPEN && (
+      <>
+        <h2>Waitlist emails</h2>
+        <ul>
+          <li>
+            <strong>What we collect.</strong> If you join the AP Physics Exam Pass waitlist, we collect your email address and whether you
+            are a student, parent or teacher. Nothing else.
+          </li>
+          <li>
+            <strong>Why.</strong> To send you one email when the pass opens, and one short study email a month until the May 2027 AP exams.
+          </li>
+          <li>
+            <strong>Who processes it.</strong> Our email provider, Resend, stores the list and sends the emails for us.
+          </li>
+          <li>
+            <strong>Unsubscribing and deletion.</strong> Every email has an unsubscribe link. To have your address deleted, use the {contact}.
+          </li>
+          <li>
+            <strong>How long we keep it.</strong> We delete the waitlist by August 31, 2027. If you buy the pass, your purchase record is
+            kept as described below.
+          </li>
+          <li>If you're under 13, please ask a parent or guardian to sign up instead.</li>
+        </ul>
+      </>
+    )}
     <h2>Cookies and storage on your device</h2>
     <ul>
       <li>

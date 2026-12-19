@@ -5,6 +5,7 @@ import { PASS, startCheckout, usePassCatalog, usePassStatus, type PassCatalog } 
 import { AP_COURSES } from '../data/apCourses';
 import { LEVEL_PHRASE, REVIEW_LEVELS } from '../data/reviewLevels';
 import { BetaLabel } from '../components/BetaLabel';
+import { WAITLIST_OPEN, WaitlistForm } from '../components/WaitlistForm';
 
 const INCLUDED = [
   'Extra AP-style multiple-choice questions for every AP Physics 1 and AP Physics 2 unit, beyond the free sets.',
@@ -106,7 +107,11 @@ export const PassSalesPage = () => {
               {busy ? 'Opening secure checkout…' : `Get the pass for ${PASS.price}`}
             </button>
           ) : s ? (
-            <p className="font-medium">The pass opens in early 2027, once the first question sets have been reviewed.</p>
+            WAITLIST_OPEN ? (
+              <WaitlistForm source="pass" />
+            ) : (
+              <p className="font-medium">The pass opens in early 2027, once the first question sets have been reviewed.</p>
+            )
           ) : status === 'error' ? (
             <p className="font-medium">The pass is not available right now.</p>
           ) : (

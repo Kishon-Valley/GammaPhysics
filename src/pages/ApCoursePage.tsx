@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ApCourse, findCourse } from '../data/apCourses';
+import { WaitlistForm } from '../components/WaitlistForm';
 
 /** Landing page for one AP course: every unit with its exam weighting. */
 export const ApCoursePage = ({ courseSlug }: { courseSlug: ApCourse['slug'] }) => {
@@ -36,6 +37,8 @@ export const ApCoursePage = ({ courseSlug }: { courseSlug: ApCourse['slug'] }) =
           </li>
         ))}
       </ol>
+
+      <WaitlistForm source="course" className="mt-10" />
 
       <p className="mt-10 text-gray-600 dark:text-gray-300">
         Also see the{' '}

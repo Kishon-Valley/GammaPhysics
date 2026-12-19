@@ -2,6 +2,7 @@ import { Link, useParams } from 'react-router-dom';
 import { findUnit } from '../data/apCourses';
 import { practiceFor } from '../data/practice';
 import { McqCard } from '../components/McqCard';
+import { WaitlistForm } from '../components/WaitlistForm';
 import { NotFoundPage } from './NotFoundPage';
 
 /** Practice questions for one AP unit, e.g. /practice/ap-physics-1/unit-1-kinematics. */
@@ -44,6 +45,7 @@ export const PracticeSetPage = () => {
           </div>
         </>
       )}
+      <WaitlistForm source="practice" className="mt-10" />
     </div>
   );
 };

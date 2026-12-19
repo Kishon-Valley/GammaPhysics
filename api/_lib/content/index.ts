@@ -19,6 +19,20 @@ import { PASS_REVIEWS } from './reviews.generated.js';
 export const REVIEW_LEVELS = ['ap-teacher', 'teacher', 'physics-grad', 'author-physics-grad'] as const;
 export type ReviewLevel = (typeof REVIEW_LEVELS)[number];
 
+/**
+ * Optional numeric check, written by a person who has worked the question, for
+ * scripts/verify-numeric.mjs: `compute` is an expression over `givens` whose value
+ * should match the number in the keyed choice (relative `tolerance`, default 0.02).
+ * Functions: sqrt, abs, exp, ln, log10, sin/cos/tan (radians), sind/cosd/tand (degrees),
+ * asin/acos/atan (+ d versions), min, max, hypot; constant pi; operators + - * / ^.
+ * A passing check is a signal only and never makes a question reviewed.
+ */
+export interface NumericCheck {
+  givens?: Record<string, number>;
+  compute: string;
+  tolerance?: number;
+}
+
 export interface PassMcq {
   id: string;
   /** Markdown; maths in $...$ or $$...$$. */
@@ -34,6 +48,8 @@ export interface PassMcq {
   reviewLevel?: ReviewLevel;
   /** YYYY-MM-DD */
   reviewedOn?: string;
+  /** Human-written numeric check (see NumericCheck). Not a review; stripped before sending to the browser. */
+  check?: NumericCheck;
 }
 
 function withCourse(course: string, byUnit: Record<string, PassMcq[]>): Record<string, PassMcq[]> {
@@ -60,7 +76,8 @@ function visible(items: PassMcq[]): PassMcq[] {
 }
 
 export function passQuestions(course: string, unit: string): PassMcq[] {
-  return visible(PASS_BANK[`${course}/${unit}`] ?? []);
+  // The numeric check is a build-time tool; buyers don't need it.
+  return visible(PASS_BANK[`${course}/${unit}`] ?? []).map((q) => ({ ...q, check: undefined }));
 }
 
 /** How many questions each unit has right now (safe to show to anyone). */

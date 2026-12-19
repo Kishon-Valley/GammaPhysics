@@ -2,13 +2,22 @@
 // serverless functions and never shipped to the browser; it is sent only to
 // pass holders by /api/pass/questions.
 //
-// TRUST RULE (same as the free questions): an item is served only when
-// `reviewed: true`, meaning a person has worked it and checked the answer and
-// explanation. PASS_SHOW_DRAFTS=true serves drafts too, for preview builds only.
+// TRUST RULE (same as the free questions): an item is served only when it is
+// reviewed, meaning a named physics teacher or physics graduate has worked it
+// and checked the answer and explanation (policy in src/data/reviewLevels.ts).
+// Reviews are logged in content-review/log.csv and applied by
+// `node scripts/apply-review.mjs --write`, which regenerates
+// reviews.generated.ts; leave `reviewed: false` in the item sources.
+// PASS_SHOW_DRAFTS=true serves drafts too, for preview builds only.
 
 import { AP1_U1 } from './ap1-u1.js';
 import { AP1_U2_U8 } from './ap1-u2-u8.js';
 import { AP2_U9_U15 } from './ap2-u9-u15.js';
+import { PASS_REVIEWS } from './reviews.generated.js';
+
+/** Keep in step with REVIEW_LEVELS in src/data/reviewLevels.ts. */
+export const REVIEW_LEVELS = ['ap-teacher', 'teacher', 'physics-grad', 'author-physics-grad'] as const;
+export type ReviewLevel = (typeof REVIEW_LEVELS)[number];
 
 export interface PassMcq {
   id: string;
@@ -20,28 +29,57 @@ export interface PassMcq {
   /** Optional link to the simulation or notes page that shows the idea. */
   seeAlso?: { title: string; url: string };
   reviewed: boolean;
+  /** Reviewer's name, present only if they agreed to be credited. */
+  reviewedBy?: string;
+  reviewLevel?: ReviewLevel;
+  /** YYYY-MM-DD */
+  reviewedOn?: string;
 }
 
 function withCourse(course: string, byUnit: Record<string, PassMcq[]>): Record<string, PassMcq[]> {
   return Object.fromEntries(Object.entries(byUnit).map(([unit, items]) => [`${course}/${unit}`, items]));
 }
 
-/** Keyed by `${course}/${unit}`, using the slugs in src/data/apCourses.ts. */
-const BANK: Record<string, PassMcq[]> = {
-  'ap-physics-1/unit-1-kinematics': AP1_U1,
-  ...withCourse('ap-physics-1', AP1_U2_U8),
-  ...withCourse('ap-physics-2', AP2_U9_U15),
-};
+/** Adds the logged review, if any, to an item. */
+function withReview(q: PassMcq): PassMcq {
+  const r = PASS_REVIEWS[q.id];
+  return r ? { ...q, ...r, reviewed: true } : q;
+}
+
+/** Every item, reviewed or not, keyed by `${course}/${unit}` (slugs from src/data/apCourses.ts). */
+export const PASS_BANK: Record<string, PassMcq[]> = Object.fromEntries(
+  Object.entries({
+    'ap-physics-1/unit-1-kinematics': AP1_U1,
+    ...withCourse('ap-physics-1', AP1_U2_U8),
+    ...withCourse('ap-physics-2', AP2_U9_U15),
+  }).map(([key, items]) => [key, items.map(withReview)])
+);
 
 function visible(items: PassMcq[]): PassMcq[] {
   return process.env.PASS_SHOW_DRAFTS === 'true' ? items : items.filter((q) => q.reviewed);
 }
 
 export function passQuestions(course: string, unit: string): PassMcq[] {
-  return visible(BANK[`${course}/${unit}`] ?? []);
+  return visible(PASS_BANK[`${course}/${unit}`] ?? []);
 }
 
 /** How many questions each unit has right now (safe to show to anyone). */
 export function passCatalog(): Record<string, number> {
-  return Object.fromEntries(Object.entries(BANK).map(([key, items]) => [key, visible(items).length]));
+  return Object.fromEntries(Object.entries(PASS_BANK).map(([key, items]) => [key, visible(items).length]));
+}
+
+export type LevelCounts = Partial<Record<ReviewLevel | 'unlabelled', number>>;
+
+/** Per course, how many visible questions were checked at each review level (safe to show to anyone). */
+export function passLevels(): Record<string, LevelCounts> {
+  const out: Record<string, LevelCounts> = {};
+  for (const [key, items] of Object.entries(PASS_BANK)) {
+    const course = key.split('/')[0];
+    const counts = (out[course] ??= {});
+    for (const q of visible(items)) {
+      const level = q.reviewed && q.reviewLevel ? q.reviewLevel : 'unlabelled';
+      counts[level] = (counts[level] ?? 0) + 1;
+    }
+  }
+  return out;
 }
